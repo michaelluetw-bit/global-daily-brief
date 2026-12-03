@@ -3,12 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="text-scale" content="scale" />
   <meta name="color-scheme" content="light dark" />
   <script>
     try {
-      const saved = localStorage.getItem("color-scheme");
-      if (saved === "light" || saved === "dark") {
-        document.querySelector('meta[name="color-scheme"]').content = saved;
+      const savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+      const savedScale = localStorage.getItem("reader-font-scale");
+      if (savedScale === "normal" || savedScale === "large" || savedScale === "xlarge") {
+        document.documentElement.dataset.fontScale = savedScale;
       }
     } catch {}
   </script>
@@ -17,6 +22,8 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a href="#main-content" class="skip-link visually-hidden">跳至主要內容</a>
+
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand">
@@ -31,22 +38,28 @@
       </div>
 
       <div class="header-actions">
-        <button id="themeToggleBtn" class="icon-btn" type="button" aria-label="切換深淺色模式" title="切換深淺色模式">
+        <div class="font-size-group" role="group" aria-label="閱讀字體大小">
+          <button type="button" class="font-btn" data-scale="normal" aria-pressed="false">標準</button>
+          <button type="button" class="font-btn" data-scale="large" aria-pressed="true">放大</button>
+          <button type="button" class="font-btn" data-scale="xlarge" aria-pressed="false">特大</button>
+        </div>
+
+        <button id="themeToggleBtn" class="icon-btn" type="button">
           <span class="theme-opt theme-opt-to-dark">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-            <span class="theme-label">深色</span>
+            <span class="theme-label"><span class="visually-hidden">切換為</span>深色</span>
           </span>
           <span class="theme-opt theme-opt-to-light">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-            <span class="theme-label">淺色</span>
+            <span class="theme-label"><span class="visually-hidden">切換為</span>淺色</span>
           </span>
         </button>
       </div>
     </div>
   </header>
 
-  <main class="container main-content">
-    <section class="archive-bar" aria-label="期數歸檔">
+  <main id="main-content" class="container main-content" tabindex="-1">
+    <section class="archive-bar">
       <div class="archive-header">
         <span class="eyebrow">期數檔案 ARCHIVE</span>
         <span id="editionMeta" class="edition-meta">載入中...</span>
@@ -54,25 +67,28 @@
       <div id="editionTabs" class="edition-tabs" role="tablist" aria-label="每日日報期數"></div>
     </section>
 
-    <section class="controls-bar" aria-label="搜尋與領域篩選">
+    <section class="controls-bar">
       <div class="search-wrap">
+        <label for="searchInput" class="visually-hidden">搜尋日報關鍵字</label>
         <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
         <input id="searchInput" type="search" placeholder="搜尋關鍵字（例如：NVIDIA、聯準會、荷姆茲、2°C、Trainium）..." autocomplete="off" />
-        <button id="clearSearchBtn" class="clear-btn" type="button" hidden aria-label="清除搜尋">✕</button>
+        <button id="clearSearchBtn" class="clear-btn" type="button" hidden aria-label="清除搜尋關鍵字">✕</button>
       </div>
       <div id="domainFilters" class="domain-chips" role="group" aria-label="領域篩選"></div>
     </section>
 
-    <nav class="section-jump" aria-label="章節導覽">
+    <nav class="section-jump" aria-label="章節快速跳轉">
       <a href="#sec-headlines">一、焦點新聞</a>
       <a href="#sec-overview">二、重點概覽</a>
       <a href="#sec-deepdive">三、深度分析</a>
     </nav>
 
-    <article id="editionContent" class="edition-content" aria-live="polite"></article>
+    <div id="statusAnnouncer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+    <article id="editionContent" class="edition-content"></article>
 
     <section id="emptyState" class="empty-state" hidden>
-      <h3>找不到符合條件的新聞</h3>
+      <h2>找不到符合條件的新聞</h2>
       <p>可以清除搜尋關鍵字，或點選「全部領域」檢視本期完整日報。</p>
       <button id="resetFiltersBtn" class="primary-btn" type="button">重設篩選</button>
     </section>

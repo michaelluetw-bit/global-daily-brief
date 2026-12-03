@@ -10,6 +10,13 @@
     climate: { label: "氣候能源", cls: "domain-climate" }
   };
 
+  const FONT_SCALES = new Set(["normal", "large", "xlarge"]);
+  const FONT_SCALE_LABELS = {
+    normal: "標準",
+    large: "放大",
+    xlarge: "特大"
+  };
+
   const editions = Array.isArray(window.GLOBAL_BRIEF_EDITIONS)
     ? window.GLOBAL_BRIEF_EDITIONS
     : [];
@@ -22,11 +29,13 @@
 
   const el = {
     themeToggleBtn: document.getElementById("themeToggleBtn"),
+    fontButtons: Array.from(document.querySelectorAll(".font-btn")),
     editionMeta: document.getElementById("editionMeta"),
     editionTabs: document.getElementById("editionTabs"),
     searchInput: document.getElementById("searchInput"),
     clearSearchBtn: document.getElementById("clearSearchBtn"),
     domainFilters: document.getElementById("domainFilters"),
+    statusAnnouncer: document.getElementById("statusAnnouncer"),
     editionContent: document.getElementById("editionContent"),
     emptyState: document.getElementById("emptyState"),
     resetFiltersBtn: document.getElementById("resetFiltersBtn")
@@ -49,6 +58,52 @@
       }
     } catch {}
     return "#";
+  }
+
+  function announce(message) {
+    if (!el.statusAnnouncer) return;
+    el.statusAnnouncer.textContent = "";
+    requestAnimationFrame(() => {
+      el.statusAnnouncer.textContent = message;
+    });
+  }
+
+  /* Reader font scale control (stacks cleanly with OS text-scale and browser zoom) */
+  function initFontScaleControls() {
+    function applyScale(scale, persist = true, notify = false) {
+      const valid = FONT_SCALES.has(scale) ? scale : "large";
+      document.documentElement.dataset.fontScale = valid;
+      for (const btn of el.fontButtons) {
+        btn.setAttribute("aria-pressed", String(btn.dataset.scale === valid));
+      }
+      if (persist) {
+        try {
+          localStorage.setItem("reader-font-scale", valid);
+        } catch {}
+      }
+      if (notify) {
+        announce(`字體大小已切換為${FONT_SCALE_LABELS[valid]}`);
+      }
+    }
+
+    let initial = document.documentElement.dataset.fontScale || "large";
+    try {
+      const saved = localStorage.getItem("reader-font-scale");
+      if (FONT_SCALES.has(saved)) initial = saved;
+    } catch {}
+    applyScale(initial, false, false);
+
+    for (const btn of el.fontButtons) {
+      btn.addEventListener("click", () => {
+        applyScale(btn.dataset.scale, true, true);
+      });
+    }
+
+    window.addEventListener("storage", (e) => {
+      if (e.key === "reader-font-scale" && FONT_SCALES.has(e.newValue)) {
+        applyScale(e.newValue, false, false);
+      }
+    });
   }
 
   /* Two-state theme toggle following Modern Web Guidance */
@@ -91,24 +146,53 @@
     });
   }
 
-  function renderEditionTabs() {
-    el.editionTabs.innerHTML = "";
+  function selectEdition(idx, moveFocus = false) {
+    if (idx < 0 || idx >= editions.length) return;
+    state.editionIndex = idx;
+    renderEditionTabs(moveFocus);
+    renderDomainFilters();
+    renderEdition();
+    const activeTab = el.editionTabs.querySelector('[aria-selected="true"]');
+    if (activeTab) {
+      activeTab.scrollIntoView({ block: "nearest", inline: "nearest" });
+    }
+  }
+
+  function renderEditionTabs(moveFocus = false) {
+    const fragment = document.createDocumentFragment();
     editions.forEach((ed, idx) => {
+      const isSelected = idx === state.editionIndex;
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "edition-tab";
       btn.role = "tab";
-      btn.setAttribute("aria-selected", String(idx === state.editionIndex));
+      btn.tabIndex = isSelected ? 0 : -1;
+      btn.setAttribute("aria-selected", String(isSelected));
       btn.textContent = `${ed.date} ${ed.weekday}`;
-      btn.addEventListener("click", () => {
-        state.editionIndex = idx;
-        renderEditionTabs();
-        renderDomainFilters();
-        renderEdition();
-        btn.scrollIntoView({ block: "nearest", inline: "nearest" });
+      btn.addEventListener("click", () => selectEdition(idx, false));
+      btn.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight") {
+          e.preventDefault();
+          selectEdition((idx + 1) % editions.length, true);
+        } else if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          selectEdition((idx - 1 + editions.length) % editions.length, true);
+        } else if (e.key === "Home") {
+          e.preventDefault();
+          selectEdition(0, true);
+        } else if (e.key === "End") {
+          e.preventDefault();
+          selectEdition(editions.length - 1, true);
+        }
       });
-      el.editionTabs.appendChild(btn);
+      fragment.appendChild(btn);
     });
+    el.editionTabs.replaceChildren(fragment);
+
+    if (moveFocus) {
+      const activeTab = el.editionTabs.querySelector('[aria-selected="true"]');
+      if (activeTab) activeTab.focus();
+    }
   }
 
   function renderDomainFilters() {
@@ -120,7 +204,7 @@
       }
     }
 
-    el.domainFilters.innerHTML = "";
+    const fragment = document.createDocumentFragment();
     Object.entries(DOMAIN_META).forEach(([key, meta]) => {
       const count = counts[key] || 0;
       if (key !== "all" && count === 0) return;
@@ -134,8 +218,9 @@
         renderDomainFilters();
         renderEdition();
       });
-      el.domainFilters.appendChild(btn);
+      fragment.appendChild(btn);
     });
+    el.domainFilters.replaceChildren(fragment);
   }
 
   function matchesFilters(story) {
@@ -174,7 +259,7 @@
     const ed = editions[state.editionIndex];
     if (!ed) {
       el.editionMeta.textContent = "目前尚無日報資料";
-      el.editionContent.innerHTML = "";
+      el.editionContent.replaceChildren();
       el.emptyState.hidden = false;
       return;
     }
@@ -183,8 +268,9 @@
     const stories = ed.stories.filter(matchesFilters);
 
     if (stories.length === 0) {
-      el.editionContent.innerHTML = "";
+      el.editionContent.replaceChildren();
       el.emptyState.hidden = false;
+      announce("找不到符合條件的新聞");
       return;
     }
     el.emptyState.hidden = true;
@@ -335,6 +421,7 @@
     });
   }
 
+  initFontScaleControls();
   initThemeToggle();
   initSearch();
   renderEditionTabs();
