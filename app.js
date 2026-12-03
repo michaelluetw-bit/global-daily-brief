@@ -1,0 +1,343 @@
+(() => {
+  "use strict";
+
+  const DOMAIN_META = {
+    all: { label: "全部領域", cls: "" },
+    ai: { label: "AI 與半導體", cls: "domain-ai" },
+    tech: { label: "全球科技趨勢", cls: "domain-tech" },
+    geopolitics: { label: "地緣政治", cls: "domain-geopolitics" },
+    macro: { label: "總體經濟", cls: "domain-macro" },
+    climate: { label: "氣候能源", cls: "domain-climate" }
+  };
+
+  const editions = Array.isArray(window.GLOBAL_BRIEF_EDITIONS)
+    ? window.GLOBAL_BRIEF_EDITIONS
+    : [];
+
+  const state = {
+    editionIndex: 0,
+    domain: "all",
+    query: ""
+  };
+
+  const el = {
+    themeToggleBtn: document.getElementById("themeToggleBtn"),
+    editionMeta: document.getElementById("editionMeta"),
+    editionTabs: document.getElementById("editionTabs"),
+    searchInput: document.getElementById("searchInput"),
+    clearSearchBtn: document.getElementById("clearSearchBtn"),
+    domainFilters: document.getElementById("domainFilters"),
+    editionContent: document.getElementById("editionContent"),
+    emptyState: document.getElementById("emptyState"),
+    resetFiltersBtn: document.getElementById("resetFiltersBtn")
+  };
+
+  function escapeHtml(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function safeUrl(url) {
+    try {
+      const parsed = new URL(String(url));
+      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+        return parsed.href;
+      }
+    } catch {}
+    return "#";
+  }
+
+  /* Two-state theme toggle following Modern Web Guidance */
+  function initThemeToggle() {
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+
+    function currentSystemScheme() {
+      return media.matches ? "dark" : "light";
+    }
+
+    function currentRenderedScheme() {
+      const content = meta.content;
+      if (content === "dark" || content === "light") return content;
+      return currentSystemScheme();
+    }
+
+    el.themeToggleBtn.addEventListener("click", () => {
+      const target = currentRenderedScheme() === "dark" ? "light" : "dark";
+      try {
+        if (target === currentSystemScheme()) {
+          localStorage.removeItem("color-scheme");
+          meta.content = "light dark";
+        } else {
+          localStorage.setItem("color-scheme", target);
+          meta.content = target;
+        }
+      } catch {
+        meta.content = target;
+      }
+    });
+
+    window.addEventListener("storage", (e) => {
+      if (e.key === "color-scheme") {
+        meta.content =
+          e.newValue === "light" || e.newValue === "dark"
+            ? e.newValue
+            : "light dark";
+      }
+    });
+  }
+
+  function renderEditionTabs() {
+    el.editionTabs.innerHTML = "";
+    editions.forEach((ed, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "edition-tab";
+      btn.role = "tab";
+      btn.setAttribute("aria-selected", String(idx === state.editionIndex));
+      btn.textContent = `${ed.date} ${ed.weekday}`;
+      btn.addEventListener("click", () => {
+        state.editionIndex = idx;
+        renderEditionTabs();
+        renderDomainFilters();
+        renderEdition();
+        btn.scrollIntoView({ block: "nearest", inline: "nearest" });
+      });
+      el.editionTabs.appendChild(btn);
+    });
+  }
+
+  function renderDomainFilters() {
+    const ed = editions[state.editionIndex];
+    const counts = { all: ed ? ed.stories.length : 0 };
+    if (ed) {
+      for (const story of ed.stories) {
+        counts[story.domain] = (counts[story.domain] || 0) + 1;
+      }
+    }
+
+    el.domainFilters.innerHTML = "";
+    Object.entries(DOMAIN_META).forEach(([key, meta]) => {
+      const count = counts[key] || 0;
+      if (key !== "all" && count === 0) return;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip-btn";
+      btn.setAttribute("aria-pressed", String(state.domain === key));
+      btn.textContent = `${meta.label} (${count})`;
+      btn.addEventListener("click", () => {
+        state.domain = key;
+        renderDomainFilters();
+        renderEdition();
+      });
+      el.domainFilters.appendChild(btn);
+    });
+  }
+
+  function matchesFilters(story) {
+    if (state.domain !== "all" && story.domain !== state.domain) return false;
+    if (!state.query) return true;
+    const q = state.query.toLowerCase();
+    const haystack = [
+      story.title,
+      story.metric,
+      story.lead,
+      ...(story.keyFacts || []),
+      story.perspectives?.industry,
+      story.perspectives?.policy,
+      story.perspectives?.market,
+      story.longTermImpact,
+      ...(story.sources || []).map((s) => s.name)
+    ]
+      .filter(Boolean)
+      .join(" ")
+      .toLowerCase();
+    return haystack.includes(q);
+  }
+
+  function renderSourcesInline(sources) {
+    if (!Array.isArray(sources) || sources.length === 0) return "";
+    const links = sources
+      .map(
+        (s) =>
+          `<a href="${escapeHtml(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.name)}</a>`
+      )
+      .join(" · ");
+    return `<span class="inline-sources">（來源：${links}）</span>`;
+  }
+
+  function renderEdition() {
+    const ed = editions[state.editionIndex];
+    if (!ed) {
+      el.editionMeta.textContent = "目前尚無日報資料";
+      el.editionContent.innerHTML = "";
+      el.emptyState.hidden = false;
+      return;
+    }
+
+    el.editionMeta.textContent = `共 ${editions.length} 期 · 涵蓋區間 ${ed.window}`;
+    const stories = ed.stories.filter(matchesFilters);
+
+    if (stories.length === 0) {
+      el.editionContent.innerHTML = "";
+      el.emptyState.hidden = false;
+      return;
+    }
+    el.emptyState.hidden = true;
+
+    const headlineCards = stories
+      .map((s) => {
+        const meta = DOMAIN_META[s.domain] || { label: s.domain, cls: "" };
+        return `
+          <div class="headline-card">
+            <div class="headline-top">
+              <span class="domain-badge ${meta.cls}">${escapeHtml(meta.label)}</span>
+              <span class="rank-num">#${escapeHtml(s.rank)}</span>
+            </div>
+            <h3><a href="#story-${escapeHtml(s.id)}">${escapeHtml(s.title)}</a></h3>
+            <p class="headline-metric">${escapeHtml(s.metric)}</p>
+          </div>
+        `;
+      })
+      .join("");
+
+    const overviewItems = stories
+      .map((s) => {
+        const meta = DOMAIN_META[s.domain] || { label: s.domain, cls: "" };
+        return `
+          <li>
+            <strong>【${escapeHtml(meta.label)}】</strong>${escapeHtml(s.overviewBullet)}${renderSourcesInline(s.sources)}
+          </li>
+        `;
+      })
+      .join("");
+
+    const deepCards = stories
+      .map((s) => {
+        const meta = DOMAIN_META[s.domain] || { label: s.domain, cls: "" };
+        const factsHtml = (s.keyFacts || [])
+          .map((f) => `<li>${escapeHtml(f)}</li>`)
+          .join("");
+        const sourcesHtml = (s.sources || [])
+          .map(
+            (src) =>
+              `<a class="source-pill" href="${escapeHtml(safeUrl(src.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name)} ↗</a>`
+          )
+          .join("");
+
+        return `
+          <section id="story-${escapeHtml(s.id)}" class="story-card">
+            <div class="story-header">
+              <span class="domain-badge ${meta.cls}">${escapeHtml(meta.label)}</span>
+              <span class="story-time">事件時間：${escapeHtml(s.publishedWindow)}</span>
+            </div>
+            <h3>${escapeHtml(s.rank)}. ${escapeHtml(s.title)}</h3>
+            <p class="story-lead">${escapeHtml(s.lead)}</p>
+
+            <div class="story-block">
+              <h4>最新進展與關鍵數據</h4>
+              <ul class="fact-list">${factsHtml}</ul>
+            </div>
+
+            <div class="story-block">
+              <h4>多重視角整合</h4>
+              <div class="perspectives-grid">
+                <div class="perspective-box">
+                  <span class="perspective-label">產業界視角</span>
+                  <p>${escapeHtml(s.perspectives?.industry)}</p>
+                </div>
+                <div class="perspective-box">
+                  <span class="perspective-label">政策與監管面</span>
+                  <p>${escapeHtml(s.perspectives?.policy)}</p>
+                </div>
+                <div class="perspective-box">
+                  <span class="perspective-label">市場與資本反應</span>
+                  <p>${escapeHtml(s.perspectives?.market)}</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="story-block">
+              <h4>長期重要性與連鎖反應</h4>
+              <div class="impact-box">
+                <p>${escapeHtml(s.longTermImpact)}</p>
+              </div>
+            </div>
+
+            <div class="sources-row">
+              <span class="sources-label">資料來源：</span>
+              ${sourcesHtml}
+            </div>
+          </section>
+        `;
+      })
+      .join("");
+
+    el.editionContent.innerHTML = `
+      <section class="edition-hero">
+        <div class="hero-kicker">
+          <span>${escapeHtml(ed.date)}（${escapeHtml(ed.weekday)}）</span>
+          <span>·</span>
+          <span>檢索區間：${escapeHtml(ed.window)}</span>
+          <span>·</span>
+          <span>收錄 ${stories.length} 則重大事件</span>
+        </div>
+        <h2>${escapeHtml(ed.headline)}</h2>
+        <p class="hero-note">${escapeHtml(ed.themeSummary)}</p>
+      </section>
+
+      <section id="sec-headlines" class="brief-section">
+        <h2 class="section-title">一、焦點新聞 <small>點擊標題直達深度分析</small></h2>
+        <div class="headline-grid">${headlineCards}</div>
+      </section>
+
+      <section id="sec-overview" class="brief-section">
+        <h2 class="section-title">二、重點概覽 <small>跨領域關鍵脈絡速讀</small></h2>
+        <div class="overview-card">
+          <p class="overview-theme">${escapeHtml(ed.overviewLead)}</p>
+          <ul class="overview-list">${overviewItems}</ul>
+        </div>
+      </section>
+
+      <section id="sec-deepdive" class="brief-section">
+        <h2 class="section-title">三、深度分析 <small>產業界 × 政策面 × 市場反應 × 長期連鎖效應</small></h2>
+        <div class="story-list">${deepCards}</div>
+      </section>
+    `;
+  }
+
+  function initSearch() {
+    el.searchInput.addEventListener("input", () => {
+      state.query = el.searchInput.value.trim();
+      el.clearSearchBtn.hidden = state.query.length === 0;
+      renderEdition();
+    });
+
+    el.clearSearchBtn.addEventListener("click", () => {
+      el.searchInput.value = "";
+      state.query = "";
+      el.clearSearchBtn.hidden = true;
+      renderEdition();
+      el.searchInput.focus();
+    });
+
+    el.resetFiltersBtn.addEventListener("click", () => {
+      el.searchInput.value = "";
+      state.query = "";
+      state.domain = "all";
+      el.clearSearchBtn.hidden = true;
+      renderDomainFilters();
+      renderEdition();
+    });
+  }
+
+  initThemeToggle();
+  initSearch();
+  renderEditionTabs();
+  renderDomainFilters();
+  renderEdition();
+})();

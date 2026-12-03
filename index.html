@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <title>Global Daily Brief — 每日全球深度日報</title>
+  <meta name="description" content="過去 24 小時 AI 與半導體、全球科技趨勢、地緣政治、總體經濟與氣候能源五大領域深度分析日報。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">GB</div>
+        <div class="brand-copy">
+          <div class="brand-title-row">
+            <h1>Global Daily Brief</h1>
+            <span class="schedule-badge">DAILY 08:00 TST</span>
+          </div>
+          <p class="brand-sub">五大領域 24 小時重大事件與多重視角深度分析</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="themeToggleBtn" class="icon-btn" type="button" aria-label="切換深淺色模式" title="切換深淺色模式">
+          <span class="theme-opt theme-opt-to-dark">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <span class="theme-label">深色</span>
+          </span>
+          <span class="theme-opt theme-opt-to-light">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <span class="theme-label">淺色</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="archive-bar" aria-label="期數歸檔">
+      <div class="archive-header">
+        <span class="eyebrow">期數檔案 ARCHIVE</span>
+        <span id="editionMeta" class="edition-meta">載入中...</span>
+      </div>
+      <div id="editionTabs" class="edition-tabs" role="tablist" aria-label="每日日報期數"></div>
+    </section>
+
+    <section class="controls-bar" aria-label="搜尋與領域篩選">
+      <div class="search-wrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="searchInput" type="search" placeholder="搜尋關鍵字（例如：NVIDIA、聯準會、荷姆茲、2°C、Trainium）..." autocomplete="off" />
+        <button id="clearSearchBtn" class="clear-btn" type="button" hidden aria-label="清除搜尋">✕</button>
+      </div>
+      <div id="domainFilters" class="domain-chips" role="group" aria-label="領域篩選"></div>
+    </section>
+
+    <nav class="section-jump" aria-label="章節導覽">
+      <a href="#sec-headlines">一、焦點新聞</a>
+      <a href="#sec-overview">二、重點概覽</a>
+      <a href="#sec-deepdive">三、深度分析</a>
+    </nav>
+
+    <article id="editionContent" class="edition-content" aria-live="polite"></article>
+
+    <section id="emptyState" class="empty-state" hidden>
+      <h3>找不到符合條件的新聞</h3>
+      <p>可以清除搜尋關鍵字，或點選「全部領域」檢視本期完整日報。</p>
+      <button id="resetFiltersBtn" class="primary-btn" type="button">重設篩選</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>每日上午 08:00（Asia/Taipei）自動檢索過去 24 小時一手與主流外媒來源，更新資料並推送至 GitHub Pages。</p>
+      <span class="footer-meta">Global Daily Brief</span>
+    </div>
+  </footer>
+
+  <script src="data/editions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
