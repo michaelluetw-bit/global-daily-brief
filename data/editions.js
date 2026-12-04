@@ -3,6 +3,167 @@
 // 每次更新後必須執行：node /Users/michael/Documents/global-daily-brief/scripts/validate-editions.mjs
 window.GLOBAL_BRIEF_EDITIONS = [
   {
+    date: "2026-12-04",
+    weekday: "週五",
+    window: "2026/12/03 08:00 – 12/04 08:00 (UTC+8)",
+    headline: "黃仁勳參院聽證遭砲轟與東南亞 31 億晶片貸款卡關、八大巨頭聯手 NSA 急催後量子加密，疊加中東鎖定 AI 機房、1 兆美元 AI 債務示警與英挺百億級 SMR 核電",
+    themeSummary: "過去 24 小時全球核心矛盾從單純的『算力擴張』轉向『安全、合規與金融承受度』的全面壓力測試：美國參院公開聽證與 31 億美元東南亞貸款停滯重塑 AI 硬體與替代 TPU 租賃版圖；八大科技巨頭罕見聯手 NSA 急催後量子加密遷移引爆資安股飆漲與比特幣重挫；同時伊朗將美 AI 資料中心列為報復目標、IMF 與中國央行齊聲警告 1 兆美元 AI 循環融資外溢風險，英國則以先進模組化核電回應算力與減碳雙重電力缺口。",
+    overviewLead: "本期 5 則事件貫穿算力合規替代、網際網路密碼學危機、能源與戰火風險、AI 金融穩定及次世代核電五大軸線：",
+    stories: [
+      {
+        id: "2026-12-04-nvidia-hearing-tpu-foundry",
+        rank: 1,
+        domain: "ai",
+        publishedWindow: "2026-12-03 至 2026-12-04",
+        title: "黃仁勳參院公開聽證遭兩黨砲轟「缺乏公信力」與東南亞 31 億晶片融資卡關；Meta 傳洽租 375 MW Google TPU、台積電公開 1.4 奈米技術",
+        metric: "NVDA 收跌 0.8%、費半勁揚 3.9%；Zankore 31 億美元融資卡關；Meta 洽租 375 MW TPU（Crux 2027 產能 75%）",
+        overviewBullet: "黃仁勳於 12/3 參院銀行委員會公開聽證首度改口承認晶片走私問題並遭兩黨質疑公信力，同日印尼 Zankore 31 億美元晶片貸款停滯且 DayOne 切斷 Megaspeed 馬來西亞合約；算力替代潮同步發酵，Meta 傳接近與 Crux AI 達成 5 年 375 MW Google TPU 租約，台積電亦預告於 IEDM 2026 發表 1.4 奈米（A14）SRAM 微縮突破。",
+        lead: "延續前一日書面證詞與法務長閉門訊問的政治風暴，NVIDIA 執行長黃仁勳於美東時間 12 月 3 日正式坐上參議院銀行委員會公開聽證席，遭到兩黨議員連番嚴厲拷問；與此同時，出口管制餘震已直接凍結東南亞數十億美元晶片融資並迫使雲端巨頭加速分散算力與先進製程押注。",
+        keyFacts: [
+          "黃仁勳 12 月 3 日在參議院銀行委員會公開聽證會承認，過去未向董事會揭露與涉嫌中國情報關係的 Megaspeed 高層 Alice Huang 之私交，且改口稱晶片走私至中國是「複雜問題」；共和黨參議員 Pete Ricketts 當面斥其「缺乏公信力」，民主黨參議員 Elizabeth Warren 與 Andy Kim 亦批其證詞是一場災難，委員會並預告下屆國會將持續追查（NPR、Roll Call、CNBC）。",
+          "出口管制衝擊迅速波及東南亞算力融資與資料中心租戶：Bloomberg 12 月 3 日報導，印尼 AI 基建商 Zankore 一筆獲 NVIDIA 背書的 31 億美元 AI 晶片貸款，因放貸銀行要求釐清出口管制合規而陷入停滯；新加坡資料中心營運商 DayOne 亦通知債權人，正終止與美方黑名單企業 Megaspeed 馬來西亞子公司 Speedmatrix 的 18 MW 算力租賃合約（Coinfolytics / Bloomberg）。",
+          "美中灰色市場與合規替代品需求出現明顯分化：據《The Information》與《南華早報》報導，中國企業（含字節跳動）已訂購逾 1,000 萬張採用 GDDR7 記憶體、目前仍可合法輸中的 NVIDIA RTX PRO 5500 工作站繪圖卡，遠超輝達未來 1 至 2 年產能規劃；而配備 8 顆 B300 的伺服器在中國黑市叫價約 2,200 萬人民幣（300 萬美元），較數月前上漲近五成並達美國售價兩倍以上（Semi Doped / SCMP）。",
+          "超大規模雲端商分散 AI 晶片依賴出現指標性大單：Bloomberg 報導 Meta 正接近與 Blackstone 及 Alphabet 合資的 Crux AI 達成五年期、數百億美元等級協議，租用約 375 MW 的 Google TPU 算力（佔 Crux 2027 年預計釋出 500 MW 產能的 75%），同時洽談另一筆規模相當的 Google Cloud 直接採購案；Crux AI 已請求銀行團將其晶片採購貸款額度由 220 億美元上調至 290 億美元（FinStreetWire / Bloomberg）。",
+          "先進製程競逐方面，台積電（TSMC）傳出將於本月舊金山 IEEE 國際電子元件會議（IEDM 2026）首度發表 2028 年量產的 1.4 奈米（A14）CMOS NanoFlex Pro 平台，其 SRAM 位元胞面積微縮至小於 0.017 平方微米（全球最小），相較 N2 製程速度提升 10%–15%、功耗降低 25%–30%、邏輯密度提升約 20%；同時三星以第三代 2 奈米設計技術協同最佳化（DTCO）應戰（Electronic Times）。"
+        ],
+        perspectives: {
+          industry: "聽證會與 Zankore 31 億美元貸款卡關證明，出口管制已從「硬體禁售」演變為「跨境算力金融審查」。當資料中心業者（如 DayOne）主動切割涉險租戶、大型雲端商（如 Meta）又大規模鎖定 Google TPU（SemiAnalysis 測算 TPU7x 推論成本僅約 GB300 的 43%），輝達獨占定價權正同時遭遇合規摩擦與自研／替代 ASIC 的雙重夾擊。",
+          policy: "儘管美國司法部副部長 Todd Blanche 公開表示 NVIDIA 目前並非走私案調查目標，但參院兩黨罕見一致要求持續調查並預告於本月傳喚商務部長盧特尼克（Howard Lutnick）檢視執法效力，意味 2027 年新國會對半導體終端追蹤（KYC）、雲端遠端算力租賃與海外白手套的立法只會更嚴不會鬆。",
+          market: "美股 12 月 3 日反應「輝達孤立承壓、同業輪動補漲」的分化格局：NVIDIA（NVDA）終場微跌 0.8%，但費城半導體指數（SOX）大漲 3.9%，AMD 飆升近 7%、美光（Micron）漲近 6%、Marvell 與 Intel 均漲 4%，顯示資金正從合規風險集中的單一龍頭分流至替代算力與記憶體族群。"
+        },
+        longTermImpact: "「晶片實體流向可追蹤」與「算力金融融資可合規」將成為 2027 年 AI 基建擴張的硬門檻；東南亞新興算力中心若無法建立穿透式租戶審查，恐面臨銀行抽銀根與算力過剩的雙重洗牌。同時 Meta 大舉導入 TPU 與台積電 A14 搶先亮出 0.017 μm² SRAM 指標，意味 2027–2028 年的 AI 競爭將更深層地綁定在「ASIC 替代效率」與「先進製程每瓦算力密度」上。",
+        sources: [
+          { name: "NPR (12/3)", url: "https://www.npr.org/2026/12/03/nx-s1-6063526/nvidia-ceo-jensen-huang-testifies-before-the-senate-banking-committee" },
+          { name: "Roll Call (12/3)", url: "https://www.rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking" },
+          { name: "Coinfolytics / Bloomberg (12/3)", url: "https://www.coinfolytics.com/news/nvidia-faces-challenges-in-asia-as-3-1b-ai-chip-loan-stalls-singa" },
+          { name: "FinStreetWire / Bloomberg (12/3)", url: "https://finstreetwire.com/semiconductors-ai/meta-google-tpu-leases-crux-ai-cloud-deals/" },
+          { name: "Electronic Times (12/3)", url: "https://en.etnews.com/20261203200005" },
+          { name: "Semi Doped / SCMP (12/3)", url: "https://daily.semidoped.com/p/daily-update-december-3rd-2026" }
+        ]
+      },
+      {
+        id: "2026-12-04-big-tech-nsa-post-quantum-encryption",
+        rank: 2,
+        domain: "tech",
+        publishedWindow: "2026-12-03 至 2026-12-04",
+        title: "AI 數學能力威脅網際網路加密根基！NSA 聯手 Amazon、Apple、OpenAI 等八大巨頭緊急呼籲加速遷移至「後量子加密」",
+        metric: "資安股 Palo Alto 飆 14%、Cloudflare 與 CrowdStrike 漲 13%；比特幣重挫約 13% 探兩年新低",
+        overviewBullet: "美 NSA、CISA 與白宮網安辦示警前緣 AI 模型的數學突破對現行 RSA 與橢圓曲線加密構成重大長期威脅，引發八大科技巨頭罕見發表聯合聲明呼籲「盡快」升級 NIST 後量子加密（PQC）標準；資本市場劇烈反應，資安 ETF 單日暴漲近 10%，比特幣與加密概念股重挫。",
+        lead: "過去 24 小時內，全球數位基礎設施迎來罕見的最高級別資安動員。在美國國安局（NSA）警告前緣 AI 模型的數學突破已對現行密碼學構成「重大威脅」後，八家平時激烈競爭的美國科技與 AI 巨頭罕見同步發出聯合呼籲，要求全球企業與政府「盡快加速」汰換支撐網路銀行、私密通訊與加密貨幣的傳統加密演算法。",
+        keyFacts: [
+          "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 與 Oracle 於 12 月 3 日發表罕見聯合聲明，強力支持美國政府呼籲全球組織「盡快加速遷移」至美國國家標準暨技術研究院（NIST）訂定的後量子加密（Post-Quantum Cryptography, PQC）標準（Anthropic、Google、Reuters）。",
+          "美國國安局（NSA）、網路安全暨基礎設施安全局（CISA）與白宮國家網路主任辦公室（ONCD）同日發表聯合警示，指出前緣 AI 系統解題能力對「目前使用中的部分密碼學」具有實質影響，雖強調「尚不構成立即且廣泛的威脅」，但仍敦促加快升級；知情人士向 NBC News 透露，未公開的 AI 實驗室研究已大幅縮短破解 curve25519 與 P-256 演算法的潛在時程（Axios、NBC News、The Verge）。",
+          "此前 Anthropic 剛於週一披露內部 Claude 模型發現針對新一代加密數學難題的理論攻擊方法；Cloudflare 執行長 Matthew Prince 12 月 3 日在 X 平台警告「這已不是演習（this is no longer a drill）」，點名保護網站與金融交易的 RSA 與橢圓曲線加密（ECC）皆應視同受影響，並宣布 Cloudflare 將原訂全面遷移時程提前兩年執行（CNBC、Axios、NBC News）。",
+          "歐洲監管機構同步響應縮短緩衝期：歐盟原訂各成員國須於 2026 年底前啟動過渡並於 2030 年底前完成關鍵基礎設施替換，德國聯邦資訊安全局（BSI）發言人 Joachim Wagner 12 月 3 日向 POLITICO 表示 2030 年期限「可能大幅縮短」，波蘭數位事務部長亦已簽署國家級遷移計畫建議書（POLITICO Europe、NBC News）。",
+          "資本市場隨即出現極端板塊輪動：12 月 3 日美股資安族群集體井噴，Palo Alto Networks 飆漲 14%、Cloudflare、CrowdStrike 與 Zscaler 均跳漲逾 13%、Amplify 資安 ETF（HACK）勁揚近 10%；相反地，高度依賴橢圓曲線簽章的加密資產信任受創，比特幣大跌約 13% 探兩年新低，Coinbase 挫近 10%、Strategy 重跌逾 15%，科技巨頭 Meta 跌近 3%、微軟跌約 2%（CNBC、Reuters / StreetInsider）。"
+        ],
+        perspectives: {
+          industry: "這起事件標誌著全球資安防禦典範從「防範未來量子電腦（Post-Quantum）」正式提前切換為「防範當前前緣 AI（Post-AI）」。雲端服務商、瀏覽器、憑證機構（CA）與金融核心系統被迫壓縮原本長達 5–10 年的演算法替換週期，硬體安全模組（HSM）、晶片安全引擎與企業身分認證軟體將迎來強制性的全面換代資本支出。",
+          policy: "華府三大情報與網安機構與八大敵對競爭科技巨頭能在一夜之間同聲發難，反映政府與實驗室內部掌握的「AI 數學破譯進度」已跨過機密通報門檻。各國政府接下來將面臨「公開漏洞細節恐被駭客利用」與「不公開則難以推動企業立即升級」的監管兩難，預計歐美將很快針對銀行、電信與關鍵基礎設施頒布具強制力的 PQC 提前限期。",
+          market: "市場以真金白銀為「密碼學風險重新定價」投票：傳統網安與零信任架構龍頭迎來估值重評與訂單提前兌現預期，而高度依賴橢圓曲線數位簽章（ECDSA）的加密貨幣與區塊鏈資產則面臨結構性信任折價。同時，Salesforce 12 月 3 日因第四季財測遜於預期股價下挫約 5%，也反映市場對純應用層軟體與安全基礎設施的資金態度截然不同。"
+        },
+        longTermImpact: "「數學單向門檻不再絕對安全」的認知衝擊，將重寫未來十年網際網路底層協議（TLS、SSH、數位簽章與區塊鏈共識）。那些無法快速升級至 NIST PQC 標準的傳統金融系統、物聯網設備與加密資產協議，將面臨「先竊取、後解密（Harvest Now, Decrypt Later）」風險的急遽提前，迫使整個數位經濟在 2027–2028 年展開史上最大規模的密碼學基礎設施大換血。",
+        sources: [
+          { name: "Reuters (12/3)", url: "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/" },
+          { name: "Axios (12/3)", url: "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning" },
+          { name: "NBC News (12/3)", url: "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556" },
+          { name: "POLITICO Europe (12/3)", url: "https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/" },
+          { name: "CNBC Market Close (12/3)", url: "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html" }
+        ]
+      },
+      {
+        id: "2026-12-04-mideast-hormuz-gaza-ukraine",
+        rank: 3,
+        domain: "geopolitics",
+        publishedWindow: "2026-12-03 至 2026-12-04",
+        title: "中東戰火與政局劇震：伊朗公開點名威脅「美國 AI 資料中心」、加薩國際穩定部隊 60 天內擬進駐 500 兵，俄軍飛彈毀損德國駐烏使館",
+        metric: "荷姆茲近數週至少 15 艘商船遇襲；布蘭特原油獲利了結回落 2.5% 收 92.94 美元；俄 11 月汽油產量銳減 24%",
+        overviewBullet: "過去 24 小時地緣衝突出現新威脅維度與外交震盪：伊朗國安高層威脅將美國 AI 資料中心列為打擊目標並再炸一艘荷姆茲油輪，胡塞飛彈殘骸擊中沙國利雅德大樓釀 4 傷，美軍則公布加薩 500 人國際穩定部隊 60 天部署計畫、以色列組閣亦現推翻納坦雅胡轉機；歐洲端俄軍空襲波及德國駐基輔使館，烏克蘭無人機則重創俄國 24% 汽油日產能。",
+        lead: "中東與東歐衝突在過去 24 小時同步出現「打擊目標科技化」與「政局重組」的新變數。伊朗在持續封鎖與襲擾荷姆茲海峽之際，首度將威脅箭頭明確指向美國 AI 資料中心與資本市場；同時間美方宣布加薩國際維和部隊進駐時間表、以色列出現組閣破局轉機，而俄烏戰場則在外交使館受損與能源設施互炸中持續升級。",
+        keyFacts: [
+          "荷姆茲海峽戰事強度升至今年夏天以來最高點：伊朗革命衛隊海軍 12 月 3 日再宣稱一艘在美軍戰機護航下改道南線航行的油輪觸雷起火；《紐約時報》揭露自 11 月中旬以來伊朗已襲擊至少 15 艘商船，美軍日均攔截約 12 架伊朗無人機並於 72 小時內損失 3 架美方無人機；伊朗最高國安會主席 Mohsen Rezaei 更向 CNN 公開警告，已列出包含「美國 AI 資料中心」在內的經濟打擊清單，企圖重創美股與美國家庭財富（AP News、Democracy Now / NYT / CNN）。",
+          "波灣本土遇襲與加薩／以色列政局出現關鍵動向：葉門胡塞武裝發射的巡弋飛彈 12 月 3 日在利雅德遭攔截後碎片擊中辦公大樓致 4 人受傷，胡塞並宣稱襲擊沙國機場、東西輸油管線泵站與電廠；同日美軍駐加薩國際穩定部隊（ISF）指揮官 Jasper Jeffers 少將宣布已與摩洛哥、科索沃與阿爾巴尼亞達成協議，約 500 名部隊最快於 60 天內進駐加薩；以色列方面，前總理 Bennett 派系 6 名議員 12 月 3 日宣布與其決裂，轉而直接與 Gadi Eisenkot 協商組閣，使推翻納坦雅胡的少數政府方案重獲生機（AP News、Just Security / Reuters）。",
+          "油價於戰火升溫下因庫存與獲利了結出現短線急跌：受美國 EIA 商業原油庫存上升及年底流動性偏低拖累，12 月 3 日紐約 WTI 一月期貨下跌 3% 收每桶 84.36 美元、布蘭特（Brent）二月期貨回跌 2.5% 收 92.94 美元，結束連漲；但 Brent 未平倉合約已跌至 2024 年 9 月以來新低，且美銀估算各國回補處於 1982 年來最低點的戰略石油儲備，明年恐為每桶油價再添 10 至 20 美元溢價（Bloomberg / Rigzone）。",
+          "俄烏戰爭雙向打擊外交與能源核心：俄軍連兩日空襲基輔與烏克蘭各地已造成逾 25 人喪生，12 月 3 日清晨除炸毀基輔奧博隆購物中心釀至少 4 死，更波及德國駐基輔大使館建築，德國政府隨即召見俄國大使抗議；另一端，烏克蘭無人機持續癱瘓俄國煉油廠，業界估算俄國 11 月汽油日產量較 10 月銳減 24%（月產量由 340 萬噸跌至 250 萬噸、低於國內需求約兩成），迫使莫斯科 11 月海運進口 37 萬噸燃料並自白俄羅斯進口約 13 萬噸（Just Security、10 Things Global News）。"
+        ],
+        perspectives: {
+          industry: "伊朗將威脅範圍從實體油輪延伸至「AI 資料中心」，反映算力基建已正式被敵對國家視為與電網、輸油管同等級的戰略經濟命脈；海運與中東資料中心營運商（如阿聯與沙國樞紐）被迫同步升級防空與實體安保成本，而俄羅斯汽油產能受創 24% 也正改變歐亞成品油貿易流向。",
+          policy: "美軍促成 500 名多國部隊擬赴加薩，加上以色列政治光譜出現籌組後納坦雅胡政府的可能性，為中東戰火帶來潛在外交轉折點；然而華府內部同時面對國會 12 月 11 日政府關門大限與對伊朗戰爭預算爭議，美歐也因烏克蘭攔截俄國飛彈權限及外交使館受損而面臨防空攔截彈庫存告急的嚴峻考驗。",
+          market: "原油市場在 12 月 3 日出現「戰火升溫但油價急跌 2.5%–3%」的背離，主因年底前流動性薄弱、Brent 未平倉合約量萎縮至逾兩年新低，以及市場押注若以色列政權更迭可能緩和對伊朗全面開戰風險。但 92.94 美元的布蘭特油價年內漲幅仍達約 50%，使能源通膨隱憂並未消退。"
+        },
+        longTermImpact: "現代地緣衝突的打擊目標已正式涵蓋「雙重關鍵動脈」——傳統海運能源咽喉（荷姆茲海峽、煉油廠）與數位經濟核心（AI 資料中心、海纜與衛星網路）。若 2027 年各國同步啟動戰略石油儲備回補且以色列、俄烏停火談判反覆拉鋸，高波動能源價格與區域軍事威懾預算將持續擠壓全球財政空間。",
+        sources: [
+          { name: "AP News (12/3)", url: "https://apnews.com/article/mideast-israel-iran-saudi-yemen-december-3-2026-be41149543a64bbe6f48dde616505b0d" },
+          { name: "Bloomberg / Rigzone (12/3)", url: "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/" },
+          { name: "Just Security (12/3)", url: "https://www.justsecurity.org/166729/early-edition-december-3-2026/" },
+          { name: "Democracy Now / NYT (12/3)", url: "https://www.democracynow.org/2026/12/3/headlines" },
+          { name: "10 Things Global News (12/3)", url: "https://www.10things.news/p/10-things-global-news-3rd-december-48b" }
+        ]
+      },
+      {
+        id: "2026-12-04-imf-pboc-ai-macro-yields-yen",
+        rank: 4,
+        domain: "macro",
+        publishedWindow: "2026-12-03 至 2026-12-04",
+        title: "IMF 與中國央行罕見齊聲示警「1 兆美元 AI 循環融資」金融外溢風險；10 年期美債守 5.1% 高位、美日財長緊急通話穩匯",
+        metric: "AI 循環融資破 1 兆美元（2/3 靠債務）；10Y 美債升至 5.101%；Fed 單日 SRF 借款達 417 億美元",
+        overviewBullet: "IMF 總裁喬治艾娃與人行行長潘功勝 12/3 於上海同台警告 AI 熱潮正透過高槓桿與影子銀行放大系統性風險；金融市場在週五非農數據與下週 Fed 升息前夕緊繃，10 年期美債殖利率續升至 5.101%，美元強勢迫使美日財長 Bessent 與片山皋月 12/3 晚間視訊會談、人行人民幣中間價創 2022 年 7 月來最強。",
+        lead: "全球宏觀政策焦點在過去 24 小時正從單純對抗通膨，延伸至『AI 資本支出債務化』對金融穩定的潛在威脅。國際貨幣基金（IMF）與中國人民銀行 12 月 3 日罕見在金融風險議題上發出高度一致的警訊；與此同時，美國 10 年期公債殖利率續穩 5.1% 上方、聯準會常備回購流動性需求驟增，並迫使美日財長緊急通話遏止非美貨幣全面失血。",
+        keyFacts: [
+          "IMF 與中國人民銀行（PBOC）12 月 3 日於上海聯合舉辦「AI、貨幣政策與金融穩定」高階研討會：IMF 總裁喬治艾娃（Kristalina Georgieva）指出，AI 投資熱潮同時構成推升短期通膨的需求衝擊與高槓桿、集中度、循環融資（circular financing）及 AI 代理羊群效應等金融脆弱性，建議央行轉向情境分析框架並引用阿瑪拉定律警示短期過度樂觀的修正風險（Eurasia Review、第一財經）。",
+          "人行行長潘功勝同場直言，部分國家 AI 投資高度依賴高風險借貸與影子銀行，大型 AI 企業透過向中小企業放貸已形同「類金融機構」；據 IMF 估算，全球 AI 企業間循環融資規模已突破 1 兆美元，其中約三分之二仰賴債務融資，潘功勝則強調中國主要模型開發商較依賴股權融資且人行將維持支持性政策立場（Reuters、Xinhua、第一財經）。",
+          "美國債市在週五非農就業報告與 12 月 9 日 FOMC 會議前維持高壓：12 月 3 日 10 年期美債殖利率升至 5.101%（2 年期 4.882%、30 年期 5.435%）；市場預估 11 月非農新增就業將由 10 月的 16.5 萬放緩至 8.6 萬、失業率維持 4.1%，CME FedWatch 反映下週升息 1 碼機率達 91.5%、升息 2 碼機率 8.5%（CNBC）。",
+          "美元短期融資市場出現緊縮警訊：受月底美債交割推高隔夜回購利率（SOFR 突破 4%）影響，美國銀行與一級交易商日前單日向聯準會常備回購機制（SRF）借款高達 416.7 億美元（跨月兩日累計 648.2 億美元、連三日累計近 990 億美元），創今年最大單日規模（Reuters、Yahoo Finance、Polylog）。",
+          "跨國匯市防線全面緊繃：在日圓貶破 161 觸及四個月新低後，日本財務大臣片山皋月與美國財長貝森特（Scott Bessent）12 月 3 日晚間進行線上會談，使美元兌日圓由 161.50 附近回穩至 160.25–160.80 區間；同日人行將美元兌人民幣中間價設於 6.7052，創 2022 年 7 月以來最強人民幣中間價，印度央行亦傳連續兩日進場阻貶盧比（Kyodo News、FXStreet）。"
+        ],
+        perspectives: {
+          industry: "當 IMF 揭露「1 兆美元 AI 循環融資中有三分之二靠舉債」、且美債 10 年期殖利率站上 5.10%，高度仰賴私募信貸與設備抵押貸款（如 Crux AI 尋求 290 億美元融資、Zankore 31 億美元案）的 AI 算力擴張模式，正直接面對資金成本跳升與銀行放貸審慎化的雙重考驗。",
+          policy: "全球央行在「AI 需求推升短期通膨＋高油價＋關稅」與「非銀行金融體系（NBFI）高槓桿脆弱性」之間進退維谷。美中兩大經濟體雖在地緣政治與晶片上激烈對抗，但在上海 IMF 會議上罕見對 AI 金融監管與網安風險展現共同關注，而美日財長緊急通話亦顯示華府不樂見美元失控飆升衝擊盟友金融穩定。",
+          market: "12 月 3 日美股在殖利率 5.1% 壓力下呈現狹幅分化，標普 500 微漲 0.06% 收 7,405.98 點、那斯達克漲 0.34% 收 24,773.02 點，道瓊工業指數終結連七紅、下跌 100.45 點（-0.20%）收 51,156.87 點；接下來 12 月 4 日晚間公布的美國 11 月非農數據若顯著高於 8.6 萬人，恐立刻引爆市場對 Fed 12 月一次升息兩碼（50 bps）的恐慌定價。"
+        },
+        longTermImpact: "「AI 算力融資債務化」已正式從科技業資本支出議題升級為全球央行系統性金融風險監控核心。若 2027 年 AI 企業營收變現速度無法匹配 5% 以上無風險利率下的債務展期成本，龐大的循環融資與影子銀行貸款鏈可能成為繼 2008 年次貸或商業地產之後的新一輪跨市場波動引信。",
+        sources: [
+          { name: "Eurasia Review / IMF (12/3)", url: "https://www.eurasiareview.com/03122026-georgieva-ai-and-its-implications-for-monetary-policy-and-financial-stability-speech/" },
+          { name: "Reuters / PBOC (12/3)", url: "https://www.investing.com/news/economy-news/chinas-central-bank-to-assess-ai-impact-keep-policy-supportive-governor-says-5063096" },
+          { name: "CNBC (12/3)", url: "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html" },
+          { name: "FXStreet (12/3)", url: "https://www.fxstreet.com/analysis/katayama-bessent-call-saps-energy-from-yen-bears-202612031214" },
+          { name: "Reuters SRF (11/30)", url: "https://www.reuters.com/business/finance/us-banks-tap-fed-repo-facility-65-billion-month-end-funding-pressure-weighs-2026-11-30/" },
+          { name: "第一財經 Yicai (12/3)", url: "https://www.yicai.com/news/103467048.html" }
+        ]
+      },
+      {
+        id: "2026-12-04-uk-amr-nuclear-openai-un-elnino",
+        rank: 5,
+        domain: "climate",
+        publishedWindow: "2026-12-03",
+        title: "英國官方力挺歐洲首座「12 座先進模組化核電」大案；OpenAI 遭環境法組織告上聯合國人權理事會，WMO 證實創紀錄聖嬰延續至明年",
+        metric: "英 Hartlepool 960 MW（供 150 萬戶、£125 億效益）；OpenAI 2026–2030 碳排估達 1.158 億噸",
+        overviewBullet: "英國能源安全與淨零部 12/3 正式將 Centrica 與 X-energy 的 12 座 Xe-100 先進模組化反應爐納入官方先進核能管線，鋪路政府合約補貼；同日 ClientEarth 向聯合國人權理事會控告 OpenAI 算力碳排侵害人權，而 WMO 確認本輪聖嬰創 1950 年來最強並持續至至少 2027 年 3 月，澳洲卻同日核准大型煤礦延役至 2040 年代。",
+        lead: "在地球剛創下單月升溫突破 +2°C 紀錄的隔日，全球氣候與能源戰場進一步分化為兩條截然不同的路徑：一方面，AI 資料中心暴增的用電與碳排首度被以「國際人權申訴」告上聯合國；另一方面，各國政府面對電網與氣候物理極限，正加速透過國家融資力挺次世代模組化核能，或在電力安全考量下延後淘汰化石燃料。",
+        keyFacts: [
+          "英國能源安全與淨零部（DESNZ）12 月 3 日宣布，由 Centrica 與美國 X-energy 合作於英格蘭東北部 Hartlepool 興建最多 12 座第四代 Xe-100 高溫氣冷先進模組化反應爐（AMR）的計畫，成為首個獲政府原則性背書並納入《英國先進核能管線》的開發案；該廠總容量 960 MW，足供最多 150 萬戶用電、創造至多 2,500 個就業機會並預計帶來逾 125 億英鎊經濟效益（整體 6 GW 國家艦隊潛在價值逾 400 億英鎊），官方將隨即洽談合約收入支持與國家財富基金融資（GOV.UK、Centrica、BBC）。",
+          "AI 算力排放首度成為聯合國人權申訴標的：國際環境法組織 ClientEarth 與智庫 Leitmotiv 12 月 3 日公布已向聯合國人權理事會（UNHRC）特別程序提交申訴，指控 OpenAI 規劃至 2030 年達 30 GW 算力卻未公布減碳退場路徑，已危及水資源、糧食與生存人權；Leitmotiv 模型推估 OpenAI 2026–2030 年相關排放恐額外釋放約 1.1578 億公噸 CO₂ 當量，超越挪威與愛爾蘭兩國年排放總和（ClientEarth、The Verge）。",
+          "聯合國世界氣象組織（WMO）12 月 3 日正式確認，本輪聖嬰現象（El Niño）已成為自 1950 年有紀錄以來最強烈的一次，預期於 2026 年 12 月至 2027 年 1 月達峰並至少持續至 2027 年 3 月；WMO 秘書長 Celeste Saulo 表示全球氣候指標已「完全破表（off the charts）」（Just Security / BBC、World Watch）。",
+          "亞太能源轉型出現政策拉扯：Bloomberg 12 月 3 日報導，澳洲政府批准一項大型煤礦專案延役開採至 2040 年代，與其減碳承諾形成對比；同日澳洲能源市場委員會（AEMC）年度報告則警告，若再生能源、儲能與輸電網建設延誤並遇老舊煤電廠除役，澳洲住宅電價至 2036 年恐上漲 20%（Bloomberg）。"
+        ],
+        perspectives: {
+          industry: "AI 資料中心對穩定、低碳且可提供高溫製程蒸汽的基載電力需求，正實質加速第四代高溫氣冷模組化核電（如 X-energy Xe-100）從研發走向政府背書商轉；同時，OpenAI 因未發布完整碳排與用水揭露報告而被訴諸聯合國機制，倒逼超大規模雲端與 AI 業者未來必須把「電力碳強度與揭露透明度」納入選址與融資標準。",
+          policy: "全球能源政策呈現高度務實與分裂並存：英國工黨政府透過納入 Advanced Nuclear Pipeline 與國家財富基金對接，替民營核電建置降低早期風險；聯合國人權專家雖無強制裁決權，但其「指控信」與法理釐清可能成為未來各國法院氣候訴訟的新判例彈藥；澳洲「一邊核准煤礦延役、一邊警告電網延誤將漲電價」則凸顯工業國在減碳與供電安全間的政治拉扯。",
+          market: "核能供應鏈（SMR／AMR 開發商、鈾燃料與英國本土製造商）因英國官方正式啟動補貼與融資談判而獲得長線政策確定性；相反地，缺乏明確淨零路徑與透明能耗揭露的 AI 營運商，未來在歐盟綠色債券、機構 ESG 資金與各州電網併網審查上將承受更高的合規溢價。"
+        },
+        longTermImpact: "2027–2030 年將是「AI 算力指數級擴張」與「氣候法律問責及實體熱浪極端化」正面碰撞的關鍵五年。單靠風電與光電已無法同時應對紀錄級聖嬰帶來的電網尖峰與 AI 耗電，促使英美等國加快把先進模組化核能納入國家基建融資，而環境組織改走人權訴訟途徑也預示企業氣候揭露將從自願 ESG 報告轉向法律攻防戰場。",
+        sources: [
+          { name: "GOV.UK (12/3)", url: "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed" },
+          { name: "Centrica (12/3)", url: "https://www.centrica.com/media-centre/news/2026/centrica-and-x-energy-first-to-be-accepted-onto-uks-advanced-nuclear-pipeline/" },
+          { name: "BBC News (12/3)", url: "https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo" },
+          { name: "ClientEarth (12/3)", url: "https://www.clientearth.org/latest/press-office/leading-ai-company-openai-faces-legal-action-over-climate-impact/" },
+          { name: "The Verge (12/3)", url: "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate" },
+          { name: "Bloomberg (12/3)", url: "https://www.bloomberg.com/news/articles/2026-12-03/australia-allows-coal-project-to-keep-producing-into-2040s-despite-climate-goals" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-03",
     weekday: "週四",
     window: "2026/12/02 12:00 – 12/03 12:00 (UTC+8)",
