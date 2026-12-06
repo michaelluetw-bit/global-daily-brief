@@ -3,6 +3,171 @@
 // 每次更新後必須執行：node /Users/michael/Documents/global-daily-brief/scripts/validate-editions.mjs
 window.GLOBAL_BRIEF_EDITIONS = [
   {
+    date: "2026-12-06",
+    weekday: "週日",
+    window: "2026/12/05 08:00 – 12/06 08:00 (UTC+8)",
+    headline: "SK 海力士撤 450 億美元紐約晶圓廠、OpenAI 改以「時間折現營收」為北極星；AI 實驗室提早 2027 遷移後量子加密，荷姆茲戰火延燒阿聯外海",
+    themeSummary: "過去 24 小時全球政經與科技格局圍繞『算力資本現實檢驗』與『安全邊界急遽收緊』兩條主軸展開：SK 海力士因美方遲未核准大連廠設備許可且 NAND 市況轉弱而取消紐約州 450 億美元建廠案，美光亦全面退出手機 NAND 轉攻資料中心 SSD，OpenAI 則在營收失利後由總裁 Greg Brockman 下令全面聚焦「時間折現營收」，中國階躍星辰與無問芯穹亦因上海政壇整肅暫停赴港 IPO；資安端 OpenAI 與 Anthropic 週六罕見發表聯合聲明將 PQC 遷移提前至 2027 上半年，同時美方懷疑中國駭客藉開源 AI 代理工具 Artex 攻入 CIA 與 FBI 網路；地緣與宏觀面則見波灣油輪襲擊外溢至阿聯外海、卡達揭露今年荷姆茲斷航已造成數百億美元損失，以及下週 Fed 與加拿大央行打頭陣的全球年底升息浪潮。",
+    overviewLead: "本期 5 則事件貫穿 AI 供應鏈與商業化重估、AI 密碼學與代理網攻防線、波灣外海戰火與國防預算拉鋸、全球央行緊縮與亞股震盪，以及能源長線損耗與美國資料中心電網立法五大軸線：",
+    stories: [
+      {
+        id: "2026-12-06-skhynix-ny-openai-memo-micron",
+        rank: 1,
+        domain: "ai",
+        publishedWindow: "2026-12-04 至 2026-12-06",
+        title: "SK 海力士取消紐約州 450 億美元 NAND 建廠計畫、中國階躍星辰與無問芯穹暫停赴港 IPO；OpenAI 備忘錄改以「時間折現營收」衝刺上市，美光退出手機 NAND",
+        metric: "SK 海力士撤出 450 億美元（潛在千億）紐約專案；OpenAI 12 億 WAU 轉向營收北極星；TeraWulf 擬發債 50 億美元建 401 MW 機房",
+        overviewBullet: "繼前日 NVIDIA 延遲 10-Q 與 OpenAI 營收落後重創算力股後，半導體與 AI 資本版圖再迎結構重組：SK 海力士旗下 Solidigm 因遲未獲美國商務部大連廠設備出口許可加上 NAND 報價轉弱，正式終止紐約州 450 億美元設廠用地選項；OpenAI 總裁 Greg Brockman 致信員工宣布以「時間折現營收」取代活躍用戶為核心指標；美光 CEO 證實已幾乎退出手機 NAND 全面重壓高毛利資料中心 SSD，而中國 AI 新創階躍星辰與無問芯穹則受前上海市委書記陳吉寧案牽連暫停香港 IPO。",
+        lead: "延續前一日 OpenAI 年化營收停滯於 500 億美元所引爆的算力股拋售潮，過去 24 小時全球 AI 硬體與模型生態系浮現更深層的結構調整：美中出口管制博弈直接迫使韓國記憶體大廠放棄百億美元級美國設廠案，記憶體巨頭全面切斷消費性手機儲存產線以擠出資料中心容量，而領先 AI 實驗室則同步在美國進入「半年衝刺商業變現」、在中國遭遇「地方國資監管凍結上市」的雙重分水嶺。",
+        keyFacts: [
+          "路透社與紐約州政府 12 月 4 日至 5 日證實，SK 海力士（SK Hynix）美國子公司 Solidigm 已正式放棄在紐約州北部馬西（Marcy）興建原規劃投資 450 億美元（長期潛在規模達 1,000 億美元）兩座 NAND 快閃記憶體廠的計畫並終止土地租賃選項；主因是華府遲未核准其將美製晶片設備運往中國大連廠擴產的出口許可，加上美國聯邦稅收抵免將於年底到期、11 月起 NAND 全線報價走跌且中國雲端商大幅砍單（TrendForce 估 2027 年 NAND 將轉為供過於求）（Reuters、The Straits Times）。",
+          "紐約州長 Kathy Hochul 發言人直言「遺憾川普政府未能替這筆投資與數千個高薪工作掃清障礙」；SK 海力士與 Solidigm 則表態正重新評估全球各地擴產選項，目前尚未定案（The Straits Times、Investing.com）。",
+          "在《華爾街日報》披露 OpenAI 截至 11 月底年化營收停留在 500 億美元、落後第四季目標近兩成後，彭博社取得 OpenAI 總裁 Greg Brockman 於 12 月 3 日發給全體員工的內部備忘錄：Brockman 下令在明年預期 IPO 前，以「時間折現營收（time-discounted revenue）」取代每週活躍用戶（目前達 12 億、其中 1 億為付費訂戶）作為公司唯一「北極星」商業指標，並要求多數專案縮短至 6 個月規劃期以提升算力變現效率（Bloomberg / Yahoo Finance UK）。",
+          "記憶體供應鏈持續向 AI 伺服器極端傾斜：美光（Micron）執行長 Sanjay Mehrotra 在第 30 屆瑞銀（UBS）全球科技與 AI 大會證實，繼 2025 年 12 月撤出 Crucial 零售品牌後，美光目前「已幾乎退出手機 NAND 市場（pretty much out of mobile NAND）」，將 3D NAND 晶圓產能全力轉往高毛利、具長期供貨合約的 AI 資料中心 SSD（僅保留 LPDDR5X 與 LPDDR6 手機記憶體）（Tom's Hardware、AppleInsider）。",
+          "另端大型算力基建持續高度舉債擴張：英國《金融時報》與路透社報導，資料中心開發商 TeraWulf 擬透過摩根士丹利啟動約 50 億美元高收益債券發行（搭配 10 億美元股權），興建肯塔基州 Hawesville 250 英畝（401 MW）園區以租予 Anthropic（由 Google 擔保租金）；而中國 AI 版圖則遭政治整肅波及，路透社獨家指出隨前上海市委書記陳吉寧於 11 月 24 日落馬受查，獲上海國資與規模 22 億美元「上海未來產業基金」投資的階躍星辰（StepFun）與無問芯穹（Infinigence）雙雙暫停香港 IPO 計畫（Reuters、Investing.com）。"
+        ],
+        perspectives: {
+          industry: "SK 海力士撤出紐約州與美光放棄手機 NAND 揭示同一現實：在關稅、出口許可審查與消費電子疲軟的三重夾擊下，記憶體大廠寧可捨棄消費端市占與政治敏感的美國新建案，也要把有限資本與晶圓集中於利潤率最高、客戶願簽長約的資料中心 HBM 與企業級 SSD；對蘋果與安卓手機廠而言，未來數季零組件議價空間將進一步收窄。",
+          policy: "SK 海力士案例顯示美國對中半導體設備禁令正在產生「回力鏢效應」——當韓國業者被要求在「取得中國大連廠設備許可」與「赴美設廠」之間二選一時，美方若不願放行在華舊廠升級，反而會讓千億美元級美國本土製造投資落空；而上海陳吉寧案牽動 StepFun 與無問芯穹暫緩上市，也暴露中國 AI 新創高度仰賴地方政府基金背書所伴隨的政策合規風險。",
+          market: "OpenAI 內部把規劃週期砍半至 6 個月並明訂營收為北極星，與 TeraWulf 押注 Anthropic 能否取得投資級信評以發行 50 億美元垃圾債形成鮮明對比：2027 年一級與二級市場對 AI 公司的定價標準，已徹底從「模型參數與用戶數」切換為「自由現金流折現與租戶信用品質」。"
+        },
+        longTermImpact: "當 SK 海力士放棄紐約州 450 億美元計畫、SK 與三星面臨長江存儲競爭與 2027 年 NAND 過剩預警，全球儲存與算力基建將進入『高集中度、高合規門檻』的淘汰賽。能夠撐過 2027 年利率高檔與融資檢驗的，將只有具備確定企業級現金流（如資料中心長約與主權／雲端巨頭擔保）的少數贏家，而消費性電子則將長期承擔記憶體產能被 AI 排擠後的成本溢價。",
+        sources: [
+          { name: "The Straits Times / Reuters (12/5)", url: "https://www.straitstimes.com/world/united-states/sk-hynix-drops-plans-for-us45-billion-chip-factory-in-new-york" },
+          { name: "Investing.com / Reuters — SK Hynix (12/4)", url: "https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332" },
+          { name: "Yahoo Finance UK / Bloomberg — OpenAI Memo (12/4)", url: "https://uk.finance.yahoo.com/news/openai-tells-staff-target-revenue-190843411.html" },
+          { name: "Tom's Hardware — Micron Mobile NAND (12/5)", url: "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6" },
+          { name: "Reuters — TeraWulf $5B Bonds (12/4)", url: "https://www.reuters.com/5f374b32b07b/technology/ai-data-center-firm-terawulf-looks-raise-5-billion-bonds-ft-reports-2026-12-04/" },
+          { name: "Investing.com / Reuters — StepFun & Infinigence (12/4)", url: "https://www.investing.com/news/stock-market-news/exclusivechinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-5066705" }
+        ]
+      },
+      {
+        id: "2026-12-06-openai-anthropic-pqc-artex-mi6",
+        rank: 2,
+        domain: "tech",
+        publishedWindow: "2026-12-05 至 2026-12-06",
+        title: "OpenAI 與 Anthropic 週六聯合證實 AI 發現網路加密數學弱點並提前至 2027 遷移；疑中國駭客藉 AI 工具「Artex」攻入 CIA 與 FBI",
+        metric: "OpenAI／Anthropic 提前數年至 2027 H1 遷移 PQC；Artex 滲透 CIA／FBI 最快低於 3 小時且曝露逾 1,600 控制台",
+        overviewBullet: "繼週三八大巨頭與 NSA 聯手示警後，OpenAI 與 Anthropic 於美東時間 12/5 週六發布罕見聯合聲明並協同白宮國情局（ODNI）喊話安撫市場，首度證實未公開模型分別發現現行網路加密底層數學既有弱點，決定將系統遷移至 NIST 後量子加密的時程大幅提前至 2027 年上半年；同日《紐約時報》與路透社揭露中國關聯駭客疑使用開源 AI 代理攻擊框架「Artex」滲透 CIA 與 FBI 網路，英國 MI6 處長 Blaise Metreweli 亦於杜哈論壇警告 AI 正帶來「潛在災難性風險」。",
+        lead: "過去 24 小時內，全球數位安全與人工智能治理同時在「防禦性密碼學揭露」與「進攻性 AI 代理實戰」兩個方向突破臨界點。一方面，OpenAI 與 Anthropic 罕見同聲證實旗下測試中模型攻破傳統加密數學結構的盲點，並與川普政府聯合降溫市場恐慌；另一方面，外媒披露開源 LLM 驅動駭客平台 Artex 已疑似被國家級行動者用於連環攻破美國最高情治機關網路，證明自主 AI 網攻不再只是實驗室假設。",
+        keyFacts: [
+          "OpenAI 與 Anthropic 12 月 5 日同步發表《密碼學近期進展聯合聲明》，首度公開承認雙方研究人員近數月測試「未公開模型」時，各自獨立在保護現行網際網路的加密數學問題中發現既有弱點（與 Anthropic 稍早發表的晶格密碼論文無關）；兩家公司與白宮國家情報總監（ODNI）Jay Clayton 協調安撫公眾，強調該弱點不影響 NIST 後量子加密（PQC）標準、對大眾無立即威脅，並宣布將自身 PQC 遷移計畫從數年後「大幅提前至 2027 年上半年」，同時限制技術細節與強化商用及內部模型護欄（OpenAI、Reuters、Axios）。",
+          "《金融時報》與 Techmeme 指出，美國國安局（NSA）近期已要求 OpenAI 與 Anthropic 暫停部分密碼破解研究，並將後續作業限縮至少數與局方密切配合的小組；美方官員向 Axios 坦言當前面臨「既須督促企業加速換代、又不能引爆擠兌恐慌或讓敵對勢力獲利」的資訊披露難題（Axios、Techmeme / FT）。",
+          "《紐約時報》與路透社 12 月 5 日報導，美國官員懷疑與中國有關聯的駭客組織已利用開源 LLM 驅動代理式攻擊框架「**Artex**」，成功入侵包括中央情報局（CIA）、聯邦調查局（FBI）與美國農業部（USDA）在內的多個聯邦機構敏感網路；FBI 先前於 11 月 13 日警示該工具自 8 月起已被用於金融、半導體、能源與政府機構，能將偵察到取得特權存取的流程壓縮至不到 3 小時，雖原作者「Autumn-27」已於 10 月將程式庫自 GitHub 下架，但分叉版本與付費版「Artex Pro」流竄且 11 月初網路上仍可掃描到逾 1,600 個公開控制台（Times of Israel / Reuters、TopFive / FBI）。",
+          "中國駐美使館否認上述報導並批其為出於政治動機的假訊息，FBI 與白宮未回應置評，美國眾院國土安全委員會首席民主黨議員 Bennie Thompson 則呼籲重建因裁員與近兩年缺正式局長而削弱的 CISA 戰力；另據《金融時報》引述蘭德公司（RAND）評估，OpenAI 與 Anthropic 自身模型安全防禦仍處於「5 級標準中的第 3 級或以下」，易遭國家級駭客攻擊，Anthropic 則反駁 RAND 並未取得其內部系統存取權（Times of Israel / Reuters）。",
+          "英國秘密情報局（MI6）新任女處長 Blaise Metreweli 12 月 5 日在卡達杜哈論壇（Doha Forum）發表上任後第二次公開演說，直言全球正進入困難時期，MI6 正追蹤 AI 加速化學／生物武器、自主武器、關鍵基礎設施攻擊與破解現行密碼學的「潛在災難性風險」，並呼籲美歐必須與中國政府對話建立安全護欄，確保「人類而非演算法維持最終控制權」（Jerusalem Post / Reuters、AP News）。"
+        ],
+        perspectives: {
+          industry: "OpenAI 與 Anthropic 把企業內部 PQC 遷移時程猛砍至 2027 年上半年，將迫使全球雲端、金融機構、API 供應商與開源密碼函式庫全面跟進壓縮換代時程；同時 Artex 證明駭客已無需自訓模型，只要把開源代理框架（如 DeepSeek、Claude、GPT 均可接駁）對準企業邊緣系統與第三方供應商入口即可規模化自動化滲透，傳統人工 SOC 防禦反應速度已完全不敷使用。",
+          policy: "ODNI 與 AI 雙雄週六的聯合公關行動標誌白宮「SI Force（超級智慧工作組）」開始主導前沿風險的政府與民間協同披露機制，但國安局要求實驗室暫停密碼破解研究也引發密碼學界如圖靈獎得主 Shafi Goldwasser 等人警告「封鎖合法測試無助於阻止敵對國家發現同樣弱點」；另一方面，CIA 與 FBI 疑遭 AI 工具滲透更將加大美國國會重整 CISA 與強制聯邦供應鏈導入自主 AI 偵防的政治壓力。",
+          market: "雖聯合聲明暫時緩解「網銀將被立即破解」的極端恐慌，但資安基礎設施強制換代潮已確立——後量子硬體安全模組（HSM）、零信任邊緣防禦與自動化攻擊面管理（ASM）供應商享有長期訂單能見度；相反地，難以在短時間內完成硬分叉升級簽章演算法的去中心化加密貨幣網路，仍面臨機構資金的持續折價壓力。"
+        },
+        longTermImpact: "2026 年底這場雙重安全警報宣告「AI 既能拆解數學防線、也能替代初階駭客大規模自動化入侵」的時代正式來臨。未來三年全球科技業的合規重心將從「模型內容審查」轉向「前緣模型存取權限軍事級控管、全網 PQC 底層協議重建，以及對抗自主 AI 代理的機器對機器（AI vs. AI）即時防禦架構」。",
+        sources: [
+          { name: "OpenAI — Joint Statement (12/5)", url: "https://openai.com/index/joint-statement-recent-advances-cryptography/" },
+          { name: "Reuters via Investing.com (12/5)", url: "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120" },
+          { name: "Axios — ODNI & AI Labs (12/5)", url: "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears" },
+          { name: "AP News — Encryption Weaknesses (12/5)", url: "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592" },
+          { name: "Reuters via Times of Israel — Artex & RAND (12/5)", url: "https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/" },
+          { name: "Reuters via Jerusalem Post — MI6 Doha Speech (12/5)", url: "https://www.jpost.com/international/article-917172" }
+        ]
+      },
+      {
+        id: "2026-12-06-hormuz-uae-tankers-doha-budget",
+        rank: 3,
+        domain: "geopolitics",
+        publishedWindow: "2026-12-05 至 2026-12-06",
+        title: "荷姆茲戰火外溢阿聯外海、伊朗稱再炸 5 艘違規油輪；杜哈論壇揭俄烏 160 萬傷亡實況，川普力推 1.5 兆美元國防預算遭國會澆冷水",
+        metric: "阿聯富查伊拉外海 4 起油輪襲擊事件、IRGC 稱 5 艘油輪爆炸；MI6 估俄軍 160 萬傷亡年僅奪 0.3% 領土；美 1.5 兆軍費卡關",
+        overviewBullet: "中東海上衝突在過去 24 小時突破海峽邊界：英國海事機構證實阿聯富查伊拉與迪巴外海接連發生 4 起油輪遇襲事件致起火傷員，伊朗革命衛隊更宣稱東荷姆茲 5 艘「非法轉運」油輪爆炸起火，同時美軍證實再毀伊朗布雷無人艇且一架 F-16 在阿曼外海墜毀；外交與軍事預算端，MI6 處長於杜哈論壇指伊朗恐重啟戰端並揭露俄軍累計 160 萬傷亡，歐烏北約聯合促俄無拖延展開和談卻遭俄軍發射 25 枚飛彈與 123 架無人機報復，川普則於雷根論壇力促 1.5 兆美元國防預算卻遭兩黨議員質疑來不及在 12/11 大限前過關。",
+        lead: "邁入第十個月的美以伊戰爭在過去 24 小時出現危險的地理外溢，多艘油輪接連在荷姆茲海峽南側的阿聯阿曼灣外海遇襲，正考驗美軍護航與波灣繞道港口的實質安全；與此同時，杜哈論壇與加州雷根國防論壇同步映照出華府與歐洲在「美中俄伊多線施壓」與「美國國會財政授權倒數」之間的深刻落差。",
+        keyFacts: [
+          "英國海事貿易行動署（UKMTO）通報，12 月 4 日至 5 日阿聯阿曼灣戰略港口富查伊拉（Fujairah）與迪巴（Dibba）外海 9 至 18 海里處接連發生 4 起油輪遇襲事件，其中一艘巴拿馬籍下錨油輪遭不明拋射體擊中起火、3 名船員受傷送醫，週六清晨另一艘油輪再被擊中起火（火勢隨後撲滅）；同日伊朗革命衛隊（IRGC）海軍宣稱東荷姆茲有 5 艘關閉定位系統並走「未授權航線」進行船對船轉運的油輪爆炸起火，美聯社指相關畫面暫難獨立核實（Al Jazeera、L'Orient Today / AFP、AP News）。",
+          "紅海與美伊海空交鋒同步升級：葉門胡塞武裝發射彈道飛彈擊中沙烏地法拉桑港（Farasan）碼頭，沙國空襲沙那與薩達省造成 2 死 6 傷；美國總統川普與美軍中央司令部（CENTCOM）證實一架 F-16 戰機在阿曼外海因故墜毀（飛行員彈射平安獲救、伊朗官員聲稱數據顯示係遭美機誤擊），美軍並再度擊毀一艘伊朗布雷無人艇（11 月 29 日以來第 2 艘），且近日已護航逾 4,000 艘商船載運逾 20 億桶原油通過海峽（AP News、Xinhua / CENTCOM）。",
+          "在杜哈論壇上，伊朗外長阿拉格齊（Abbas Araghchi）警告美軍增兵與制裁使情勢「隨時可能失控」，德黑蘭重申唯有滿足 7 項先決條件才重開海峽；英國 MI6 處長 Blaise Metreweli 則指伊朗挾持荷姆茲與重整軍備恐導致戰爭重啟，同時公開英國情資估計俄羅斯自入侵烏克蘭以來累計傷亡達 160 萬人（月均 5 萬死傷）、今年卻僅奪取 0.3% 烏克蘭領土，迫使俄方在歐洲擴大破壞、暗殺與 AI 假訊息認知戰（AP News、World Watch、Jerusalem Post）。",
+          "俄烏停火角力加劇：在美國特使 Steve Witkoff 與 Jared Kushner 12 月 4 日與歐盟、歐洲五強（E5）、北約及烏克蘭視訊磋商戰後安全保障後，歐洲與烏克蘭 12 月 5 日聯合發聲要求俄羅斯「毫不拖延商定和談日期」；克宮隨即表態拒絕「意在延續戰爭的歐洲參與」，俄軍並於 12 月 4 日至 5 日跨夜向基輔民宅與卡尼夫（Kaniv）水力發電廠發射 25 枚巡弋飛彈、彈道飛彈與 123 架無人機，釀至少 4 死（UNN、Argus、Newsquawk）。",
+          "川普 12 月 4 日晚間成為首位在雷根國防論壇演說的在任總統，隔日國防部長 Pete Hegseth 亦在同場將 2027 年度 1.5 兆美元國防預算（含 1.15 兆基礎預算與 3,500 億美元協調案）定調為抗衡中國擴軍與補充飛彈庫存的「絕對必要條件」；然而隨美國政府臨時撥款將於 12 月 11 日到期且民主黨將於明年 1 月接掌兩院，共和黨眾院軍委會主席 Mike Rogers 與民主黨參議員 Chris Coons、Ruben Gallego 皆直言 3,500 億協調案「已無時間通過」，國會正轉向協商納入有限彈藥補強但限制對伊朗進攻動武資金的跨黨派權宜方案（Fox News、Breaking Defense）。"
+        ],
+        perspectives: {
+          industry: "富查伊拉外海是波灣產油國為了繞開荷姆茲海峽、經阿聯陸上輸油管線（ADCOP）出口的關鍵替代錨地；一旦連富查伊拉外海 9–18 海里內也遭拋射體頻密襲擊，等同封堵中東原油『陸管繞道海運』的最後安全閥，將直接墊高印度洋航線的戰爭險保費與船期不確定性。",
+          policy: "川普與赫格塞斯在國防論壇強推 1.5 兆美元軍費，正面撞上美國國會權力交接前夕的『跛鴨會期』現實——民主黨議員準備以『同意彈藥補庫＋限縮對伊朗開戰經費』交換 12 月 11 日免於關門；若成案，將實質限縮白宮 2027 年對中東發動新一輪大規模軍事行動的財政自主權。",
+          market: "儘管波灣雙向襲擊頻繁，但美方宣稱已護航逾 4,000 艘商船加上美國國內原油產量創紀錄，暫時壓抑油價出現失控飆漲；然而 MI6 公開的俄軍高戰損比與俄軍針對烏克蘭水電大壩的夜間攻勢，意味歐洲能源與國防工業訂單在 2027 年仍無降溫空間。"
+        },
+        longTermImpact: "海灣襲擊擴散至阿曼灣富查伊拉外海與美國國內對伊朗戰爭預算的政治制衡，正共同塑造 2027 年中東局勢的兩難僵局：伊朗無力在正面戰場取勝但可透過低成本無人艇、水雷與代理武裝長期拖垮全球航運信任；美國則在國會財政緊箍咒下難以無限期升級戰事，迫使各方明年不得不回到『有條件降溫與區域安全框架』談判桌。",
+        sources: [
+          { name: "Al Jazeera (12/5)", url: "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says" },
+          { name: "AFP via L'Orient Today (12/5)", url: "https://today.lorientlejour.com/article/1556747/two-oil-tankers-attacked-off-uae-coast-some-injured.html" },
+          { name: "AP News — Mideast & Doha Forum (12/5)", url: "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c" },
+          { name: "UNN — EU/NATO/Ukraine Statement (12/5)", url: "https://unn.ua/en/news/europe-nato-and-ukraine-called-on-russia-to-hold-peace-talks-without-delay-following-a-meeting-with-the-us" },
+          { name: "Breaking Defense — Hegseth $1.5T (12/5)", url: "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/" },
+          { name: "Breaking Defense — OMB & Dems (12/5)", url: "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/" }
+        ]
+      },
+      {
+        id: "2026-12-06-global-hike-wave-kospi-lagarde-wef",
+        rank: 4,
+        domain: "macro",
+        publishedWindow: "2026-12-04 至 2026-12-06",
+        title: "全球央行年底升息潮倒數：Fed 與加拿大央行下週打頭陣、歐英日接棒；亞股遭 AI 拋售重擊韓股雙觸熔斷、WEF 全票推選拉加德掌舵",
+        metric: "Fed 與 BoC 下週料齊升 25 bps；韓 KOSPI 暴跌 5.01%（雙觸熔斷）、日經跌破 6 萬；BTC 失守 5 萬美元",
+        overviewBullet: "彭博社 12/5 彙整下週全球央行超級週：即便美國 11 月非農轉負，聯準會與加拿大央行仍預計於 12/9 率先各升息 1 碼（4.00–4.25% 與 2.75%），為 12/17 歐英央行與 12/18 日銀升息拉開序幕；金融市場在週末前已先遭 AI 估值修正重擊，韓股 KOSPI 暴跌 5.01%、KOSDAQ 跌 5.92% 雙觸賣方熔斷，日經失守 6 萬點，比特幣跌破 5 萬美元；歐洲體系則迎來重大人事交棒，世界經濟論壇（WEF）董事會全票推選現任 ECB 總裁拉加德於明年 3 月下旬出任新任主席。",
+        lead: "在美國 11 月非農就業意外負成長 6,000 人與印度央行率先升息 2 碼之後，全球金融市場週末正面臨『經濟成長疑慮與貨幣政策同步轉緊』的雙重擠壓。彭博社直指下週起美、加、歐、英、日五大已開發經濟體央行將接連迎來決議考驗，而亞洲科技權值股與加密貨幣市場已提前以劇烈去槓桿作為回應。",
+        keyFacts: [
+          "彭博社 12 月 5 日前瞻指出，聯準會（Fed）與加拿大央行（BoC）預計下週三（12 月 9 日）同步打響年底全球緊縮第一槍：市場高度定價 Fed 將再升息 25 個基點至 4.00%–4.25%（焦點將落在不附帶主席 Kevin Warsh 個人預測、由 18 位官員組成的最新 2027 年利率點陣圖與週四公布的 11 月 CPI），加拿大央行則因 Q3 GDP 年化成長 2.2% 優於預期、11 月新增就業 2.4 萬且失業率降至 6.4%，市場計入約九成機率再升息 1 碼至 2.75%（Bloomberg / SWI swissinfo、Newsquawk、ActionForex）。",
+          "隨後緊縮波浪將擴及歐亞：市場普遍預期歐洲央行（ECB）與英國央行（BoE）將於 12 月 17 日跟進升息，而日本央行（BoJ）12 月 18 日亦可能完成「五大央行接力升息」；消息人士向路透與彭博透露，日銀官員憂心明年生產成本、食品通膨與政府支出（《日經》報導東京正考慮每年最高 188 億美元家庭補貼）加上日圓貶破 161，恐令市場低估日銀升息風險（Bloomberg / SWI swissinfo、Newsquawk、Polylog）。",
+          "AI 商業化疑慮引發亞洲半導體股市劇烈震盪：受 OpenAI 營收落後報導拖累，韓國綜合股價指數（KOSPI）12 月 4 日自盤中大漲 2.98% 急轉直下、終場重挫 5.01%（-276.72 點）收 5,241.55 點，外資單日淨賣超 9,579 億韓元，三星電子挫 6.07%、SK 海力士跌 6.28%；KOSDAQ 同步下跌 5.92% 至 711.39 點，促使韓國交易所自 11 月 20 日以來首度同時啟動兩大市場「賣方側車（sell-side sidecar）」暫停程式交易 5 分鐘（Yonhap、KBS World）。",
+          "日經 225 指數同日下跌 2.70%（-1,665.17 點）收 59,944.73 點、失守 60,000 點心理關卡，鎧俠（Kioxia）重挫逾 6%；數位資產受雙重拋售與 AI 破解加密焦慮延燒衝擊，比特幣週五盤中跌破 50,000 美元整數關卡（2024 年 8 月以來首見）；中國人行則連續調節流動性，將人民幣中間價設在 6.7050 高位並展開 8,000 億元人民幣 3 個月期買斷式逆回購（Kunkafa / Nikkei、Argus、Zeng Macro）。",
+          "歐洲與全球經濟治理機構迎來重量級交接：世界經濟論壇（WEF）董事會 12 月 4 日至 5 日宣布全票通過邀請現任歐洲央行（ECB）總裁拉加德（Christine Lagarde）出任下一任主席，待 ECB 倫理委員會與管理委員會核准後，拉加德將於 2027 年 2 月 7 日提前卸任 ECB 職務並於 3 月下旬正式接掌 WEF（由貝萊德執行長 Larry Fink 與羅氏副董事長 André Hoffmann 暫代過渡共同主席），肩負創辦人 Klaus Schwab 退位後的組織重整重任（WEF、Reuters / Investing.com、SWI swissinfo）。"
+        ],
+        perspectives: {
+          industry: "韓股三星與 SK 海力士單日逾 6% 的急挫，反映亞洲半導體出口鏈對美國 AI 實驗室商業化進度的高度敏感；與此同時，日本與加拿大等貿易導向經濟體在面臨關稅與高油價雙重成本壓力下，又須面對國內央行接力升息，對高負債中小企業與房地產部門的融資壓力將在 2027 上半年顯著放大。",
+          policy: "本次聯準會主席 Kevin Warsh 拒絕提供前瞻指引、改由 18 位官員透過點陣圖釋放訊號的溝通模式，將與歐洲央行候任總裁 Pablo Hernández de Cos 下週赴歐洲議會聽證會、以及拉加德明年轉戰 WEF 形成對照——全球主要央行正同時面對「不能容忍通膨再度失錨」與「必須小心勿過度緊縮刺破 AI 信用泡沫」的極窄通道。",
+          market: "下週亞洲開盤將同時消化美股週五那斯達克跌 2.37% 與週末加密市場震盪的餘波，而週三（12/9）Fed 與加拿大央行決議後緊接著週四（12/11）美國 11 月 CPI 及日中韓貿易／通膨數據出爐，任何核心通膨未如預期降溫的訊號都可能迅速把 10 年期美債殖利率推回 5.1% 以上。"
+        },
+        longTermImpact: "2026 年 12 月的「五大央行接力緊縮測試」將驗證全球經濟在缺乏低利率潤滑下對 AI 資本支出的真實承載力。若美國與已開發國家被迫將政策利率維持在 4% 以上甚至於 2027 年繼續上調，過去兩年仰賴低息債務與高估值溢價運作的科技新創與主權財政赤字，都將面臨更殘酷的資產重定價。",
+        sources: [
+          { name: "Bloomberg via SWI swissinfo (12/5)", url: "https://www.swissinfo.ch/eng/fed%2c-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes/92493899" },
+          { name: "Yonhap News Agency — KOSPI (12/4)", url: "https://en.yna.co.kr/view/AEN20261204005352320" },
+          { name: "KBS World — Dual Sidecars (12/4)", url: "https://rki.kbs.co.kr/service/news_view.htm?Seq_Code=206029&lang=e" },
+          { name: "World Economic Forum — Lagarde (12/4)", url: "https://www.weforum.org/media/wef-votes-to-offer-position-of-chair-to-christine-lagarde" },
+          { name: "Reuters via Investing.com — WEF (12/4)", url: "https://www.investing.com/news/economy-news/christine-lagarde-elected-as-next-world-economic-forum-chair-5067794" },
+          { name: "ActionForex / TD Economics (12/5)", url: "https://www.actionforex.com/contributors/fundamental-analysis/663187-the-weekly-bottom-line-fed-hike-expected-next-week-despite-mixed-november-data/" }
+        ]
+      },
+      {
+        id: "2026-12-06-qatar-hormuz-lng-trump-grid-law",
+        rank: 5,
+        domain: "climate",
+        publishedWindow: "2026-12-04 至 2026-12-06",
+        title: "卡達能源部長揭荷姆茲戰災損失「數百億美元」且 LNG 產能 2029 年才全復；川普簽法強制 AI 資料中心自付電網費、十年估分攤 550 億美元",
+        metric: "卡達 17% LNG 產能停擺至 2029 年並年採購 3,000 萬噸境外 LNG；美 BAAJA 新法估讓資料中心多付 350 億美元輸電費",
+        overviewBullet: "卡達能源部長兼 QatarEnergy 執行長 Saad Al-Kaabi 12/5 在杜哈論壇坦言「真想把 2026 年從記憶中抹去」，揭露荷姆茲危機與飛彈襲擊已造成數百億美元損失、Ras Laffan 受損 17% LNG 產能須至 2029 年方能完全修復，卡達正大舉買進美國 LNG 打造境外貿易艦隊；政策端，川普正式簽署《兩黨美國負擔能力與就業法案》（BAAJA），強制 FERC 於 90 天內修法規定 AI 資料中心與加密礦場全額負擔電網擴容成本並繳納財務保證，迫使巨頭加速走向全額買單的孤島式供電。",
+        lead: "全球能源系統正同時承受『戰火切斷傳統咽喉』與『AI 算力耗電引發民怨立法』的雙重擠壓。過去 24 小時內，全球最大 LNG 出口國之一的卡達在杜哈公開長達三年的戰後修復代價並加速『去荷姆茲化』轉型；同一時間，美國聯邦層級首度通過具法律拘束力的電網成本分攤法規，終結科技巨頭長期將 AI 資料中心輸電基建費用轉嫁給一般家庭電費的時代。",
+        keyFacts: [
+          "卡達能源事務部長兼 QatarEnergy 執行長 Saad Sherida Al-Kaabi 12 月 5 日在杜哈論壇受訪表示，今年 3 月伊朗飛彈擊中拉斯拉凡（Ras Laffan）工業城兩條 LNG 生產線（第 4 與第 6 號線，佔卡達產能約 17%）與 Pearl 氣轉液（GTL）廠，加上荷姆茲海峽航運受阻，已造成卡達「數百億美元（billions and billions）」營收損失（先前估算年損約 200 億美元）；受損的 4、6 號 LNG 產線預計須耗時三年至 2029 年中至年底才能復產（不可抗力條款將持續至修復完成），北氣田南區與西區擴建亦因專用長交期設備卡在海峽外而延宕（QatarEnergy、CNBC、Euronews）。",
+          "為對沖荷姆茲風險，Al-Kaabi 宣布 Pearl GTL 廠已完成機械修復進入試車、數週內復產，北氣田東區（North Field East）亦維持 2027 上半年投產首條產線（全年至少 3 條新產線，目標總產能由 7,700 萬噸擴至 1.42 億噸）；卡達同時加快成為「全球最大 LNG 貿易商」，除了黃金通道專案的 1,100 萬噸，近期已另購約 700 萬噸美國 LNG、未來數月再買 700–1,000 萬噸，目標建立每年 2,500–3,000 萬噸非卡達產地交易量與約 200 艘 LNG 船隊，並呼籲國際立法禁止軍事打擊能源基礎設施（QatarEnergy、The National、CNBC）。",
+          "美國聯邦能源與電網政策出現里程碑式轉折：美國總統川普已於 12 月 3 日正式簽署《兩黨美國負擔能力與就業法案》（BAAJA / H.R. 2347），將今年 3 月大型科技業自願簽署的《費率保護承諾》正式升級為聯邦強制法規；法案責成聯邦能源監管委員會（FERC）於 90 天內（2027 年 3 月 3 日前）修訂輸電定價機制，強制 AI 資料中心與加密貨幣礦場全額負擔其衍生的新增電廠與跨州輸電升級成本（Yahoo News、Cryptopolitan、Unusual Whales）。",
+          "法案背景直指美國家庭長期變相補貼科技業：康乃爾大學研究顯示，2025 年美國四大區域電網新增與資料中心相關的 82.5 億美元電力基建成本中，業者僅自行負擔 38%，其餘 51.3 億美元由一般電網用戶與低收入家庭吸收；新法規定電力公司建置新線前必須向業者取得財務擔保（即使資料中心中途撤案或關廠仍須續付未攤提投資），各州亦獲授權對資料中心課徵較高電價以補貼民生電費，Grid Strategies 估計新制將讓資料中心十年內多承擔約 350 億美元（累計約 550 億美元）輸電成本（Yahoo News、Cryptopolitan）。",
+          "在新法與併網卡關壓力下，科技巨頭的「自帶電源（BYOP）」孤島化模式加快普及，卻也引發碳排與工安警訊：德州公用事業委員會（PUC）近日核准 El Paso Electric 斥資 5 億美元興建專供 Meta 且由 Meta 全額買單的 2027 年孤島式燃氣電廠，Google 亦承諾全額負擔喬治亞州 170 億美元資料中心電網成本；惟另一方面，xAI 旗下 Colossus 2 資料中心供氣管線近日因安全系統氣壓異常，在 20 分鐘內向大氣緊急排放約 219 公噸天然氣（Slicast / Utility Dive、Densanon）。"
+        ],
+        perspectives: {
+          industry: "卡達把貿易版圖大規模分散至美國墨西哥灣 LNG 並積極擴編 200 艘船隊，顯示中東能源巨頭已不再假設荷姆茲海峽能迅速恢復戰前安全常態；在北美電力端，BAAJA 立法徹底改變 AI 資料中心選址邏輯——過去挑電價便宜州「搭電網便車」的紅利終結，未來勝出者必須具備『自建機組、核電直供或全額預付輸電擔保』的強大資本實力。",
+          policy: "BAAJA 罕見獲得跨黨派壓倒性支持（先前獨立條文在眾院曾獲 417–3 通過），反映在 2026 年選舉年過後，「別讓選民替 AI 算力付電費」已成為華府最高政治共識；而卡達能源部長於杜哈呼籲制定全球公約全面禁止攻擊能源基建，則點出當前國際法在面對長期化非對稱飛彈與無人機戰時仍屬空白。",
+          market: "短期內卡達 LNG 17% 產能長達三年的修復期與北氣田南／西區延宕，加上歐亞冬季氣溫考驗，將繼續支撐美國本土 LNG 出口商與跨洋液化氣船運價；而在美國電力板塊，能幫超大規模雲端商提供表後直供（behind-the-meter）氣電、核電與長時儲能的獨立發電商，其長期議價權將明顯優於受限於傳統公用事業費率審查的業者。"
+        },
+        longTermImpact: "2026 年底這兩項發展勾勒出未來五年全球能源地緣與算力基建的共同底線：一方面，中東能源產區正透過跨洋貿易與境外投資加速分散單一海峽咽喉的系統性風險；另一方面，AI 算力擴張已正式被納入各國電網成本問責框架，在「資料中心自付基建＋物理電網壅塞＋氣候熱浪峰值」三重約束下，能否快速拿到乾淨且不擾民的專屬電力，將比擁有多少張 GPU 更直接決定下一階段 AI 競賽的勝負。",
+        sources: [
+          { name: "QatarEnergy — Al-Kaabi Doha Forum (12/5)", url: "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3932" },
+          { name: "CNBC — Qatar Billions Lost (12/5)", url: "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html" },
+          { name: "Euronews — LNG Expansion Delays (12/5)", url: "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-" },
+          { name: "The National — Pearl GTL & US LNG (12/5)", url: "https://www.thenationalnews.com/business/energy/2026/12/05/qatarenergys-damaged-facilities-to-be-back-online-ahead-of-schedule-energy-minister-says/" },
+          { name: "Yahoo News — Trump Signs BAAJA Grid Law (12/4)", url: "https://www.yahoo.com/news/politics/articles/trump-signs-law-making-ai-202821474.html" },
+          { name: "Cryptopolitan — $55B Grid Costs (12/5)", url: "https://www.cryptopolitan.com/trump-baaja-law-grid-costs-ai-data-centers/" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-05",
     weekday: "週六",
     window: "2026/12/04 08:00 – 12/05 08:00 (UTC+8)",
