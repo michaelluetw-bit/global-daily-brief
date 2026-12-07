@@ -3,6 +3,170 @@
 // 每次更新後必須執行：node /Users/michael/Documents/global-daily-brief/scripts/validate-editions.mjs
 window.GLOBAL_BRIEF_EDITIONS = [
   {
+    date: "2026-12-07",
+    weekday: "週一",
+    window: "2026/12/06 08:00 – 12/07 08:00 (UTC+8)",
+    headline: "美司法部與情治界就輝達案交鋒、台積電與 SK 海力士去依賴化；NSA 擬祭 1990 年代以來最嚴 AI 密碼管制，美股「23/5」上線遇川普怒催降息",
+    themeSummary: "過去 24 小時全球政經與科技格局聚焦『AI 安全國安化』與『金融市場結構衝擊』兩大主軸：美國司法部長 Todd Blanche 週日連上三大政論節目力挺 NVIDIA 無犯罪證據，卻遭 CBS 獨家披露 FBI 正依外國代理人法調查 Alice Huang 且參院情委證實啟動 702 條款截聽，迫使台積電與 SK 海力士加速分散約 19% 的單一客戶依賴；資安端路透社獨家揭露 NSA 擬要求 AI 密碼學研究員取得國安許可且優先呈報突破，Google 與 Anthropic 研發已實質停擺，同時中國公安查核揭露逾六成 AI 企業訓練數據違規；金融與地緣端則見華爾街週日晚正式啟動「23/5」近全天候交易並迎接川普「巨幅降息」喊話對決 12/9 升息共識、美軍在阿曼灣精準癱瘓闖關油輪並認誤擊己方 F-16，以及歐洲嚴冬「無風無光」令 11 國電價衝破 €500 歐元。",
+    overviewLead: "本期 5 則事件貫穿半導體與 AI 治理分歧、國安加密紅線與中國數據整頓、中東海上封鎖與巴國礦場襲擊、華爾街 23/5 交易與聯準會政治壓力，以及歐洲寒冬電力危機與聖嬰極端氣候五大軸線：",
+    stories: [
+      {
+        id: "2026-12-07-nvidia-doj-tsmc-skhynix-moorethreads",
+        rank: 1,
+        domain: "ai",
+        publishedWindow: "2026-12-06",
+        title: "美司法部長高調護航輝達與 CIA／FBI 外國代理人調查正面交鋒；FT 揭台積電與 SK 海力士加速去輝達依賴，摩爾線程交付 2 萬顆 GPU 算力叢集",
+        metric: "NVIDIA 佔台積電 19% 營收、SK 海力士 HBM 估達 70%；客製化 AI HBM 需求至 2028 年估增 35 倍；摩爾線程交付 2 萬顆 MTTS5000",
+        overviewBullet: "美國司法部長 Todd Blanche 週日連上三大電視台宣稱毫無證據顯示黃仁勳或 NVIDIA 違法，但 CBS 獨家披露 FBI 正依《外國代理人登記法》調查前 Megaspeed 高層 Alice Huang，參院情委副主席 Mark Warner 更證實曾透過 702 條款截聽兩人通訊；供應鏈端《金融時報》揭露台積電（19% 營收）與 SK 海力士（HBM 佔比估 70%）正加速轉向雲端巨頭客製化 ASIC 以分散風險，中國摩爾線程同日宣告完成單一叢集 2 萬顆 GPU 交付點亮。",
+        lead: "延續週五 NVIDIA 延遲 10-Q 財報與揭露台灣受控產品出貨合規複查的餘震，過去 24 小時這場風暴已演變為美國司法部與情報體系／國會之間的公開路線分歧，並實質推動全球半導體製造龍頭啟動『去單一買家集中化』策略。與此同時，中國國產 GPU 與台灣券商對 2030 年算力需求 24 倍的預測，也進一步凸顯 AI 硬體版圖的區域分化。",
+        keyFacts: [
+          "美國司法部長 Todd Blanche 於美東時間 12 月 6 日接連登上 NBC《Meet the Press》、CBS《Face the Nation》與 ABC《This Week》，強調司法部「完全沒有證據」顯示 NVIDIA 或執行長黃仁勳違反出口管制或獲川普特赦，並稱 NVIDIA 為「良好企業公民」，將晶片流向中國歸咎於下游第三地企業「偽造文件與虛構照片欺騙輝達」（過去一年半已起訴 17 名個人、明年 5 月開審一案）（CBS News、CNBC、NBC News、POLITICO）。",
+          "然而情報與執法實務卻出現另一條線索：CBS News 12 月 6 日晚間獨家報導，FBI 正調查前 Megaspeed 高層、中國籍女子 Alice Huang 是否違反《外國代理人登記法》（FARA）或 18 U.S.C. 951（未通報外國政府代理人罪）；參院情報委員會副主席 Mark Warner 同日在 CBS 公開批評黃仁勳稱不知晶片流向中國「不具公信力」，並證實情報界依《外國情報監視法》第 702 條款截獲涉及 Alice Huang 與美籍人士黃仁勳的通訊後，依程序移交國內執法單位（CIA 局長 John Ratcliffe 週六於雷根國防論壇亦公開證實向決策高層通報國安疑慮）（CBS News、CNBC）。",
+          "英國《金融時報》12 月 6 日指出，在黃仁勳醜聞、東南亞出貨暫停與美國會審查夾擊下，NVIDIA 佔台積電（2025 年報最大未具名客戶佔淨營收 19%，高於 2024 年的 12%；前十大客戶佔 78%）與 SK 海力士（2026 年前九月佔 14.79%，去年同期曾達 26.98%；CLSA 估其 HBM 銷售佔比更高達約 70%）近五分之一營收的集中風險全面浮現，迫使兩家亞洲巨頭加速擴大客源（FT / The Neural Feed、Benzinga）。",
+          "分散訂單的主要出口正來自雲端巨頭自研晶片：Counterpoint Research 預估，Amazon（Trainium）、Google（TPU）與 Microsoft（Maia）等客製化 AI 處理器帶動的 HBM 需求，2024 年至 2028 年將暴增 35 倍；SK 海力士已與 14 家客戶簽下長約鎖定 2027–2028 年逾半產能，並在美、日、台新設 AI 研發中心以對接多元架構，而台積電雖擁有不可替代的先進封裝優勢，亦將更積極配合大型 CSP 客製晶片流片（FT / The Neural Feed、Updater News）。",
+          "區域算力動態呈現兩極：中國 GPU 廠摩爾線程（Moore Threads）12 月 6 日公告已完成單一 AI 運算叢集 20,000 顆 MTTS5000 GPU 交付並全部通電運行，創該公司單案最大交付紀錄，將用於大模型訓練與推論（公司同時示警未來訂單仍有不確定性）；香港方面，凱基證券（KGI）12 月 6 日發表《2027 全球市場展望》反駁 AI 泡沫論，預估 2030 年全球 AI 算力需求將較現水準大增 24 倍、雲端商 2027 下半年轉為正自由現金流，帶動台股企業獲利 2027–2028 年維持近 30% 年成長，但也研判美國對中晶片管制在 2028 年大選前難望鬆綁（The Edge Singapore / Bloomberg、SCMP / Wisevoter）。"
+        ],
+        perspectives: {
+          industry: "無論司法部最終是否起訴 NVIDIA，單一客戶佔台積電 19% 營收與 SK 海力士高達 70% HBM 出貨的結構性脆弱已徹底暴露。當 Google、Amazon 與 Microsoft 的自研 ASIC（預估 HBM 需求至 2028 年翻 35 倍）開始進入大規模放量期，上游晶圓代工與記憶體廠將趁勢重塑議價權，擺脫對單一 GPU 霸主的過度綁定。",
+          policy: "Todd Blanche「護企定調」與參院情委及 FBI FARA 調查之間的張力，揭示華府行政與立法部門在「維持美國 AI 企業全球領先」與「防堵對中技術滲透」之間的路線分裂；同時 NVIDIA 上週五揭露正複查台灣受控產品出貨合規性，意味台灣伺服器與封測轉運鏈的出口文件審查將長期化、刑事化。",
+          market: "短期內 NVIDIA 補交 Q3 10-Q 財報（預計本週三前）與 12 月 17 日參院銀行委員會續審仍是半導體板塊最大波動源；但凱基預估台股企業受惠 AI 資料中心訂單將在未來兩年維持近三成獲利增速，顯示市場正逐步將「個別公司合規治理折價」與「實體算力長期資本支出」拆開定價。"
+        },
+        longTermImpact: "2026 年底這場圍繞 NVIDIA 的法遵與情報風波，正成為全球 AI 供應鏈走向『多極算力平台化』的催化劑：台積電與 SK 海力士加速擁抱 Google TPU、AWS Trainium 與 OpenAI／Broadcom 客製化 ASIC，將使 2027–2028 年的先進封裝與 HBM4 生態系不再只圍繞單一 CUDA 體系運轉，而中國本土 GPU 叢集（如摩爾線程萬卡級交付）則在出口封鎖下持續推進獨立技術棧。",
+        sources: [
+          { name: "CBS News — FBI Alice Huang FARA Probe (12/6)", url: "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/" },
+          { name: "CNBC — Blanche on Nvidia & Taiwan Review (12/6)", url: "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html" },
+          { name: "POLITICO — Blanche Breaks with Senators (12/6)", url: "https://www.politico.com/news/2026/12/06/blanche-defends-nvidia-hearing-national-security-01195222" },
+          { name: "FT / The Neural Feed — TSMC & SK Hynix Diversify (12/6)", url: "https://theneuralfeed.com/article/nvidia-s-top-chip-suppliers-move-to-cut-their-20-reliance-on-jensen-huang/0CUbNpQw" },
+          { name: "The Edge Singapore / Bloomberg — Moore Threads 20K GPUs (12/6)", url: "https://www.theedgesingapore.com/amp/news/tech/chinas-moore-threads-delivers-20000-gpus-ai-cluster" },
+          { name: "Wisevoter / SCMP — KGI 24x Compute Outlook (12/6)", url: "https://wisevoter.com/world/2026/12/06/kgi-projects-24-fold-ai-computing-demand-surge" }
+        ]
+      },
+      {
+        id: "2026-12-07-nsa-ai-crypto-curbs-china-police-btc",
+        rank: 2,
+        domain: "tech",
+        publishedWindow: "2026-12-06 至 2026-12-07",
+        title: "路透獨家：美 NSA 擬對 AI 密碼研究祭「國安許可與優先呈報」1990 年代以來最嚴管制；Google 與 Anthropic 研發停擺，中國公安查核逾六成 AI 企業數據違規",
+        metric: "Google 11 月起停擺密碼研究、Anthropic 10 月起凍結（中國估僅落後 90 天）；中國逾 60% 受檢 AI 企業數據異常；BTC 探 4.14 萬後止血",
+        overviewBullet: "路透社美東時間 12/6 傍晚獨家披露，美國國安局（NSA）正研擬自 1990 年代「密碼大戰」以來最嚴厲管制，擬要求業界 AI 密碼研究員取得政府安全許可並將重大破譯發現優先呈報 NSA，同時首度揭露 Google 與 Anthropic 分別於 11 月與 10 月應 NSA 要求幾乎停擺相關研究；另一端中國公安部 12/6 通報全國檢查逾 60% AI 企業存在訓練數據違規、逾 200 項服務網路安全不達標，比特幣則在 PQC 加速承諾安撫下自 41,400 美元兩年低點回穩。",
+        lead: "繼 OpenAI 與 Anthropic 週六聯合證實 AI 發現現行網路加密數學弱點後，美中兩大科技強權在過去 24 小時同步把 AI 治理收緊至『國家安全與執法管控』層級。美國情報部門被揭露已私下讓美國三大頂尖 AI 實驗室的密碼學研究陷入停頓並研擬制度化安全許可管制；中國則由公安部網安局出面，將 AI 監管從內容審核推進至訓練數據溯源與底層系統防護。",
+        keyFacts: [
+          "路透社（經 CNBC 12 月 6 日晚間刊出）引述兩名知情人士獨家報導，美國國安局（NSA）正研擬針對民間 AI 公司密碼學研究祭出全面限制，包含：要求從事敏感密碼分析的業界人員取得美國政府核發的安全許可（security clearances）、強制任何 AI 輔助破解密碼的重大發現必須讓 NSA 取得「優先審閱權（first look）」，並限制商用 AI 用戶利用模型挖掘加密演算法弱點；若付諸實施，將是 1990 年代加密出口管制失敗以來美國最嚴厲的密碼學限縮（CNBC / Reuters）。",
+          "報導首度揭露民間研發早已受阻：Google 已於今年 11 月應 NSA 要求幾乎全面停止密碼學研究，Anthropic 則自 10 月起進入凍結狀態（損失近兩個月進度），加上 OpenAI 亦已暫停相關突破研究；內部研究員指出中國 AI 模型能力估計僅落後美國約 90 天，一旦規定實施，美國業者聘用的外籍密碼學專家恐面臨「自己的研究成果遭列密級而無法存取」的荒謬處境，資安專家 Christopher Soghoian 更直言「美國無法壟斷數學」（CNBC / Reuters）。",
+          "OpenAI 與 Anthropic 在週六聯合聲明中已隱晦透露緊張關係，強調雖已對內外部模型設限防堵破解加密，「但美國實驗室並非唯一的研究機構，放慢合法研究無法阻止對手獨立取得同樣發現」，顯示業者擔憂 NSA 若優先掌握漏洞，恐重演「留作情蒐武器而非及時修補防禦」的歷史爭議（CNBC / Reuters）。",
+          "在 OpenAI 與 Anthropic 承諾於 2027 上半年完成 NIST 後量子加密（PQC）遷移且強調無立即公眾威脅後，連續四日重挫的加密貨幣市場週末出現止血訊號：比特幣 12 月 5 日一度跌破 45,000 美元並於部分交易所觸及 41,400 至 41,985 美元的近兩年新低，週日隨即反彈回穩至 44,000 至 45,000 美元區間（Bloomberg、Argus）。",
+          "中國同步強化 AI 執法巡檢：中國公安部網路安全保衛局 12 月 6 日通報，2026 年全國已登記 AI 模型與服務專項檢查顯示，超過 60% 受檢企業在訓練數據來源、標註或使用上存在合規問題（點名某頭部模型商未監管外包數據標註人員資質與培訓），且逾 200 項 AI 服務未達網路安全分級保護要求，明確宣示治理重心正從內容審核擴大至「輸入檢查、輸出控管與數據存取限制」全鏈條；同日渣打銀行（Standard Chartered）在多國遭遇廣泛數位與行動銀行系統中斷（Bloomberg / The Edge Malaysia、The Edge Singapore）。"
+        ],
+        perspectives: {
+          industry: "NSA 擬導入安全許可制與「優先呈報」機制，將使美國前沿 AI 實驗室面臨深刻的人才與產品割裂：外籍頂尖密碼與安全研究員恐難參與核心防禦測試，企業也必須在商用 API 與內部研究模型之間建立更嚴格的國安級邏輯隔離；與此同時，中國公安部把審查矛頭指向外包數據標註與系統安全分級，將大幅推高中國中小 AI 應用商的合規成本。",
+          policy: "華府正重演 1990 年代『加密技術應歸國安壟斷還是商業公開防禦』的憲政與戰略辯論——若 NSA 把 AI 發現的加密漏洞列為機密而不立即公開推動企業修補，反而在中國僅落後約 90 天的競速環境下讓美國關鍵基礎設施暴露於敵對國家的對等發現風險之中。",
+          market: "雖然雙雄聯合承諾壓住了比特幣失血跌破 4 萬美元的恐慌，但只要 NSA 限制傳聞與 PQC 遷移壓力持續發酵，加密貨幣社群仍須加速推進抗量子簽章升級提案以挽回機構信心；而全球銀行與大型金融業（如週日渣打數位網銀中斷事件所示）對核心系統韌性與資安升級的剛性預算也將持續擴張。"
+        },
+        longTermImpact: "『AI 自主破譯能力』已正式觸發主權國家的密碼學軍備管制反射，未來五年全球科研社群可能面臨繼核物理與尖端半導體之後的第三波『基礎數學與演算法機密化』浪潮。當防禦性安全測試被安全許可與國安審查綁住手腳時，企業與去中心化網路唯一可控的避險路徑，就是不待漏洞細節公開即強制提前完成後量子加密基礎設施換代。",
+        sources: [
+          { name: "CNBC / Reuters — NSA Cryptography Curbs (12/6)", url: "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html" },
+          { name: "Bloomberg — Safety Pledge & Bitcoin Halt (12/6)", url: "https://www.bloomberg.com/news/newsletters/2026-12-06/openai-anthropic-vow-to-speed-safety-measures" },
+          { name: "Argus — Bitcoin $41.4K Low & Recovery (12/6)", url: "https://argus.yeomniverse.com/en/archive/2026-12-06/" },
+          { name: "The Edge Malaysia / Bloomberg — China Police AI Data (12/6)", url: "https://theedgemalaysia.com/node/828629" },
+          { name: "The Edge Singapore / Bloomberg — Standard Chartered Outage (12/6)", url: "https://www.theedgesingapore.com/news/tech/standard-chartered-suffers-widespread-digital-banking-outage" }
+        ]
+      },
+      {
+        id: "2026-12-07-hormuz-tanker-faisaliah-doha-rekodiq",
+        rank: 3,
+        domain: "geopolitics",
+        publishedWindow: "2026-12-06",
+        title: "美軍精準打擊阿曼灣闖關油輪並認「友軍誤擊」F-16、胡塞直擊利雅德費薩利亞塔、以軍斬首哈瑪斯軍事首長；杜哈論壇揭荷姆茲密談拉鋸，巴國巨型銅金礦遇襲停擺",
+        metric: "美軍封鎖累計癱瘓 7 艘、改道 166 艘商船；胡塞距亞丁僅 60 公里；CIA 估伊朗年底石油收入歸零；Reko Diq 2,000 公斤炸彈釀 8 死",
+        overviewBullet: "美軍中央司令部 12/6 在阿曼灣以精準彈藥癱瘓企圖突破伊朗港口封鎖的安哥拉籍油輪 M/T Fogas，並坦承上週五 F-16 墜海係友軍誤擊；胡塞武裝飛彈首次確認擊中沙國利雅德地標「費薩利亞塔」並逼近亞丁 60 公里，以軍則於加薩擊斃哈瑪斯軍事首長 Nafiz Sobaih；外交端伊朗在杜哈宣稱美方數日前曾探詢重開荷姆茲草案措辭，但波灣調解國緊急勸阻美國民主黨勿在國會撤銷軍事經費，巴基斯坦 Reko Diq 巨型銅金礦亦遭汽車炸彈與人質襲擊全面停產。",
+        lead: "進入第十個月的中東戰局在過去 24 小時呈現『海陸精準打擊升溫、但秘密外交與美國國會內部分裂同步牽動停火籌碼』的複雜拉鋸。美軍不僅首次動用精準彈藥直接癱瘓闖越封鎖的商船，也遭遇沙烏地首都地標遇襲與美軍戰機友軍誤擊事件；在杜哈論壇現場，伊朗外長一邊倡議非美主導的區域安全架構、一邊拋出對美重開海峽的接觸訊號，卻同時面臨美國海上封鎖年底徹底歸零其石油收入與華府兩黨對戰費角力的雙重考驗。",
+        keyFacts: [
+          "美軍中央司令部（CENTCOM）12 月 6 日證實，美軍戰機於阿曼灣動用精準彈藥癱瘓屢次規避攔檢、企圖突破美軍封鎖的安哥拉籍商船油輪「M/T Fogas」（無船員傷亡通報），使 7 月以來美軍累計癱瘓船隻增至 7 艘、強制改道 166 艘；同日下午美軍並正式證實上週五在阿曼外海墜毀的美空軍 F-16 戰機係遭另一架美軍飛機「友軍誤擊」（印證稍早伊朗官員所稱數據）（AP News、MS NOW）。",
+          "區域武裝衝突同步突破紅線：葉門胡塞武裝繼前日揚言鎖定沙烏地阿美（Aramco）總部與地標後，12 月 6 日發射彈藥確認首次直接命中沙烏地阿拉伯首都利雅德第一座摩天大樓「費薩利亞塔（Faisaliah Tower）」（沙國民防局稱毀損有限且無傷亡）；聯合國葉門特使 Hans Grundberg 並警告胡塞部隊已推進至距葉門國際承認政府所在地亞丁僅 60 公里處，局勢進入「極度危險階段」（AP News）。",
+          "以色列與加薩方面，總理納坦雅胡與防長卡茨 12 月 6 日宣布以軍黎明前空襲加薩市公寓建築，擊斃哈瑪斯軍事翼首領 Nafiz Sobaih（自 2024 年辛瓦爾身亡以來被以軍擊斃的第三位最高軍事指揮官）及另 3 名指揮官（希法醫院指全案 6 死 8 傷），同時暴雨洪災已淹沒加薩 12 處庇護營逾 4,000 名流離失所者；以色列政壇上，與前總理班奈特決裂的 6 名議員正式加入艾森科特（Gadi Eisenkot）的 Yashar 黨，使其國會席次達 27 席追平納坦雅胡的聯合黨（AP News、Anadolu Agency）。",
+          "杜哈論壇外交角力白熱化：CIA 局長 John Ratcliffe 12 月 5 日於雷根論壇預言，美軍海上封鎖將在 12 月底前把伊朗僅存的出口原油清零、「令伊朗 47 年來首度完全喪失石油收入」，同時研判普丁明年春季前不太可能認真考慮俄烏外交和解；但《衛報》12 月 6 日披露，波灣調解國正緊急呼籲即將入主美國國會多數的民主黨議員勿在 12 月 11 日撥款法案中刪除對伊軍事與封鎖經費，以免德黑蘭誤判壓力解除而拒絕讓步（希拉蕊・柯林頓亦勸告新科民主黨議員勿「抽身離場」）（The Guardian、AA）。",
+          "談判暗道並未完全斷絕：伊朗消息人士向 MS NOW 透露，美方數日前曾透過中間人表態願討論重開荷姆茲海峽「兩日方案」（首日美方減緩封鎖並解凍部分資產、次日伊朗重開航道並邀 IAEA 商討核設施視察）的草案措辭，但伊方堅持華府須先採取實質善意舉動；卡達總理顧問 Majed Al-Ansari 亦證實美副總統范斯（JD Vance）本週四於白宮與卡、阿官員會晤後仍持續參與斡旋，「數週內可能出現截然不同的新構想」（MS NOW、AP News）。另在南亞，加拿大巴里克礦業（Barrick Mining）12 月 6 日宣布全面暫停巴基斯坦 Reko Diq 巨型銅金礦營運，因俾路支分離主義武裝以 2,000 公斤汽車炸彈襲擊營區並挾持約 30 名人質，造成 3 名外籍人士（1 名澳洲籍、2 名南非籍）與 5 名巴基斯坦人喪生（Reuters、NPR）。"
+        ],
+        perspectives: {
+          industry: "美軍在阿曼灣直接以精準彈藥癱瘓闖關油輪 M/T Fogas，加上胡塞直接命中利雅德市中心摩天大樓、以及全球重要銅金開發案巴基斯坦 Reko Diq 因恐攻全面停產，顯示從波斯灣航道、波灣本土商辦到中南亞關鍵礦產供應鏈，地緣風險已從「運輸延誤」實質升級為「資產停擺與高價值設施直接受損」。",
+          policy: "美國內政正在實質決定中東戰局的議價空間：當川普與防長赫格塞斯訴求「軍事摧毀＋經濟絞殺（47 年來首次零石油收入）」逼降伊朗之際，1 月即將掌權的民主黨國會多數已醞釀切斷進攻性戰爭資金；波灣調解國罕見出面替川普封鎖政策向民主黨遊說「勿撤壓力」，正反映海灣盟邦更恐懼美國片面撤退後留下的伊朗報復真空。",
+          market: "雖然沙國地標遇襲與阿曼灣開火再度凸顯戰事黏著度，但卡達高層鬆口「數週內可能有全新談判框架」及美方私下探詢海峽重開草案的消息，配合美國原油庫存墊高，暫時遏制了市場對油價衝破 100 美元的極端押注；反觀銅與黃金等戰略礦產則因 Reko Diq 停擺再度面對供給端折損風險。"
+        },
+        longTermImpact: "2026 年底的中東局勢正走向『戰術極限施壓與政治時間賽跑』的拐點：伊朗必須在 47 年首見的零石油收入與國內經濟崩潰前決定是否接受有條件降溫，而白宮則必須在 2027 年 1 月民主黨國會正式凍結戰爭授權之前交出可落地的停火與通航框架。任何一方在未來數週誤判對手的國內政治底線，都可能讓本已陷入僵局的消耗戰再度全面失控。",
+        sources: [
+          { name: "AP News — M/T Fogas, Riyadh Tower & Hamas Chief (12/6)", url: "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50" },
+          { name: "The Guardian — Gulf Mediators Warn US Democrats (12/6)", url: "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure" },
+          { name: "MS NOW — US-Iran Hormuz Plan & Friendly Fire F-16 (12/6)", url: "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha" },
+          { name: "Anadolu Agency — Knesset Seats & Doha Forum (12/6)", url: "https://www.aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256" },
+          { name: "NPR — Barrick Suspends Reko Diq (12/6)", url: "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8" },
+          { name: "Reuters — 2,000kg Car Bomb at Reko Diq (12/6)", url: "https://www.reuters.com/world/asia-pacific/huge-car-bomb-was-used-pakistan-gold-mine-attack-regional-minister-says-2026-12-06/" }
+        ]
+      },
+      {
+        id: "2026-12-07-wallstreet-23-5-trump-fed-cut-clash",
+        rank: 4,
+        domain: "macro",
+        publishedWindow: "2026-12-06 至 2026-12-07",
+        title: "華爾街正式啟動「23/5」近全天候美股交易；川普週日全大寫怒催聯準會「巨幅降息」硬撞 12/9 升息逾 95% 市場共識",
+        metric: "美股 23/5 交易 12/6 晚 9 時 ET 上線（逾 75% 買方反對）；12/9 升息 1 碼機率 >95%；美批發通膨 6.5% 創四年高、柴油仍漲近 50%",
+        overviewBullet: "美東時間 12/6 晚間 9 時（台灣時間 12/7 上午 10 時），那斯達克與 NYSE Arca 正式啟用「23/5」週五天每日 23 小時交易制度以搶攻亞洲日間盤與迎戰加密市場，但逾四分之三華爾街買方交易員反對且市場憂心首夜流動性過薄放大波動；同日川普於社群媒體全大寫怒批沒有真通膨、要求聯準會「巨幅降息」以減輕 40 兆美元國債利息，卻難以撼動 12/9 升息 1 碼逾 95% 的市場定價與 3.7% 通膨預期。",
+        lead: "全球金融市場在本週一（12 月 7 日）亞洲盤開盤之際同步迎來雙重歷史性考驗：制度面上，美國主要受監管股票交易所首度打破傳統開收盤時間，把美股即時定價戰線拉進亞洲白天時段；政策面上，美國總統川普選在聯準會 12 月決策前 72 小時發出最高分貝降息施壓，與頑固通膨數據及鷹派 FOMC 官員形成正面對撞。",
+        keyFacts: [
+          "那斯達克（Nasdaq）與紐約證交所全電子盤（NYSE Arca）於美東時間 12 月 6 日晚間 9 時（台灣時間 12 月 7 日上午 10 時）正式啟動「23/5」交易架構（與 Cboe EDGX、MEMX、24X 等獲 SEC 核准之架構接軌），投資人可自週日晚間連續交易美股與 ETF 至週五晚間 8 時，僅於每日美東 20:00 至 21:00 休市一小時進行結算與系統維護（Reuters / GATA、NPR、Sidley）。",
+          "交易所此舉意在回應 24/7 加密貨幣與預測市場吸金潮並搶攻亞洲投資人日間下單，但華爾街機構普遍抱持戒心：彭博智庫（Bloomberg Intelligence）調查顯示逾四分之三買方（buy-side）股票交易員反對夜間連續交易，Crisil Coalition Greenwich 亦指多數機構不打算為此編制夜班人力；Rosenblatt Securities 示警結算維護窗口由 8 小時壓縮至 1 小時恐增營運風險，且夜間流動性過薄（評論員估僅佔日間成交量不到 1%）、買賣價差擴大，在缺乏造市深度下易對企業或地緣新聞過度反應並放大週一早盤跳空風險（NPR、Reuters / GATA、FiscalHour）。",
+          "同日（12 月 6 日）美國總統川普在社群平台發表全大寫長文砲轟聯準會，聲稱「沒有真正的通膨，正在通縮」、「美國房市因聯準會而『已死』」，並要求「不要小幅降息，我們需要巨幅降息（GIANT CUT），才能把賺到的錢用來償還（40 兆美元）國債，而不是一直累積利息」，惟文中仍刻意未點名批評他親自提名的現任主席 Kevin Warsh（NBC News、Bloomberg / Yahoo、Al Jazeera）。",
+          "儘管白宮強硬喊話，金融市場對 12 月 9 日（週三）FOMC 升息仍幾乎毫無懸念：利率期貨定價本週三升息 1 碼（25 bps）至 4.00%–4.25% 的機率仍高達 95%–96% 以上，巴克萊（Barclays）更指上週五疲弱的非農報告「騙不了聯準會」，預測本週與明年 1 月將連續各升 1 碼；部分華爾街分析師解讀川普喊降息的真正戰術意圖，是阻止 Fed 理事 Christopher Waller 等鷹派推動一次升息 2 碼（50 bps）並牽制 2027 年點陣圖（Semafor、Al Jazeera、NBC News）。",
+          "支撐鷹派立場的通膨與債市壓力依然嚴峻：受 2 月底開打的美伊戰爭影響，12 月 6 日全美普通汽油均價仍較戰前高出 17%、關鍵物流柴油價格更仍高出近 50%；10 月核心 PCE 年增 3.3%、10 月批發通膨年率衝上 6.5%（2022 年以來最高），市場更預期本週四（12 月 10 日，罕見排在 Fed 決議次日才公布）的 11 月 CPI 年增率將達 3.7%，疊加本週二 10 年期與週四 30 年期美債標售（與科技巨頭千億美元 AI 發債潮搶資），以及 Broadcom（週三）與 Costco（週四）財報，將全面測試 7% 回檔中的標普 500 韌性（NBC News、Reuters / Investing.com、Yahoo Finance）。"
+        ],
+        perspectives: {
+          industry: "美股 23/5 上線代表亞洲機構與散戶首度能直接在台北／東京白天透過受監管美股主交易所即時對沖財報與地緣突發新聞，但對台灣、香港與日韓本地券商及造市商而言，夜間薄量環境下的跨市場套利、保證金追繳與系統 23 小時高可用維運成本也隨之倍增。",
+          policy: "川普公開要求降息償還 40 兆美元國債與維持 1% 低利，正面揭示『財政主導（fiscal dominance）』與央行抗通膨獨立性的激烈衝突；Kevin Warsh 在 12 月 9 日記者會如何同時回應高企的能源／關稅通膨、避免刺激白宮撤換或攻擊，又要說服債市相信 Fed 不會放棄 2% 目標，將是其任內最艱難的走鋼索。",
+          market: "當美股啟動 23/5 交易撞上「Fed 週三決議＋次日週四補公布 11 月 CPI＋Broadcom 財報」的超級訊息週，亞洲週一早盤起任何微小的流動性失衡都可能透過夜間盤價格發現機制直接傳導至紐約常規開盤，短線跨資產波動率（VIX 週五已升至約 21.7）料將居高不下。"
+        },
+        longTermImpact: "『23/5 美股交易』與『全球六大央行緊縮週期』的同時到來，正重塑現代金融市場的風險傳導結構：一方面，全球股市將更趨近加密市場般無休止的即時定價，消除隔夜緩衝但放大演算法與散戶在薄量時段的錯價風險；另一方面，在美國國債突破 40 兆美元、AI 巨頭與主權政府在債市正面競價資本的格局下，政治對貨幣政策的干預壓力將在 2027 年持續考驗全球無風險利率定錨。",
+        sources: [
+          { name: "NPR — Wall Street 23/5 Trading Debut (12/6)", url: "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it" },
+          { name: "Reuters / GATA — Round-the-Clock Trading Starts Tonight (12/6)", url: "https://www.gata.org/node/25169" },
+          { name: "NBC News — Trump Demands 'Giant' Cut & Fuel/Debt Data (12/6)", url: "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091" },
+          { name: "Al Jazeera — Trump Rate Call vs 95% Hike Odds (12/6)", url: "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting" },
+          { name: "Reuters / Investing.com — Fed Outlook, Warsh & Broadcom (12/6)", url: "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645" },
+          { name: "Yahoo Finance — Five Things to Watch This Week (12/6)", url: "https://finance.yahoo.com/markets/articles/fed-decision-crypto-panic-other-120002074.html" }
+        ]
+      },
+      {
+        id: "2026-12-07-europe-dunkelflaute-gas-el-nino",
+        rank: 5,
+        domain: "climate",
+        publishedWindow: "2026-12-06",
+        title: "歐洲嚴冬再現「無風無光（Dunkelflaute）」電價飆近 €1,000 迫使德瑞工廠停產、布魯塞爾擬廢 90% 強制儲氣目標；創紀錄聖嬰衝擊全球火水災與糧食危機",
+        metric: "歐洲 11 國日前電價破 €500/MWh（德國暴漲 135% 至 €558、尖峰逼近 €1,000）；德國儲氣跌至 51%；聖嬰估增 4,900 萬人陷急性糧食危機",
+        overviewBullet: "歐洲高氣壓與濃霧引發嚴重初冬「無風無光（Dunkelflaute）」，德國風電佔比驟降至僅 4%，導致 11 個歐洲國家日前批發電價衝破 €500/MWh、德國尖峰逼近 €1,000 並迫使德國與瑞典工廠停產；在 EU 整體儲氣跌至 63%–64%（德國僅 51%）下，歐盟執委會證實擬於 2027 年後廢除 90% 強制儲氣目標改採彈性機制；物理氣候端，史上最強聖嬰（海溫異常 +3.6°C）正同步引爆印尼 290 萬公頃野火、亞馬遜 22 年最慘 11 月火情與加州破紀錄暴雨，WMO 示警恐新增 4,900 萬人陷入急性糧食不安全。",
+        lead: "全球能源與氣候體系在過去 24 小時承受『區域綠電低谷』與『全球極端氣候』的雙重夾擊。歐洲大陸入冬僅數日即爆發 2022 年能源危機以來最劇烈的電價飆升，暴露高比例看天吃飯的再生能源在無足夠長時儲能與低儲氣庫存下的系統脆弱性；同一時間，正在邁向 12 月至明年 1 月高峰的創紀錄聖嬰現象，正把洪災、乾旱與森林大火同時推向美洲、東南亞與非洲。",
+        keyFacts: [
+          "歐洲能源分析機構 Watt-Logic 12 月 6 日指出，涵蓋歐陸的大範圍高氣壓與持續雲霧導致風光發電雙雙癱瘓（德國冬季常態佔約三分之一電力的風電過去一週驟降至僅 4%，迫使燃氣發電創 10 個月新高），引爆初冬嚴重的「無風無光（Dunkelflaute）」危機：11 個歐洲國家 12 月 3 日日前批發電價衝破每兆瓦時 500 歐元，德國日均電價單日暴漲 135% 至 €558.05/MWh（尖峰均價 €786.69/MWh、部分 15 分鐘時段逼近 €1,000/MWh，週五基載仍達 €491/MWh），德國與瑞典部分工廠因電價高到無利可圖被迫停工減產（Watt-Logic）。",
+          "高電價與荷姆茲 LNG 斷鏈恰逢歐洲天然氣庫存告急：歐盟整體儲氣量僅約 63%–64%（遠低於五年季節均值的 83%，為 2011–2013 年以來同期最低），擁有最大儲氣系統的德國 12 月初更已跌至 51%–52%（年減近 16 個百分點），荷蘭 TTF 期貨維持約 €81–84/MWh；德國顧問機構 Enervis 警告，即便今冬氣溫正常，德國儲氣季末恐降至 15%，若遇持續寒流將把氣價推升至 €140–150/MWh 並迫使工業大規模斷氣限產（Watt-Logic、The Edge Briefing）。",
+          "為避免固定配額反過來逼迫買家在夏季高價搶氣、推高民生與工業成本，歐盟執委會能源專員 Dan Jørgensen 證實將提案在 2027 年底現行法規到期後，正式廢除 2022 年建立的「90% 強制儲氣目標」，改跟隨德國（明年 3 月底到期轉採 30 天戰略儲備）轉為由各國依保護客戶與電力需求自行設計的彈性框架；同時歐盟仍維持 2027 年 1 月 1 日起禁止俄羅斯長期合約 LNG 進口之時程（儘管 Kpler 數據顯示今年 1 至 11 月歐盟仍吸納俄國 44% LNG 出口、11 月進口 18 船亞馬爾氣量）（The European Post、The Edge Briefing）。",
+          "在大西洋彼岸與企業端，AI 算力搶電正促成高價自備電源方案：繼川普簽署 BAAJA 能源審批與電網自付法案後，Vistra、Diamondback Energy 與 Helix 宣布斥資 23 億美元在西德州為前沿 AI 實驗室園區建置 486 MW 模組化燃氣發電＋儲能 15 年直供電案（作 2029 年併網 800 MW 前的過渡橋梁）；英國國家電網（National Grid）亦向監管機構 Ofgem 提交 2028–2033 年 120 億英鎊配電計畫，擬透過百萬戶電池、熱泵與電動車解鎖 6 GW 彈性需量反應（對比全英資料中心併網排隊容量已達 72.8 GW）（The Edge Briefing）。",
+          "全球聖嬰災情在 12 月 6 日持續擴大：聯合國世界氣象組織（WMO）最新評估指 1950 年以來最強聖嬰（赤道太平洋 12–2 月海表溫預計較常態高出創紀錄的 +3.6°C、次表層逾 +8°C）近 100% 延續至明年 3 月並恐令全球額外 4,900 萬人於 2027 年底前陷入急性糧食危機；實際災損顯示，西印尼野火已燒毀約 290 萬公頃林地，巴西亞馬遜 11 月測得 21,638 個火災熱點創 2004 年以來最慘紀錄，祕魯與厄瓜多數百區因洪災進入緊急狀態、斐濟逾 5.5 萬人缺水，美國加州單日降下逾一個月雨量釀 1 死且死谷創 12 月最濕單日紀錄（The Star / Reuters、EnviroLink、OurClimate）。"
+        ],
+        perspectives: {
+          industry: "歐洲 11 國電價同步飆破 €500/MWh 與德瑞工廠停產再度驗證「高壓系統覆蓋多國時，跨國電網互聯並不能憑空變出電力」。當風電跌至 4%、儲氣僅剩 51% 且俄 LNG 禁令倒數，歐洲重工業的能源結構性劣勢正加速製造業外移；反觀美英則正將 AI 用電壓力轉化為表後直供、儲能與智慧電表彈性調度的龐大商機。",
+          policy: "歐盟擬廢除 90% 統一強制儲氣目標，標誌 2022 年危機應急政策正式轉向務實減負，但也立刻引發中東歐國家與環保團體（CAN Europe）擔憂「去統一規則恐造成各國各自為政並延長化石天然氣依賴」；而在極端氣候頻發與哥白尼 11 月均溫突破 +2.05°C 雙重壓力下，各國氣候財政正被迫從純補貼減碳分流至防災抗旱與糧食安全。",
+          market: "德國電價單日飆漲 135% 與歐洲極低儲氣水位意味 2026/27 冬季歐亞 LNG 搶氣風險遠未解除，在荷姆茲海峽阻斷全球近兩成 LNG 供給、卡達 17% 產能需三年修復的背景下，歐洲天然氣與高耗能工業股今冬面臨極高對稱性上行價格風險；同時聖嬰對可可、咖啡與南美／東南亞農產的衝擊將持續外溢至全球食品通膨。"
+        },
+        longTermImpact: "2026 年 12 月的歐洲 Dunkelflaute 與全球創紀錄聖嬰共同揭示了一個冷酷的物理現實：在電網跨區長時儲能（LDES）與可控低碳基載（如核能或配儲能燃氣）尚未成規模之前，單純堆高風光裝機比例無法消除極端天氣下的供電懸崖。未來五年各國能源政策的成敗關鍵，將取決於能否以合理的電網與儲備成本同時撐過『無風寒冬』、『極端熱浪聖嬰』與『AI 資料中心用電尖峰』三重壓力測試。",
+        sources: [
+          { name: "Watt-Logic — European Dunkelflaute & Factory Halts (12/6)", url: "https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/" },
+          { name: "The European Post — EU 90% Gas Storage Repeal (12/6)", url: "https://theeuropeanpost.eu/policy-gazette/gas-storage-target-of-90-percent-faces-repeal-as-berlin-leads-the-retreat/" },
+          { name: "The Edge Briefing — TTF, Russian LNG & Vistra 486MW (12/6)", url: "https://jonathanmaxwell.substack.com/p/the-edge-briefing-weekend-edition-240" },
+          { name: "The Star / Reuters — Record El Niño & 49M Food Risk (12/6)", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/record-breaking-el-nino-set-to-continue-until-at-least-march-2027-wmo-says-it-will-prolong-extreme-weather-risks" },
+          { name: "EnviroLink — Indonesia 2.9M ha Fires & California Storm (12/6)", url: "https://www.envirolink.org/2026/12/06/record-el-nino-fuels-floods-and-wildfires-seized-russian-tanker-stokes-jurassic-coast-oil-spill-fears-todays-environmental-briefing-for-sun-dec-6-2026/" },
+          { name: "OurClimate — Amazon 21,638 Fire Hotspots (12/6)", url: "https://ourclimate.org/the-weekly-briefing-6-december-2026/" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-06",
     weekday: "週日",
     window: "2026/12/05 08:00 – 12/06 08:00 (UTC+8)",
