@@ -3,6 +3,176 @@
 // 每次更新後必須執行：node /Users/michael/Documents/global-daily-brief/scripts/validate-editions.mjs
 window.GLOBAL_BRIEF_EDITIONS = [
   {
+    date: "2026-12-08",
+    weekday: "週二",
+    window: "2026/12/07 08:00 – 12/08 08:00 (UTC+8)",
+    headline: "輝達遭揭 2020 年對中「秘密協議」與股東提告、台股重挫逾兩千點失守四萬；特斯拉與 SpaceX 3.4 兆美元併購破局，川普以全球撤軍逼宮防政府關門",
+    themeSummary: "過去 24 小時全球科技與政經版圖迎來『公司治理衝擊、資本整併破局與地緣財政攤牌』三重考驗：輝達（NVIDIA）遭 CBS News 與美眾院公布證詞揭露 2020 年收購 Mellanox 時曾向北京簽署「不將技術移回美國」保密條款，加上德拉瓦州股東就復職黃仁勳提告董事會與台灣經濟部研議擴大晶片出口管制，引爆台股暴跌 2,077 點失守四萬大關、輝達再挫 5.7%；科技圈另一顆震撼彈為特斯拉與 SpaceX 終止 3.4 兆美元史上最大合併談判致特斯拉重挫 10.4%，而 Meta 在歐盟推出自主代理「Muse」、LG 新能源因網攻停擺全球 15 廠後 7 廠復工；地緣與宏觀端則見以色列前參謀總長艾森科特宣布組閣倒數 7 天決戰國會、川普以「撤出歐亞駐軍與斷援烏克蘭」脅迫國會擋週五關門大限，美股 23/5 首個週一交易日收黑靜待 Fed 12/9 升息，歐洲則在 TTF 氣價跌破 €79 之際迎來馬克宏拍板加碼 8 座 EPR2 核電廠。",
+    overviewLead: "本期 5 則事件涵蓋 AI 晶片合規與併購重組、超級併購破局與工業資安、以色列變天與美關門危機及太空反導、美股 23/5 首日收黑與日銀升息風聲，以及歐洲能源轉向 LNG 與核能五大軸線：",
+    stories: [
+      {
+        id: "2026-12-08-nvidia-mellanox-taiex-samsung-modexus",
+        rank: 1,
+        domain: "ai",
+        publishedWindow: "2026-12-07",
+        title: "美眾院證詞揭輝達 2020 年對中「不回流美國」秘密協議、股東控告董事會；台積電重挫 5.3% 拖累台股崩跌 2,077 點失守四萬，三星擬斥 150 億美元全現金併 AI 散熱廠 Modexus",
+        metric: "台股暴跌 2,077.18 點（-5.07%）失守四萬、台積電挫 5.3%；輝達再跌 5.7%（兩日累跌 13.8%）；三星擬 150 億美元買 Modexus",
+        overviewBullet: "延續週五輝達延遲 10-Q 與覆核台灣出貨的餘波，美眾院 12/7 公布總法務長 Tim Teter 閉門證詞、CBS 揭露輝達 2020 年為收購 Mellanox 曾向中國承諾「不將關鍵技術移回美國」，同日德拉瓦州股東正式提告董事會未查清即復職黃仁勳；受台灣經濟部 12/6 晚宣布研議擴大高階晶片出口管制與 TrendForce 下修 2027 年 AI 伺服器增速至近 30% 夾擊，台股週一收跌 5.07% 失守四萬、台積電重挫 5.3%，另一端三星傳出進入最終階段談判擬以 150 億美元收購美商 AI 散熱大廠 Modexus。",
+        lead: "繼週末美國司法部與情報體系公開交鋒後，過去 24 小時圍繞輝達（NVIDIA）的風暴正式跨入『歷史併購密約揭露、董事會司法追訴』與『台灣半導體製造鏈系統性重估』的新階段。當美國國會揭露輝達早在六年前便與北京簽下限制以色列網路技術回流美國的保密條款，台灣主管機關隨即啟動擴大晶片出口管制研議並協助檢調追查轉運，引爆台北股市單日狂瀉逾兩千點；與此同時，三星電子砸下破紀錄百億美元搶攻 AI 資料中心液冷基建，凸顯算力投資重心正加速由純 GPU 擴散至散熱與基礎設施瓶頸。",
+        keyFacts: [
+          "台灣股市 12 月 7 日遭遇重擊，加權指數終場收在全場最低 38,886.28 點，暴跌 2,077.18 點或 5.07%（成交值 6,606.4 億新台幣），一舉跌破 40,000 點整數關卡與年線；台積電重挫 5.3% 收 2,140 元、鴻海跌 4% 收 214 元、聯發科跌逾 3.2%、大立光跌 7.3%，電子類股指數跌 5.42% 且非電子類股亦跌 3.19%（Focus Taiwan、Chip Dispatch、Channel NewsAsia）。",
+          "引爆台股賣壓的雙重觸媒包括：台灣經濟部 12 月 6 日晚間發布聲明，證實正依《台美對等貿易協定》及《貿易法》研議擴大高階晶片與高科技貨品出口管制配套，並已將數起疑經第三地非法轉運高階 AI 伺服器赴中國大陸案件送交檢調司法偵辦；此外，研調機構 TrendForce 亦將 2027 年全球 AI 伺服器出貨年增率預估由 36% 下修至接近 30%（CNA、8world、Investing.com）。",
+          "美國國會 12 月 7 日公布輝達總法務長 Tim Teter 閉門聽證逐字稿，CBS News 同步引述中國監管與企業文件揭露：輝達 2020 年以 69 億美元收購以色列高速互連晶片廠 Mellanox 時，為獲中國國家市場監管總局放行而簽署具法律約束力的七項條件，其中兩項列為「保密」，Teter 證實含承諾「不將 Mellanox 關鍵技術移回美國（not to onshore）」，使包括 DeepSeek（2024 年技術報告）與武漢、上海國資關聯算力案得以用 Mellanox 高速網路串聯降規 GPU 繞道美國出口管制（CBS News、CNN、AP News）。",
+          "法律與股價壓力持續擴大：輝達股東 Rob Jennis（代表 Jennis Trust）於德拉瓦州衡平法院提出股東衍生訴訟，指控董事會逾半成員缺乏獨立性，明知黃仁勳向董事會隱瞞與前 Megaspeed 高層 Alice Huang 之關係長達一年，卻在黃仁勳 11 月 12 日請辭僅 11 天後（11 月 23 日）、未待獨立調查完成即順應川普政府背書倉促復職（並追究去年 2,900 億美元庫藏股決策潛在損害）；輝達週一收盤再跌 5.7% 至約 130.87 美元（兩日累跌約 13.8%、較 10 月高點累跌約 46%），黃仁勳並將於 12 月 10 日赴眾院情報委員會出席機密聽證（Reuters / Investing.com、AP News、Decrypt）。",
+          "在硬體基礎設施併購端，彭博社與《韓國先驅報》12 月 7 日報導，三星電子正與美國威斯康辛州 AI 資料中心散熱製造商 Modexus Solutions（11 月 16 日甫自 Modine Manufacturing 更名並分拆車用零件業務）進入最終收購談判，擬以含債務約 150 億美元全現金收購（相當於報導前市值約兩倍），最快下週拍板；Modexus 7 至 9 月資料中心營收年增 95% 至 4.397 億美元、營業利益年增 70% 至 6,120 萬美元，消息激勵 Modexus 盤中大漲逾 37%（盤前逾 50%），若成案將打破三星 2017 年 80 億美元併購 Harman 的南韓海外併購紀錄（Bloomberg Law、Quartz、Investing.com）。"
+        ],
+        perspectives: {
+          industry: "Mellanox「不回流美國」密約曝光對半導體併購具深遠警訊：未來美企收購跨國關鍵技術若必須向北京讓渡技術部署主權，勢必在華府國安審查與中國反壟斷之間陷入死結；而三星砸 150 億美元搶買 Modexus 液冷產能，亦印證當高功耗 GPU 叢集邁向百千瓦級機櫃密度時，散熱已從附屬零件躍升為資料中心戰略核心。",
+          policy: "台灣經濟部罕見證實已協助檢調將數起高階 AI 伺服器第三地違規轉運案移送司法程序，並研議擴大出口管制清單，顯示美台正把「事後行政宣導」升級為「刑事與海關前置審查」；而在美國國內，國會取得 Teter 與黃仁勳證詞矛盾及 2020 年密約細節後，本週四黃仁勳赴眾院情報委員會機密作證與 12 月 17 日商務部長盧特尼克聽證會恐催生更嚴格的單一企業合規條款。",
+          market: "台股單日暴跌 5.07%、非電子類股亦全面下挫 3.19%，反映外資並非單純對輝達估值調降，而是針對「台灣 AI 伺服器出口合規摩擦」與「2027 年伺服器增速由 36% 下修至 30%」進行整體風險折價；若輝達無法在 12 月 9 日補交完整 10-Q 並說服外界其內控與出口合規無虞，亞洲半導體鏈短線仍面臨融資追繳與估值壓縮。"
+        },
+        longTermImpact: "輝達 2020 年對中秘密協議的揭露與台灣啟動司法級轉運清查，正在重寫全球 AI 硬體的合規地理學：跨國晶片與伺服器廠將被迫建立「從晶圓封裝、機櫃組裝到網通互連晶片完全可追溯且與中國反壟斷承諾脫鉤」的雙軌供應鏈；同時三星以天價跨入資料中心液冷設備，也預告 2027–2028 年 AI 資本支出的超額利潤正從算力晶片逐步向電力、散熱與機電基建外溢。",
+        sources: [
+          { name: "Focus Taiwan — Taiex Plunges 2,057+ Pts (12/7)", url: "https://focustaiwan.tw/business/202612070006" },
+          { name: "Chip Dispatch — Taiex Close 38,886 & TSMC (12/7)", url: "https://chipdispatch.com/articles/nvidia-s-five-words-knock-5-off-taiwan-s-taiex" },
+          { name: "Channel NewsAsia — Taiwan Reviews Export Controls (12/7)", url: "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616" },
+          { name: "CBS News — Nvidia Secret China Deal (12/7)", url: "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/" },
+          { name: "CNN — Tim Teter Testimony Transcript (12/7)", url: "https://www.cnn.com/2026/12/07/politics/live-news/nvidia-lawyer-tim-teter-testimony-transcript" },
+          { name: "Reuters / Investing.com — Delaware Lawsuit (12/7)", url: "https://www.investing.com/news/stock-market-news/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang-5071700" },
+          { name: "Bloomberg Law — Samsung $15B Modexus Talks (12/7)", url: "https://news.bloomberglaw.com/mergers-and-acquisitions/samsungs-pricey-modexus-deal-shows-heated-race-for-ai-cooling" }
+        ]
+      },
+      {
+        id: "2026-12-08-tesla-spacex-breakup-meta-muse-lges-cyber",
+        rank: 2,
+        domain: "tech",
+        publishedWindow: "2026-12-07",
+        title: "特斯拉與 SpaceX 終止 3.4 兆美元「世紀併購」談判、TSLA 重挫逾 10%；Meta 於歐盟上線自主個人代理「Muse」、LG 新能源遭網攻一度關閉全球 15 廠",
+        metric: "TSLA 暴跌 10.36% 收 $368.12、SPCX 跌 2.89%；SpaceX 剛簽 513 億美元 GPU 租約；LG 新能源 15 廠停工後 7 廠復產",
+        overviewBullet: "馬斯克旗下兩大兆美元帝國 12/7 宣告併購破局：特斯拉與 SpaceX 分別申報因「估值與交易條款談不攏」終止合併談判並解散特別委員會，消息令仰賴併購溢價撐盤的特斯拉重挫 10.36%、徹底吐回 10/20 以來漲幅；科技應用端 Meta 正式在歐盟推出由「Muse Spark」驅動、具獨立雲端虛擬機的個人自主 AI 代理「Muse」；製造資安端南韓 LG 新能源則在偵測外部網攻後緊急切斷全球 15 座電池廠系統，截至週一下午僅恢復 7 座營運。",
+        lead: "過去 24 小時全球科技產業在「超級整併的治理底線」、「個人自主代理（Agentic AI）落地」與「關鍵製造業網路脆弱性」三個維度同時出現轉折。原本被華爾街視為耶誕節前定案的特斯拉與 SpaceX 史上最大合併案在獨立董事會把關下意外破局，迫使市場重新單獨檢視電動車與機器人基本面；同日 Meta 搶進歐洲消費級跨平台行動代理市場，而全球動力電池龍頭之一 LG 新能源則親身示範一場網攻如何瞬間癱瘓跨國製造動脈。",
+        keyFacts: [
+          "特斯拉（TSLA）與 SpaceX（SPCX）於美東時間 12 月 7 日盤前分別向美國證交會（SEC）申報並發布投資人聲明，宣布雙方董事會特別委員會歷經數月協商後，因無法就「估值與其他條款」達成共識，決定終止潛在業務合併討論並正式解散特別委員會與外部顧問（SpaceX IR、CNBC、AP News）。",
+          "原案擬合併市值約 1.62 兆美元的特斯拉與約 1.79 兆美元（今年 6 月完成創紀錄 857 億美元 IPO，並於 2 月併入 xAI）的 SpaceX，打造逾 3.4 兆美元史上最大企業體，並讓握有 SpaceX 逾 82% 投票權（約 48% 股權）的馬斯克統一掌控僅持股約 19.8% 的特斯拉；消息一出特斯拉週一收盤重挫 10.36% 至 368.12 美元，抹去 10 月 20 日傳出談判以來的全部漲幅，SpaceX 亦終場下跌 2.89%（Yahoo Finance、CNBC、BestStocks、Euronews）。",
+          "分析師揭露破局背後雙重現實：一方面特斯拉以未來一年預期本益比高達約 400 倍交易，分析師估併購至少須給出每股 475 美元以上（約 15% 溢價），令剛經歷股價走弱的 SpaceX 董事會無法說服股東承接過度稀釋；另一方面特斯拉上海超級工廠與 SpaceX 國防合約存在顯著美中監管衝突（可能被迫剝離中國業務），且 SpaceX 剛於 12 月 1 日與 Apollo 簽下最高 513 億美元、年息 8.28% 的五年期 GPU 資料中心設備租賃主協議（先付 15% 頭款約 77 億美元）並迎來週二盤後 7.976 億股（約 6% 流通股）IPO 閉鎖期解禁，獨立推進自身軌道 AI 藍圖更符合其股東利益（AP News、CNBC、TipRanks、TechCrunch）。",
+          "Meta 12 月 7 日宣布正式在歐盟（含法國等市場）向 18 歲以上用戶推出個人自主 AI 代理「Muse」（支援 iOS、Android、muse.ai 與 WhatsApp，未來將進駐 Meta AI 眼鏡）；Muse 由 Meta Superintelligence Labs 首款模型「Muse Spark」驅動，能於每名用戶專屬的雲端虛擬機內跨網站與合作夥伴（涵蓋 Carrefour、Fnac、Darty、Accor、SeLoger 等）執行訂房、購物、填表、申訴退款與自動建置追蹤儀表板，並承諾不將對話用於廣告投放且在寄信／付款前強制取得用戶確認（Meta Newsroom EN & FR）。",
+          "南韓電池大廠 LG 新能源（LG Energy Solution）12 月 6 日清晨偵測到「外部網路攻擊」（當地媒體指疑為勒索軟體），為防波及工廠設備緊急切斷全球系統連線，導致橫跨南韓、美國、加拿大、波蘭與中國的全部 15 座工廠一度全面停擺（僅南韓本部即佔去年 23.6 兆韓元營收的 32.4%）；截至韓國時間 12 月 7 日下午 3 時，已有 7 座完成檢修恢復生產、其餘 8 座尚待分批復工，且同集團 LG CNS 亦證實數家關聯企業雲端虛擬桌面（VDI）遭入侵，南韓科技部、KISA 與警方網罪單位已展開調查（Euronews、The Register）。"
+        ],
+        perspectives: {
+          industry: "特斯拉與 SpaceX 分手後，馬斯克雖仍可透過雙方共同推進的德州 Terafab 晶圓計畫與 Megapack 儲能採購（今年前三季特斯拉已售予 SpaceX 達 6.26 億美元）維持業務協作，但失去 SpaceX 資金與 IPO 融資光環護航後，特斯拉必須獨立面對電動車銷量降溫、Robotaxi 與 Optimus 商業化落地時程的檢驗；另方面 Meta「一人一雲端沙盒」的個人代理架構，則為消費級 Agentic AI 在歐洲嚴格隱私法規下樹立了合規新範本。",
+          policy: "馬斯克兩家公司獨立委員會硬生生擋下老闆親自力挺的 3.4 兆美元合併案，成為華爾街少見「獨立董事發揮公司治理制衡力量」的案例，並成功規避了美中雙邊政府對「上海車廠＋五角大廈火箭商」結合的國安審查地雷；此外，LG 新能源與 LG CNS 同步遇襲，再次警示大型跨國電池與電動車製造鏈（供應特斯拉與 GM）的 IT／OT 邊界隔離已成國家關鍵基礎設施防護要務。",
+          market: "特斯拉單日回吐逾一成市值，印證過去七週股價有相當比例建立在「SpaceX 併購溢價」而非汽車本業之上，短線估值將回歸純自駕與儲能基本面；反之 SpaceX 避開高價稀釋後雖終場小跌 2.89%，市場焦點將迅速轉向週二盤後 6% 閉鎖股解禁籌碼測試，以及高達 513 億美元、8.28% 高息的 Apollo GPU 租賃負債槓桿能否轉化為軌道與星鏈 AI 現金流。"
+        },
+        longTermImpact: "這場 3.4 兆美元併購案的破局與 Meta 個人代理在歐盟大規模落地，共同定義了 2027 年科技資本與產品競爭的兩條新邊界：在資本端，即便是最具號召力的創辦人帝國也難以再靠「大一統願景」繞過獨立估值紀律與地緣監管隔離；在產品端，真正能跨出對話框、在嚴格權限控制下替用戶操作瀏覽器與商業交易的「雲端沙盒代理」，正成為下一波平台巨頭爭奪用戶入口的主戰場。",
+        sources: [
+          { name: "SpaceX IR — Discontinues Tesla Evaluation (12/7)", url: "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/" },
+          { name: "CNBC — SpaceX & Tesla Terminate Talks (12/7)", url: "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html" },
+          { name: "Yahoo Finance — Winners & Losers / Lockup (12/7)", url: "https://finance.yahoo.com/technology/article/tesla-drops-10-as-spacex-merger-talks-collapse-winners-and-losers-160233369.html" },
+          { name: "TipRanks — SpaceX $51.3B Apollo GPU Lease (12/7)", url: "https://www.tipranks.com/news/company-announcements/spacex-enters-master-equipment-lease-for-data-center-equipment" },
+          { name: "Meta Newsroom — Meet Muse in the EU (12/7)", url: "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" },
+          { name: "Euronews — LG Energy Solution Cyberattack (12/7)", url: "https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack" },
+          { name: "The Register — LG 15 Plants & LG CNS VDI (12/7)", url: "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932" }
+        ]
+      },
+      {
+        id: "2026-12-08-eisenkot-israel-trump-shutdown-space-weapons",
+        rank: 3,
+        domain: "geopolitics",
+        publishedWindow: "2026-12-07",
+        title: "以色列艾森科特宣布組建「緊急少數政府」7 天內決戰罷免納坦雅胡；川普以「全球撤軍與斷援烏克蘭」脅迫擋政府關門，美中「軌道太空武器」實戰測試交鋒",
+        metric: "艾森科特以 47 席少數聯盟賭 12/14 前國會信任投票；美聯邦政府 12/11 關門倒數、赫格塞斯擬妥撤離北約備忘錄；美軍證實中國首例軌道攔截飛彈",
+        overviewBullet: "以色列前參謀總長艾森科特趕在 12/6 午夜大限前宣告成功籌組政府，12/7 正式致函國會議長啟動 7 天信任投票倒數（最遲 12/14 決戰），擬終結納坦雅胡執政並承諾整頓屯墾區暴力；美國華府 12/11 政府關門大限逼近，川普 12/7 公開威脅若民主黨拒通過撥款就將自亞歐非撤軍並全面中止援烏，防長赫格塞斯更被《今日美國》披露已備妥停援烏克蘭與撤離北約指令；同日美軍印太司令與空軍部長公開揭露中國首度測試「自軌道衛星發射武器攔截地面飛彈」，並坦承美方同步啟動太空武器測試。",
+        lead: "過去 24 小時全球地緣格局從中東政權更迭、華府預算肉搏戰一路延伸至近地軌道軍事化，三條戰線彼此高度連動。在耶路撒冷，僅握有 47 席的艾森科特孤注一擲挑戰納坦雅胡近二十年的執政防線；在華盛頓，行政部門首度把「全面撤離北約與日韓駐軍、切斷對烏軍事情報支援」作為逼迫國會放行伊朗戰爭預算的人質籌碼；而在太空領域，美中雙方高階官員相繼打破多年緘默，證實軌道反導攔截與在軌武器測試已進入實彈實測時代。",
+        keyFacts: [
+          "以色列政壇迎來歷史性攤牌：10 月 27 日國會大選陷入僵局後，中右翼 Yashar 黨主席兼前參謀總長艾森科特（Gadi Eisenkot）於 12 月 6 日午夜大限前數小時通知總統赫佐格已達成組閣協議，並於 12 月 7 日正式致函國會議長 Matan Kahana，依法啟動 7 天倒數（最遲 12 月 14 日前須舉行國會信任投票，預期週四後表決）（AP News、Times of Israel、The Guardian）。",
+          "艾森科特的「緊急少數政府」目前僅集結 Yashar、Yesh Atid（拉皮德）、Yisrael Beiteinu（李柏曼）與左翼民主黨共 47 席（距 120 席國會過半仍差 14 席），須靠 19 席阿拉伯政黨在外圍支持或棄權以過關（同時仍試圖拉攏要求兵役豁免的極端正統派猶太聯盟黨 UTJ）；看守總理納坦雅胡痛批該內閣仰賴「國家敵人」，看守防長卡茨更指控艾森科特搶在美以聯手打擊伊朗前急著組閣，但 Yashar 黨反批卡茨說謊並揭露艾森科特 11 月 30 日與川普通話時已表態「伊朗濃縮鈾比化武更迫切，必要時支持美以聯軍行動」（BBC、France 24、Al Jazeera、Jerusalem Post）。",
+          "華府 12 月 11 日（週五）午夜聯邦政府全面關門警報大響：由於參院民主黨人（如 Tammy Duckworth、Tim Kaine）正研擬在短期撥款案附加禁止動用經費對伊朗採取「進攻性作戰」條款，川普 12 月 7 日在 Truth Social 強硬發文威脅「若民主黨迫使關門，美軍將被迫從亞洲、歐洲（含烏克蘭與北約）、非洲及全球撤軍，並停止包含烏克蘭在內的一切外援」；《今日美國》同日更獨家取得五角大廈部長 Pete Hegseth 擬妥的應急命令草案，明確指示一旦關門即要求美軍歐洲司令部「暫停所有支援烏克蘭的行動」並自北約國家撤出部隊，儘管國防部 1 月舊指引原本認定安全任務應繼續運作（ABC News、Axios、The Hill、USA Today、Al Jazeera）。",
+          "波灣海上衝突同步延燒（延續週日 M/T Fogas 遇襲）：伊朗革命衛隊海軍 12 月 7 日宣稱 3 艘航行「未授權路線」的油輪在荷姆茲海峽與阿曼外海觸雷；英國海事貿易行動署（UKMTO）則證實週一有 2 艘通過海峽的商船遭不明拋射體擊中，其中 1 艘在阿曼西北方外海航行的 LNG 船起火且火勢一度未完全控制（AP News）。",
+          "美中軍事競逐正式突破大氣層紅線：美軍印太司令部司令 Samuel Paparo 週六於雷根論壇並經 CNBC、Fox News 12 月 7 日報導證實，中國今年 10 月首度執行「從在軌運行衛星發射武器攔截地面發射飛彈」的史上首例測試，且試圖同時發射地對空飛彈掩飾；美國空軍部長 Troy Meink 亦公開證實美方已正式展開太空武器測試，稱維持抑制策略已不可行，並強調五角大廈總額 1,800 億美元的「金穹（Golden Dome）」軌道反導計畫正持續推進且已完成實彈演練（CNBC、Fox News、GZERO Media）。"
+        ],
+        perspectives: {
+          industry: "一旦美中雙雙把太空從「衛星通訊與偵察輔助區」轉化為「軌道動能攔截實戰區」，商業低軌星座（如 Starlink）、航太國防供應鏈（含光學感測與軌道推進器製造商）的軍事抗毀傷規格與保險成本將全面改寫；而在中東，荷姆茲海峽連日出現「觸雷＋LNG 船遇襲起火」，代表即便油價受庫存壓抑，實質液化天然氣航運的戰爭險溢價仍居高不下。",
+          policy: "川普與赫格塞斯把「全球駐軍撤離日韓德與中止援烏情報」直接綁上週五政府關門談判桌，已非單純預算摩擦，而是行政權試圖用同盟安全承諾反制國會在對伊朗戰爭上的撥款限縮權——未來四天參院能否湊足 60 票避開關門，將決定明年 1 月民主黨接掌國會前夕美國安全承諾的剩餘公信力；以色列方面，艾森科特若驚險過關，雖不改變對伊朗強硬底線，但承諾遏止約旦河西岸屯墾暴力並配合川普戰後加薩藍圖，有助於減緩美以歐外交摩擦。",
+          market: "短期內地緣風險定價呈現『結構裂解』：市場對荷姆茲油輪零星襲擊已出現鈍化反應，但對 12 月 11 日美國政府關門衝擊聯邦採購（影響 200 萬聯邦雇員）及烏克蘭／北約軍援中斷風險尚未充分計價；防務與航太板塊則因「金穹」1,800 億美元軌道反導確認實測與中國太空破冰而持續獲得政策長單支撐。"
+        },
+        longTermImpact: "2026 年 12 月初的這週正在重塑冷戰結束以來兩大國際秩序支柱：在美國國內，跨黨派對外戰爭與駐軍共識正因財政與中東消耗戰徹底撕裂，使歐洲與東亞盟邦不得不為『華府內政動盪導致安全保護傘瞬間抽離』做最壞準備；在技術軍事層面，美中公開證實進行軌道反導武器實測，意味外太空非軍事化時代實質終結，未來十年全球戰略嚇阻將全面進入『空天一體化』的高不確定賽局。",
+        sources: [
+          { name: "AP News — Hormuz Mines & Eisenkot Countdown (12/7)", url: "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91" },
+          { name: "Times of Israel — Knesset 7-Day Clock (12/7)", url: "https://www.timesofisrael.com/liveblog_entry/eisenkot-formally-notifies-knesset-speaker-he-has-formed-government-paving-way-for-swearing-in-within-a-week-report/" },
+          { name: "Jerusalem Post — Eisenkot-Trump Call on Iran (12/7)", url: "https://www.jpost.com/israel-news/article-917444" },
+          { name: "ABC News — Trump Threatens Troop Pullout (12/7)", url: "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761" },
+          { name: "USA Today — Hegseth Memo to End Ukraine Aid (12/7)", url: "https://www.usatoday.com/story/news/politics/2026/12/07/hegseth-memo-end-ukraine-support-government-shutdown/93136416007/" },
+          { name: "Al Jazeera — Shutdown & Iran War Amendment (12/7)", url: "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats" },
+          { name: "CNBC — China Orbit Missile Intercept Test (12/7)", url: "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html" },
+          { name: "Fox News — US Testing Space Weapons & Golden Dome (12/7)", url: "https://www.foxnews.com/us/us-begins-testing-space-weapons-amid-growing-china-threat-air-force-secretary-confirms" }
+        ]
+      },
+      {
+        id: "2026-12-08-wallstreet-23-5-close-fed-boj-oil",
+        rank: 4,
+        domain: "macro",
+        publishedWindow: "2026-12-07 至 2026-12-08",
+        title: "華爾街「23/5」首個週一收黑：輝達與特斯拉雙殺拖累標普跌逾 1%、那指挫 1.49%；Fed 週三升息倒數美債殖利率守 5% 上方，日銀傳出擬今年第三度升息",
+        metric: "S&P 500 跌 1.02% 收 7,222.54、那指跌 1.49% 收 23,826.04；10Y 美債 5.012%；布蘭特油跌 1.9% 至 $89.89",
+        overviewBullet: "美股啟動 23/5 全天候交易後的首個常規週一（12/7）在 AI 治理陰霾與特斯拉併購破局夾擊下全面收黑，標普 500 連兩日跌幅達 1% 以上、那指跌 1.49%，新雲端 CoreWeave 再跌逾 5%；市場屏息等待週三 Fed、加拿大與紐西蘭央行升息決議（預期 Fed 升 1 碼且有 5% 升 2 碼機率）及週四美國 11 月 CPI，美債 10 年期殖利率小幅回落至 5.012%、美元由高點回吐至 104.65，外電另傳日銀已知會政府擬於 12/18 今年第三度升息至 1.5%。",
+        lead: "延續週日晚間「23/5」交易制度上線的結構性變革，全球主要風險資產在本週一正式進入「五大央行利率決策週」的定價考驗。美股單一權值雙雄（輝達與特斯拉）的負面催化劑迅速透過科技板塊向外擴散，迫使投資人從高槓桿算力交易進一步輪動至防禦與通訊板塊；與此同時，儘管美國 11 月非農轉負且原油在供給過剩預期下回落至 90 美元關口下方，多國央行在通膨與匯率壓力下仍維持偏鷹緊縮步調。",
+        keyFacts: [
+          "美股 12 月 7 日（23/5 首個常規週一交易日）全面收低並創 11 月下旬以來最低收盤：道瓊工業指數跌 340.18 點（-0.67%）收 50,420.61 點，標普 500 指數跌 74.53 點（-1.02%）收 7,222.54 點（兩週前 AI 股止穩以來首度連兩日跌逾 1%），那斯達克綜合指數跌 360.74 點（-1.49%）收 23,826.04 點，費城半導體指數一度重挫約 5%；科技股（-1.9%）、工業（-2.2%）與非必需消費（-2.1%）領跌，唯通訊服務在 Meta（+2.9%）與 Alphabet（+1.4%）帶動下逆勢漲 1.9%，新雲端 CoreWeave 宣布混合證券儲架發行後跌逾 5%（Reuters / Euronext、CNBC、AP News、Yahoo Finance）。",
+          "亞歐股市同日普遍偏弱：12 月 7 日除香港恆生指數上漲 0.38% 收 22,351.86 點外，日經 225 指數跌 0.54% 收 59,623.36 點（連續兩日位於 6 萬點下方）、南韓 KOSPI 跌 0.34% 收 5,223.94 點、中國滬深 300 跌 0.29% 收 3,994.11 點、澳洲 ASX 200 跌 0.22% 終止七連紅；歐股泛歐 STOXX 600 跌 0.25%、德國 DAX 跌 0.5% 至 25,799.36 點，英國富時 100 則平盤收 10,976.93 點（CNBC、AFP）。",
+          "債匯市場在超級央行週前夕略作喘息：受上週五美非農萎縮 6,000 人牽制部分激進升息押注，美國 10 年期公債殖利率週一小降 1 個基點至 5.012%（2 年期約 4.79%、30 年期約 5.37%）；上週五觸及 21 個月高點的美元指數回落 0.28% 至 104.65，歐元升 0.41% 至 1.0870 美元、日圓回穩 0.22% 至 160.35 兌 1 美元，現貨黃金微漲 0.08% 至每盎司 3,779.94 美元；比特幣則自上週重挫近 22% 的陰霾中反彈約 2.5% 回測 4.9 萬美元下方（Reuters / Euronext、FXEmpire、TokenPost）。",
+          "全球央行本週密集攤牌：市場對週三（12 月 9 日）Fed 升息 1 碼（25 bps）至 4.00%–4.25% 已幾乎視為定局（另保留約 5% 升息 2 碼機率），投資人高度緊盯主席 Kevin Warsh 會後聲明及週四（12 月 10 日）11 月 CPI 數據是否引爆明年 1 月再升息預期；同週加拿大與紐西蘭央行週三料同步升息、澳洲央行週二預計維持 4.85%，英國央行首席經濟學家 Huw Pill 亦於《星期日泰晤士報》預告還需「再緊縮一點」，而亞洲《經濟日報》引述知情人士指日本銀行已知會政府準備於 12 月 17–18 日升息 1 碼至 1.5%，創 37 年來首見單年三度升息（Reuters / Euronext、Proactive Investors、UDN / 經濟日報）。",
+          "國際油價受制於供給過剩預期而由漲轉跌：儘管週初阿聯外海再度傳出多起商船遇襲一度推升油價上漲近 2%，但週一尾盤因美國原油產量創下每日 1,408.8 萬桶歷史新高、商業原油庫存連四週增至 4.222 億桶、裂解價差跌至近 9 個月低點，加上 IEA 預估本季將重返供給過剩且 2027 年供給增量遠超需求，布蘭特原油終場收跌 1.74 美元（-1.9%）至每桶 89.89 美元，WTI 收跌 1.56 美元（-1.88%）至 81.59 美元（Reuters / Euronext、FXEmpire）。"
+        ],
+        perspectives: {
+          industry: "美股 23/5 首個交易日即遇上特斯拉與輝達雙重大事件，雖未爆發流動性閃崩，但市場觀察家指出夜間盤目前仍以散戶為主、機構大單稀缺，意味企業在亞洲時段發布重訊或突發財報的短期價格發現將更為劇烈；此外，美債 10 年期殖利率盤踞 5% 以上且空間發債利率高企（如 SpaceX 設備租賃利率達 8.28%、CoreWeave 再推股債儲架發行），正實質墊高重資本 AI 基建商的融資門檻。",
+          policy: "五大已開發央行在『美國就業轉弱但能源／關稅通膨居高不下』的停滯性通膨邊緣同步偏鷹，使政策容錯率極低；若日本銀行果真在本月中旬執行今年第三度升息至 1.5%、而 Fed 在週三又釋出 2027 年繼續升息點陣圖，全球低成本日圓套利資金與美元流動性將面臨雙重抽緊。",
+          market: "Fundstrat 與 Spartan Capital 等華爾街策略師直言「今年恐難見耶誕行情（Santa Claus rally）」，資金正明顯從單純靠故事支撐的高本益比科技股（如本益比 400 倍的特斯拉與高負債新雲端）撤出，轉向具備穩定自由現金流與受惠利率環境的電信、能源運輸與大型醫療股（如禮來因減肥新藥數據大漲）。"
+        },
+        longTermImpact: "2026 年底這場「5% 無風險美債殖利率＋全球央行連環升息＋原油受美國產量創高壓回 90 美元以下」的宏觀組合，標誌市場正從『無差別 AI 資本狂熱』過渡到『利率與現金流嚴格篩選期』。未來兩季若通膨黏性迫使歐美日央行把高利率延長至 2027 年中以後，市場領導權將從重資產擴張型 AI 概念股進一步切換至定價能力強、低槓桿的實體與軟體領頭羊。",
+        sources: [
+          { name: "Reuters / Euronext — Global Markets Close (12/7)", url: "https://live.euronext.com/en/financial-news/stocks-fall-tesla-nvidia-us-yields-and-dollar-ease-ahead-fed" },
+          { name: "CNBC — US & Asia-Pacific Market Close (12/7)", url: "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html" },
+          { name: "AFP — Stocks Slide Ahead of Fed (12/7)", url: "https://www.afp.com/en/ai-worries-pull-down-stocks-again-ahead-fed-meeting" },
+          { name: "AP News — Wall Street, Nvidia & Tesla (12/7)", url: "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4" },
+          { name: "FXEmpire — US Record 14.088M bpd & Oil Outlook (12/7)", url: "https://www.fxempire.com/forecasts/article/oil-price-forecast-wti-and-brent-stay-range-bound-as-risks-mount-1650228" },
+          { name: "BestStocks — Official Dec 7 US Close Summary (12/7)", url: "https://beststocks.com/market-today" }
+        ]
+      },
+      {
+        id: "2026-12-08-eu-gas-macron-nuclear-rotterdam-h2-joule",
+        rank: 5,
+        domain: "climate",
+        publishedWindow: "2026-12-07",
+        title: "歐洲天然氣受美國 LNG 洪流推低至 €77–79 兩月新低、德國儲氣卻跌破五成；馬克宏拍板加建 8 座 EPR2 核電廠搶攻 AI 算力電力，鹿特丹氫氣管線起火封路",
+        metric: "荷蘭 TTF 跌至 €77.25–78.70/MWh（較 10 月高點跌逾 25%）；德國儲氣跌破半數至 47.95%；法國規劃新建核電廠倍增至 14 座（首 6 座估達 €1,000 億）",
+        overviewBullet: "隨美國 11 月對歐 LNG 出口創新高及西北歐氣溫與風電預測回升，歐洲基準 TTF 天然氣 12/7 續挫至 €77.25–78.70/MWh（創近兩個月新低），但路透社指出歐盟儲氣已跌至 61.33%、德國更跌破五成至 47.95%，歐盟廢強制儲氣轉押全球 LNG 的策略正暴露供應脆弱性；電網與能源政策端，羅馬尼亞基載日前電價 12/7 仍飆上 €457.85/MWh，法國馬克宏將於週二拍板再建 8 座 EPR2 核反應爐（總計 14 座），荷蘭鹿特丹港氫氣管線則因挖掘損毀起火封路，《Joule》最新研究亦警告歐洲零碳電網須年增 €11–25 億投資以防骨牌停電。",
+        lead: "繼週末歐洲 Dunkelflaute 引發 11 國電價衝破 500 歐元後，過去 24 小時歐洲能源體系展現出『短期氣價因跨大西洋 LNG 湧入暫時降溫、但中長期基載與電網安全焦慮急遽升高』的雙重樣貌。當歐盟一方面準備放棄強制儲氣改賭全球 LNG 供應潮，法國則決定在大選前夕把核電建設計畫一口氣翻倍至 14 座，而鹿特丹港氫氣管線起火與權威期刊的電網停電模擬，也同步揭露潔淨能源基礎設施擴建背後的實體風險與資本代價。",
+        keyFacts: [
+          "歐洲批發天然氣基準荷蘭 TTF 近月期貨 12 月 7 日盤中一度下跌 3.5% 至每兆瓦時 77.25 歐元（09:25 GMT 報 €78.70/MWh），創 10 月初以來兩個月新低、較 10 月底 €103.10 高峰回落逾 25%（但仍近去年同期 €30 水準的三倍）；跌勢主因係美國對歐 LNG 出口在 11 月創下美伊戰爭以來新高（目前佔歐洲 LNG 進口逾 60%）、挪威氣田檢修後供氣回穩，以及氣象預報顯示德國風電將於週二衝破 30 GW、英國由低於 8 GW 彈升至 20 GW 以上（The Daily Energy、World Energy News / Reuters、Energy Live News）。",
+          "然而歐洲地下儲氣緩衝正以 2016 年以來最快速度消耗：根據 Gas Infrastructure Europe（AGSI+）最新數據，歐盟整體儲氣率已降至 61.33%（遠低於五年均值的 83% 與去年同期的約 74%），最大工業國德國更正式跌破半數大關僅餘 47.95%（自入冬高點 76% 下滑 10.5 個百分點）；在明年 1 月歐盟對俄國 LNG 禁令生效與擬取消 90% 強制儲氣目標的轉折下，路透社分析指歐洲正實質把能源安全保險由「歐陸地下儲槽」轉移到「美國德州與中東卡達的液化出口廠」（The Daily Energy、World Energy News / Reuters）。",
+          "區域電力瓶頸仍未完全解除：雖西北歐風電回升可望拉低週中電價，但東南歐電力市場 12 月 7 日持續承壓——羅馬尼亞 OPCOM 日前基載電價飆上 €457.85/MWh（尖峰 €570.88/MWh），此前一週匈牙利 HUPX 週均價高達 €349.40/MWh 使燃氣電廠獲利空間擴大至 €150/MWh；為化解跨境瓶頸，歐盟理事會與歐洲議會同日針對強制電網營運商將部分壅塞收益投入跨國聯網建設達成臨時協議，英國監管機構 Ofgem 亦新核准 16 項大型儲電專案（3e-news、Electricity Trading News Europe、Energy Live News）。",
+          "法國核能版圖迎來關鍵擴張：Euronews 12 月 7 日晚間報導，法國總統馬克宏將於 12 月 8 日主持艾麗舍宮核能政策委員會，正式確認增建 8 座新一代 EPR2 核反應爐，使法國規劃新機組總數由 6 座倍增至 14 座（首批 6 座排定 2038–2043 年商轉，日前亦核准支持 3 項小型模組化反應爐 SMR）；然而 EDF 最新估算首批 6 座造價計入通膨後已由原估暴增 40% 至約 1,000 億歐元（且政府擬動用 Livret A 國民儲蓄帳戶提供 60% 公貸），綠色和平更估至 2050 年總成本上看 3,800–6,500 億歐元，質疑馬克宏在總統大選前五個月、未待 RTE 2027 年初報告出爐即強行鎖定路線（Euronews）。",
+          "潔淨基建安全與穩定性挑戰同日浮現：歐洲首批大型氫能骨幹之一——位於荷蘭鹿特丹港 Maasvlakte 的工業氫氣管線於 12 月 6 日晚間因挖掘作業受損起火，營運商 Gasunie 聯手 Shell 採取受控火炬燃燒洩壓並封閉 A15 與 N15 公路至週一中午方才解封；同時能源權威期刊《Joule》刊出最新模擬研究警示，當電網移除具備旋轉慣量緩衝的傳統燃煤與燃氣機組、改由遠距風光接駁時，單一輸電線故障引發骨牌式大停電的機率將在去碳最後階段急升，但只要每年在電網穩定設備或輸電投資增撥 11 億至 25 億歐元（尚不及歐洲年均 3,000 億歐元電力支出的 1%）即可顯著消弭風險（ReneEnergy、Euronews / Joule）。"
+        ],
+        perspectives: {
+          industry: "鹿特丹氫氣管線施工破損起火提醒氫能與綠氨產業（如本週同步推進的約旦 1 GW／年產 20 萬噸綠氨前瞻工程與中國青能 500 Nm³/h 無銥 AEM 電解槽），輸送管網的施工圖資、防挖保護與應急洩壓規範仍待與傳統天然氣同等成熟；而在電力端，歐盟強制跨國輸電壅塞收益回投電網與英國放行 16 座大型儲能，正為高壓海纜、變壓器與構網型電池（BESS）製造商鎖定長期訂單。",
+          policy: "馬克宏以「豐沛低碳核電可吸引耗電龐大的 AI 資料中心落腳法國」為核心訴求，企圖在大選前把 14 座 EPR2 變成不可逆的國家資產，卻也將迫使法國在公共債務高企與 Livret A 社會住宅資金排擠之間做出政治抉擇；另方面歐盟放棄強制儲氣並封殺俄 LNG 後，全歐逾六成液化氣高度仰賴美國出口，如何在美歐貿易與科技監管衝突加劇之際確保「不從依賴俄國變成單邊受制美國」，將成布魯塞爾 2027 年最大戰略難題。",
+          market: "荷蘭 TTF 在德國儲氣跌破 48% 下竟能跌破 €79/MWh，反映市場短期定價權正由「歐陸庫存恐慌」切換為「美國與全球 LNG 現貨供給彈性」；然而交易員普遍示警 12 月中旬過後冷空氣將捲土重來，在缺乏足夠地下緩衝庫存的冬季後半段，歐洲氣價與東南歐日前電價極易因任何美伊戰事升級或寒流再度出現劇烈跳空。"
+        },
+        longTermImpact: "2026 年底歐洲一邊擁抱『美國 LNG 全球調度模式』、一邊重壓『法國 14 座大型核電與千萬千瓦級電網儲能改造』，正揭示先進經濟體在歷經四年能源危機後的終局共識：單靠間歇性再生能源無法同時滿足冬季供暖與 AI 算力基載需求，唯有把『可控低碳基載（核能）＋高韌性跨國電網＋多元跨洋氣源』綁成一體，才能避免電價危機與製造業外移成為常態。",
+        sources: [
+          { name: "World Energy News / Reuters — Europe Gas Shift (12/7)", url: "https://www.worldenergynews.com/news/europe-cuts-gas-storage-reliance-lng-dependence-780285" },
+          { name: "The Daily Energy — TTF €77–79 & Storage 47.95% (12/7)", url: "https://thedailyenergy.com/ttf-gas-price-two-month-low-lng-mild-weather/" },
+          { name: "Euronews — Macron 8 New EPR2 Reactors (12/7)", url: "https://www.euronews.com/2026/12/07/macron-to-confirm-eight-new-reactors-amid-debate-over-frances-nuclear-revival" },
+          { name: "Electricity Trading News Europe — SEE Power Premium (12/7)", url: "https://electricity.trade/see-powers-premium-over-gas-fired-cost-widens-to-e150-mwh-as-prices-climb-36-on-a-falling-ttf/" },
+          { name: "Energy Live News — Dunkelflaute, Wind & Ofgem Storage (12/7)", url: "https://www.energylivenews.com/2026/12/07/the-smarta-weekly-market-update-7th-december-2026/" },
+          { name: "ReneEnergy — Rotterdam H2 Fire & Clean Energy (12/7)", url: "https://www.reneenergy.com/post/clean-energy-news-roundup-december-7-2026-rotterdam-hydrogen-pipeline-fire-shuts-maasvlakte-as-eg" },
+          { name: "Euronews / Joule — Grid Blackout Study (12/5)", url: "https://www.euronews.com/2026/12/05/europes-clean-energy-transition-risks-increased-blackouts-but-theres-a-25bn-solution" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-07",
     weekday: "週一",
     window: "2026/12/06 08:00 – 12/07 08:00 (UTC+8)",
