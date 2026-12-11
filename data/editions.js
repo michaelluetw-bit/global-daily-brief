@@ -3,6 +3,172 @@
 // 每次更新後必須執行：node /Users/michael/Documents/global-daily-brief/scripts/validate-editions.mjs
 window.GLOBAL_BRIEF_EDITIONS = [
   {
+    date: "2026-12-11",
+    weekday: "週五",
+    window: "2026/12/10 08:00 – 12/11 08:00 (UTC+8)",
+    headline: "以色列 58–50 變天、艾森科特就任總理終結納坦雅胡 19 年執政；美 11 月核心 CPI 彈至 2.9% 引爆道瓊崩 1,586 點，Nscale 融資卡關拖累輝達蒸發 1,740 億美元；Copernicus 證實 11 月全球史上首破 +2°C",
+    themeSummary: "過去 24 小時全球政經、科技與氣候板塊同時迎來五道關鍵轉折：在耶路撒冷，以色列國會以 58 比 50 通過信任投票，由前參謀總長艾森科特（Gadi Eisenkot）宣誓就任總理，正式終結納坦雅胡長達 19 年的總理時代，同日華府避險關門露曙光、參院改推乾淨版臨時撥款，眾院卻因共和黨內鬨封殺 1.15 兆美元國防與監聽議程，北約秘書長呂特亦首訪法國核潛艦基地；宏觀與資本市場端，美國 11 月整體 CPI 雖因汽油大跌月減 0.1%、年增維持 3.7%，核心 CPI 卻加速至 2.9%，疊加聯準會鷹派立場與 AI 融資恐慌，引爆標普 500 重挫 2.91%、道瓊暴跌 1,586 點，歐盟則於同日達成數位歐元歷史性政治協議。AI 與科技端，輝達支持的新雲端商（neocloud）Nscale 因融資未到位暫停 Anthropic 690 億美元資料中心施工，連同黃仁勳在眾院提出對區域雲端「終身保留系統所有權」的新合規模式，拖累輝達單日挫跌 5.5%、蒸發約 1,740 億美元市值；《時代》雜誌同日評選 Anthropic 執行長 Dario Amodei 為 2026 年度風雲人物，全美至少 17 州失業救濟網則遭 AI 輔助網攻、Google 全球推進跨模型工作代理「Minis」。氣候能源端，歐盟 Copernicus 證實 11 月史上首度跨越工業化前 +2.05°C 門檻，歐盟能源部長則於布魯塞爾達成電力網路費新規並揭露荷姆茲危機已迫使歐洲額外多付 1,600 億歐元。",
+    overviewLead: "本期 5 則事件涵蓋 AI 算力融資與晶片出口監管新架構、年度 AI 領袖與公共資安危機、以色列政權輪替與美歐防務變局、美國通膨黏性引爆股災與數位歐元拍板，以及 +2°C 氣候臨界警報與歐洲電網能源帳單五大軸線：",
+    stories: [
+      {
+        id: "2026-12-11-nvidia-ownership-model-nscale-halt-broadcom-getty",
+        rank: 1,
+        domain: "ai",
+        publishedWindow: "2026-12-10",
+        title: "輝達擬對雲端商「終身保留晶片所有權」、單日重挫 5.5% 蒸發 1,740 億美元；Nscale 融資卡關暫停 Anthropic 690 億美元園區，美眾院封殺國防出口案、英國判 Getty 敗訴",
+        metric: "NVDA 跌 5.50%（$125.51）單日蒸發約 $1,740 億；Nscale 暫停 $690 億 Monarch 園區（Anthropic $450 億合約）；AVGO 上修 2027 AI 營收至 $1,250 億逆漲近 2%",
+        overviewBullet: "繼前一日補交 10-Q 財報與揭露 320 億美元雲端承諾後（最新後續進展），輝達（NVIDIA）執行長黃仁勳於美東時間 12 月 10 日出席美國眾議院情報委員會閉門聽證會，首度親口證實輝達晶片確曾遭轉運至中國，並宣布從最新量產的 Vera Rubin 世代起，對區域雲端服務商（regional cloud providers）改採「輝達交付完整系統並終身保留所有權」的端對端監管模式；然而同日 AI 基建融資警報全面拉響——輝達支持的英國新雲端商 Nscale 因融資延遲暫停美國西維吉尼亞州 690 億美元 Monarch 園區（原定供應 Anthropic 450 億美元算力）施工，引爆輝達暴跌 5.50%、Nebius 重挫 9.89%、CoreWeave 跌逾 6%，僅上修 2027 AI 財測至 1,250 億美元的博通（Broadcom）逆勢收紅；法制端亦見美眾院 197–224 阻擋含 AI 晶片出口條款的國防法案排程，英國上訴法院則判 Getty Images 控告 Stability AI 敗訴。",
+        lead: "過去 24 小時全球 AI 硬體生態系從「追逐無上限擴產」劇烈轉向「合規主權化與債務融資壓測」。輝達不惜顛覆延續數十年的硬體買斷商業模式、試圖以終身產權鎖住全球流向以換取華府國安信任；幾乎同一時刻，依賴高槓桿融資的新雲端商（neocloud）卻在聯準會高利率與銀行審貸收緊下出現第一道工程急煞車，將算力基礎設施的信用風險直接傳導至晶片與工業供應鏈。",
+        keyFacts: [
+          "輝達執行長黃仁勳於 12 月 10 日赴美國眾議院常設情報特別委員會（House Permanent Select Committee on Intelligence）閉門作證，在預先提交的聲明中為「與 Megaspeed 前高層 Alice Huang 的婚外情及設備管理疏失」公開致歉，首度承認「遺憾地，輝達晶片確實遭轉運走私至中國」；為堵住轉賣漏洞，黃仁勳宣布從已進入量產的新一代 Vera Rubin 晶片起，對區域雲端服務商全面改採「端對端合規商業模式（end-to-end compliance business model）」，由輝達供應完整整合電腦系統並「終身保留硬體所有權」，同時強制最終用戶揭露、定期實體稽核與導入「NVIDIA Fleet Intelligence」系統即時驗證晶片身分與地理位置（Hindustan Times、The Guardian、FourWeekMBA）。",
+          "AI 資料中心融資壓力同日具體引爆：輝達投資支持的英國新雲端商 Nscale 於 12 月 10 日證實，因專案融資尚未到位，已啟動美國西維吉尼亞州 Monarch Compute Campus 的分階段停工（managed ramp-down），預計最快延至 2027 年第一季視融資結果復工；該園區規劃總投資逾 690 億美元、總電力規劃達 8 GW，初期 1.38 GW 中約三分之一原定供應 Anthropic 高達 450 億美元算力合約。Nscale 前一日才剛撤銷 16.5 億美元收購 Anyscale 的計畫，英國《金融時報》同日更披露該公司考慮出售該核心園區以籌資；同日 Rowan Digital 亦因電網併網延遲暫停德州資料中心、Blue Owl 暫緩出售亞洲資料中心（Reuters / Investing.com、TechCrunch、Meta Trading Club）。",
+          "晶片與算力股 12 月 10 日遭受雙重重擊：輝達股價收跌 5.46%–5.50% 報 125.51–125.57 美元，單日市值蒸發約 1,740 億美元，幾乎將黃仁勳復職後創下的單日漲幅（約 9,520 億美元市值反彈）回吐達 98%；半導體 ETF（SMH）重挫 5.11%，應用材料（Applied Materials）跌 9.01%、英特爾（Intel）跌 7.44%、AMD 跌 7.04%，新雲端股 Nebius 暴跌 9.89%、CoreWeave 跌逾 6%、Iren 跌逾 3%，連原定為 Monarch 園區供電的工業巨頭卡特彼勒（Caterpillar）都重挫 7.82%。相較之下，博通（Broadcom）憑藉前晚把 2027 會計年度 AI 營收目標由 1,150 億美元上調至 1,250 億美元（高於 2026 全年總營收 1,065 億美元），早盤一度大漲 9.3%、終場仍逆勢收紅 1.86%–1.99%（FourWeekMBA、LA Times / AP、Meta Trading Club）。",
+          "出口管制立法與 AI 版權訴訟同日傳出重大結果：美國眾議院 12 月 10 日因 14 名共和黨議員倒戈，以 197 票贊成、224 票反對否決進入辯論的程序規則投票，使整合 1.15 兆美元 2027 財年國防授權法案（NDAA，內含擴大對中 AI 晶片出口管制條款）與《外國情報監聽法》（FISA）第 702 條續期的包裹議程受阻，中國商務部隨即強硬警告若美方一意孤行將堅決反制（FourWeekMBA、Politico / Yahoo）。",
+          "在歐洲法律戰場，英國倫敦上訴法院（Court of Appeal）12 月 10 日一致裁決駁回圖庫巨頭 Getty Images 的上訴（案號 EWCA Civ 1599），維持高等法院判決，認定生成式 AI 模型 Stable Diffusion 的數值權重（weights）並未儲存原始訓練影像，因此將可下載的模型權重引入或散佈至英國並不構成《版權、設計及專利法》定義下的「次級侵權複製品（infringing copy）」，僅維持少數早期產出含 Getty 浮水印的有限商標侵權認定；Getty 隨即呼籲英國政府立法強制揭露 AI 訓練資料來源（Channel NewsAsia、AA、CryptoNews）。"
+        ],
+        perspectives: {
+          industry: "輝達把區域雲端商的商業模式從「賣斷 GPU」改為「終身持有系統、雲端商僅成代管營運方」，雖能建立類似國防級裝備的流向追蹤鏈，卻勢必大幅加重輝達自身資產負債表與折舊負擔；配合 Nscale、Rowan Digital 相繼因融資與電網卡關停工，2027 年算力基建將加速向資產負債表雄厚的超大規模雲端商（hyperscalers）集中。",
+          policy: "儘管眾議院程序性投票因 FISA 隱私爭議暫時絆倒了國防法案與晶片出口附加條款，但華府兩黨對輝達「轉運漏洞」與供應鏈不透明的政治容忍度已降至冰點；相對地，英國上訴法院明確把「模型權重」排除在侵權複製品之外，替歐洲與英國開源模型託管與 AI 研發提供了關鍵的司法避風港。",
+          market: "博通盤中急漲近一成卻僅小幅收紅、而輝達單日蒸發 1,740 億美元與卡特彼勒暴跌近 8%，清楚表明華爾街不再只看訂單積壓數字，而是開始嚴格折價檢驗「高利率環境下，新雲端與 AI 實驗室（如 Anthropic、OpenAI）是否真正具備融資落地與現金流兌現能力」。"
+        },
+        longTermImpact: "2026 年 12 月 10 日標誌著 AI 算力資本週期的兩大結構分水嶺：第一，高階 AI 晶片已正式被定義為「準戰略物資」，未來頂尖算力不再能自由買斷流通，而是走向「原廠產權鎖定＋地理遙測＋政府授權」的特許營運體系；第二，高利率環境與銀行風險控管正淘汰缺乏自有現金流的中小型新雲端業者，AI 資料中心市場將從百花齊放轉向殘酷的資本整併期。",
+        sources: [
+          { name: "TechCrunch — Nscale's Anthropic Data Center on Hold as Nvidia's Austerity Bites (12/10)", url: "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" },
+          { name: "Reuters / Investing.com — Nscale Pauses West Virginia AI Campus Over Financing (12/10)", url: "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953" },
+          { name: "Hindustan Times — Jensen Huang Full Statement Before House Intelligence Committee (12/10)", url: "https://www.hindustantimes.com/world-news/us-news/jensen-huang-hearing-read-nvidia-ceo-s-prepared-statement-before-us-house-intelligence-committee-101796936356720.html" },
+          { name: "The Guardian — Jensen Huang Testifies Before House Intelligence Committee (12/10)", url: "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee" },
+          { name: "FourWeekMBA — AI Daily: Nvidia Loses $174B, House NDAA Rule Fails & Getty Appeal (12/10)", url: "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/" },
+          { name: "Channel NewsAsia / Reuters — Getty Images Loses UK Appeal Against Stability AI (12/10)", url: "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336" }
+        ]
+      },
+      {
+        id: "2026-12-11-amodei-time-poy-ai-state-cyberattacks-google-minis",
+        rank: 2,
+        domain: "tech",
+        publishedWindow: "2026-12-10",
+        title: "《時代》選 Anthropic 執行長 Dario Amodei 為 2026 年度風雲人物；AI 網攻橫掃美 17 州失業救濟與發薪商 CGI 致逾九洲離線，Google 推跨模型工作代理「Minis」",
+        metric: "Anthropic 市值破 $1.5 兆（11 月 IPO 募 $810 億）；美至少 17 州失業網遭 AI 攻擊、9 州一度離線；F5 CVE-2026-145717 達 CVSS 9.8 遭主動利用",
+        overviewBullet: "全球科技界在 12 月 10 日呈現「AI 安全光環與公共網路防線失守」的強烈張力：《時代》雜誌（TIME）正式宣布 Anthropic 共同創辦人兼執行長 Dario Amodei 獲選「2026 年度風雲人物」，表彰其領導估值逾 1.5 兆美元的 Claude 開發商並同時推動安全監管與加密防護；同一日美國公共部門卻遭大規模 AI 輔助網攻重創——美聯社披露至少 17 州失業救濟系統過去一週遭 AI 自動化攻擊（充斥亡者詐領與篡改帳戶），至少 7 至 9 州入口網站被迫離線，發薪外包商 CGI 系統停擺更波及伊利諾、愛荷華與亞利桑那州公務員發薪，F5（CVSS 9.8）與 Palo Alto Networks 亦同日爆發零時差漏洞遭積極利用；企業應用端則見 Google 全球啟動 Workspace「Gemini 工作代理」並推協作子代理「Minis」，率先支援 Claude 5.5 並預告下週接入 OpenAI 模型。",
+        lead: "過去 24 小時突顯出 2026 年底科技產業最核心的矛盾：一方面，主張「加速能力同時強行踩下安全煞車」的 Anthropic 領袖站上全球文化與資本市場的聚光燈中央；另一方面，人工智慧賦能的自動化攻擊正以低成本、高併發方式直接貫穿美國州級政府社福與企業邊界防火牆，迫使科技巨頭與政府在「全面代理化辦公」與「基礎設施防禦重構」之間展開時間競賽。",
+        keyFacts: [
+          "《時代》雜誌（TIME）於美東時間 12 月 10 日上午公布 2026 年「年度風雲人物（Person of the Year）」得主為 43 歲的 Anthropic 共同創辦人兼執行長 Dario Amodei（繼 2025 年「AI 建築師群像」後單獨獲獎）。總編輯 Sam Jacobs 稱 Amodei 為「這令人暈眩時刻的締造者」與「AI 時代的先知」，指出其一面警示 AI 恐帶來滅絕與失業風險、今年二月更因拒絕五角大廈將 Claude 用於大規模國內監控與全自主武器而遭川普政府封殺與提起訴訟，一面又率領 Anthropic 於 11 月 19 日在納斯達克（代碼 ANT）完成募資 810 億美元（毛額 935 億美元）、估值突破 1.5 兆美元的史上最大 IPO，目前服務逾半數財星 500 強企業（The Guardian、ABC News、CNET、AA）。",
+          "AI 驅動的公共部門網路攻擊全面升級：美聯社（AP）與 Yahoo Tech 12 月 10 日揭露，美國聯邦勞工部督察長辦公室正緊急調查針對各州勞動與薪資系統的連環事件，過去一週已有至少 17 個州的失業救濟系統遭 AI 輔助攻擊（出現大量以已故人士名義申請救濟的異常高峰，以及頻繁竄改受益人銀行帳號與電子信箱）；南卡羅來納州證實系統遭入侵，威斯康辛、馬里蘭與德州主動關閉入口網站護資，週三晚間全美一度有至少 9 個州失業系統（含堪薩斯、密蘇里、紐澤西、賓州、南達科他等）陷入離線或異常。同時間服務多州的發薪處理商 CGI 本週被迫下線，導致伊利諾與愛荷華州受波及、亞利桑那州緊急改採兩週前舊報表發薪；捷克內政部亦於 12 月 10 日因網攻關閉系統（Yahoo Tech / AP、AA）。",
+          "企業級網路設備同日爆發多起已遭實戰利用的高危漏洞警報：網安大廠 Palo Alto Networks 於 12 月 10 日警告，其 PAN-OS 防火牆 SAML 認證簽章驗證漏洞 CVE-2026-0342（由內部研究員、Hadrian 與 OpenAI 協作發現）正遭駭客積極測試與利用，無需權限即可迫使防火牆向內部服務發起未授權請求並重複觸發進入維護模式；F5 亦警告其 BIG-IP APM 遠端程式碼執行漏洞 CVE-2026-145717（CVSS v3 高達 9.8）與 F5 AI Guardrails / AI Red Team 漏洞 CVE-2026-144435 均已遭實戰利用，美國網路安全暨基礎設施安全局（CISA）已火速將兩項漏洞列入 KEV 強制修補清單，下令聯邦機構分別於 12 月 12 日與 23 日前完成修補（BleepingComputer、The Hacker News）。",
+          "在企業工作流競爭中，Google 繼前一日發表後於 12 月 10 日在全球展開 Google Workspace「Gemini 工作代理（Gemini agent）」正式部署（率先向新申辦 Business Standard 與 Plus 客戶開放，既有企業客戶未來數週跟進），並同步開啟個人與團隊協作子代理「Minis」10 天預覽計畫。Team Minis 具備獨立的 Google Workspace 帳號、加密驗證企業身分與專屬信箱，可常駐在微虛擬機（micro-VM）沙盒內跨 Gmail、Docs、Drive、Microsoft 365、Salesforce、Slack 與逾 300 個開放模型上下文協定（MCP）連接器執行多步驟任務，即便使用者闔上筆電仍可持續於雲端運作（The Verge、The Decoder、Indian Express）。",
+          "特別引人矚目的是 Google 此次採取的多模型中立策略：Gemini agent 雖預設針對 Gemini 4 Neon 優化並支援自動模型路由，但企業 IT 管理員已可即時啟用競爭對手 Anthropic 的 Claude Opus 5.5 與 Sonnet 5.5，並預定自 12 月 14 日起開放試用 OpenAI 前沿模型，讓 Google 成為目前唯一在同一治理控制台內同時提供三大閉源模型家族的雲端巨頭，正面迎戰 Meta 的 Muse 與 OpenAI 的 Dots（The Decoder、The Hans India、Omniscient Media）。"
+        ],
+        perspectives: {
+          industry: "Google 開放 Workspace 代理直接調度競爭對手 Claude 與 OpenAI 模型並配備 300+ MCP 連接器，宣告企業軟體戰場正式從「單一模型跑分」轉向「跨模型權限編排、沙盒稽核與企業上下文綁定」；而 OpenAI 協助發現 Palo Alto Networks SAML 漏洞與 AI 攻破 17 州失業網的對比，則顯示 AI 攻防自動化正同步改寫資安工業的運作節奏。",
+          policy: "Dario Amodei 獲選《時代》風雲人物凸顯主流社會對「AI 寡頭自行裁決安全與軍事紅線」的矛盾心理——一方面民主黨即將重掌國會推動 AI 監管立法，另一方面各州失業救濟與外包薪資系統（CGI）在 AI 網攻面前顯得脆弱不堪，政府自身數位防禦現代化已迫在眉睫。",
+          market: "Anthropic 憑藉 11 月 810 億美元歷史級 IPO 與逾半數財星 500 強採用率坐穩資本市場新標竿，並把企業價值評估基準推向「安全合規與企業流程滲透率」；而 F5、Palo Alto Networks 接連遭鎖定攻擊與 CISA 限期修補，也強化了企業對零信任身分認證與 AI 代理安全防護的剛性預算。"
+        },
+        longTermImpact: "2026 年底的科技格局正由兩股力量定型：首先，AI 代理正全面獲得「企業數位員工身分」（獨立帳號、信箱與可稽核權限），未來軟體權限管理（IAM）的核心對象將從人類員工倍增至數倍規模的代理程式；其次，當 AI 能以近乎零邊際成本發動大規模身分冒用與漏洞挖掘時，傳統政府公共服務與企業外包架構若未完成後量子與 AI 抗衡級改造，社會信任與行政運作將長期暴露於高頻中斷風險之中。",
+        sources: [
+          { name: "The Guardian — Time Names Anthropic CEO Dario Amodei Person of the Year (12/10)", url: "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic" },
+          { name: "ABC News — Anthropic's Dario Amodei Named TIME's 2026 Person of the Year (12/10)", url: "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382" },
+          { name: "Yahoo Tech / AP — AI Cyberattacks Hit 17 States' Unemployment & State Payroll Systems (12/10)", url: "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-are-knocking-state-payroll-systems-offline-heres-what-we-know-so-far-214406544.html" },
+          { name: "BleepingComputer — Palo Alto Networks PAN-OS Flaw CVE-2026-0342 Exploited (12/10)", url: "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks" },
+          { name: "The Hacker News — F5 Warns of Two Exploited Flaws Added to CISA KEV (12/10)", url: "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html" },
+          { name: "The Verge — Google Globally Rolls Out Gemini AI Agent for Work & Minis (12/9–12/10)", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
+          { name: "The Decoder — Google Brings Rival Claude & OpenAI Models into Gemini Business Agent (12/9–12/10)", url: "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates" }
+        ]
+      },
+      {
+        id: "2026-12-11-eisenkot-sworn-in-israel-pm-us-shutdown-avert-nato-nuclear",
+        rank: 3,
+        domain: "geopolitics",
+        publishedWindow: "2026-12-10",
+        title: "以色列變天：國會 58–50 通過信任案、艾森科特宣誓就任總理終結納坦雅胡 19 年執政；美參院退讓改推乾淨版撥款避關門、眾院內鬨卡住 1.15 兆國防案，北約首訪法國核潛艦基地",
+        metric: "以色列國會 58–50 通過第 38 屆政府；美參院週五表決 CR 延至 3/19、眾院 197–224 阻擋 NDAA/FISA；法軍年砸 €56 億維持 290 枚核彈頭",
+        overviewBullet: "延續昨日的國會前哨戰（最新投票結果與權力交接），以色列 120 席國會於當地時間 12 月 10 日正式以 58 票贊成、50 票反對通過信任投票，前參謀總長艾森科特（Gadi Eisenkot）隨即宣誓就任以色列第 15 位總理，正式終結納坦雅胡累計 19 年的總理執政並開啟由右翼、中間、左派、極端正統派及阿拉伯政黨外部護航的歷史性少數派政府；華府方面，繼參院 45–50 否決大包裹方案後，共和黨領袖 Thune 於 12/10 退讓並改排週五表決眾院「乾淨版」臨時撥款以避開 12/11 午夜關門，但眾院保守派倒戈以 197–224 封殺綁定 FISA 續期的 1.15 兆美元國防法案程序動議；歐洲防務同日亦現重大訊號，北約秘書長呂特（Mark Rutte）親自登上法國 Île Longue 核潛艦基地，強化歐洲前沿核嚇阻。",
+        lead: "過去 24 小時西方與中東地緣秩序迎來深層洗牌。在耶路撒冷，艾森科特以跨光譜的「反納坦雅胡少數聯盟」完成自 2023 年 10 月 7 日戰爭爆發後最重大的政治清算與權力輪替；在華盛頓，隨著距離 1 月民主黨重掌兩院僅剩數週，共和黨主導的看守國會在避免停擺與強推年終大法案之間發生劇烈內裂，迫使歐洲與北約加速把「不依賴美國單邊承諾」的自主核嚇阻擺上檯面。",
+        keyFacts: [
+          "以色列國會（Knesset）12 月 10 日經過數小時激烈辯論後，以 58 票贊成、50 票反對（其餘 11 至 12 名議員棄權或缺席）正式通過對第 38 屆新政府的信任投票，66 歲 Yashar 黨領袖、前以色列國防軍參謀總長艾森科特（Gadi Eisenkot）立即宣誓成為以色列第 15 任總理（亦是首位非歐洲裔／摩洛哥猶太移民後裔出身的總理），正式把合計執政達 19 年、現年 77 歲的納坦雅胡送入反對黨席位；關鍵票數中，阿拉伯政黨 Ra'am 投下 8 票贊成、Joint List 棄權，極端正統派猶太聯盟黨（UTJ）雖有兩名議員跑票反對（連同 Yashar 一名議員反對），仍足夠讓這組不足 61 席的少數派聯合政府過關（The Guardian、TIME、RFI、Al Jazeera）。",
+          "艾森科特新內閣兼顧鷹派國防與社會修復布局：國防部長由強硬派李柏曼（Avigdor Liberman）出任、外交部長由前總理拉皮德（Yair Lapid）擔任、自由派民主黨領袖高蘭（Yair Golan）接替極右派班格維爾掌管公共安全與警政，並誕生以色列首位女性財政部長 Liran Avisar Ben-Horin。新政府承諾上任 14 天內設立獨立國家委員會徹底調查 10 月 7 日國安失靈、30 天內撤銷極右翼史莫崔赫主導的西岸屯墾辦公室並將民政權歸還軍方，同時配合美國總統川普的加薩停火與重建計畫；川普 12/10 公開盛讚艾森科特「會做得很出色」，法國總統馬克宏亦致賀（RFI、Yahoo / AP、TIME）。",
+          "然而以色列新政局根基依然脆弱：新政府必須在 90 天內通過極端正統派兵役法案，並於 2027 年 3 月 31 日前取得過半數通過年度預算，否則國會將自動解散重選；納坦雅胡在卸任演說中指控新政府依靠阿拉伯政黨「企圖毀滅猶太國家」，誓言發動「每日鬥爭」迅速推翻艾森科特，而失去總理保護傘的納坦雅胡也將更難推遲貪腐案審判與面對國際刑事法院（ICC）逮捕令壓力（NY Post、RFI、Daily Sabah）。",
+          "華府避免聯邦政府關門取得決定性突破但重大軍事立法卡關：在參議院週三晚間以 45 比 50 封殺綁入國防案、農業法案、FAA 125 億美元航管撥款與伊朗戰費的程序動議後，參院共和黨領袖約翰·圖恩（John Thune）12 月 10 日順應川普公開表態「也許直接通過眾院簡單延續案就好」，正式讓步並排定週五（12/11 午夜大限前）表決眾院以 344–74 通過的「乾淨版」臨時撥款法案（CR，延續大部分機構經費至 2027 年 3 月 19 日，並給退伍軍人事務部與軍建全年度經費），暫時擱置民主黨要求禁止未經授權對伊朗動武與海上封鎖的資金限制條款（NYT、CBS News、Reuters / Devdiscourse）。",
+          "同日眾議院卻爆發共和黨內部叛變：由於保守派自由黨團強烈不滿領導層將《外國情報監聽法》（FISA）第 702 條無搜索令監聽權限續期強行綁入總額 1.15 兆美元的國防授權法案（NDAA）且未設美國公民隱私護欄，14 名眾院共和黨人倒戈與民主黨聯手以 197 比 224 否決規則投票，使延續逾六十年的年度 NDAA 與 FISA 雙雙被迫延至下週重新闖關；在大西洋彼岸，北約秘書長呂特（Mark Rutte）與盟國大使 12 月 10 日搭乘空中加油機赴法國 Île Longue 核潛艦基地並登上核動力彈道飛彈潛艦（2011 年以來首位到訪的北約秘書長），展示法國年費 56 億歐元維持 290 枚核彈頭及甫試射 M51.3 飛彈的實力，目前德國、波蘭、荷蘭、瑞典等約 12 個歐洲國家已簽署加入法國「前沿核嚇阻」協作（Politico / Yahoo、Reuters / Yahoo）。"
+        ],
+        perspectives: {
+          industry: "以色列新內閣將警政與西岸事務交由務實與自由派人士主導並撤銷極右翼屯墾機構，有助於緩解歐美對以色列企業與國防工業的制裁及外交抵制壓力；反觀美國國會 NDAA 卡關至下週甚至可能跨年留待民主黨多數處理，短期內將讓五角大廈 2027 財年新興武器、AI 採購與造艦合約撥付進度承壓。",
+          policy: "艾森科特宣誓就職終結了以色列歷史上最極端右翼政府，但他對巴勒斯坦建國仍抱持反對立場且對黎巴嫩與伊朗維持軍事鷹派威懾，因此外交轉向將體現在「修復美歐同盟、重啟加薩談判機制與啟動 10/7 調查」，而非立刻讓步中東領土主權；同時北約秘書長親自為法國核潛艦背書，意味歐洲正實質建構獨立於美國政治擺盪之外的核保護傘備案。",
+          market: "美國參院轉向採納眾院乾淨版 CR 幾乎排除了週末聯邦政府第四度關門及川普威脅「全球撤軍、斷援烏克蘭」的極端風險，以色列順利完成憲政輪替亦有助抑止中東戰火失控升級；然而伊朗同日宣稱在荷姆茲海峽上空擊落美軍無人機且民主黨 1 月即將接掌國會，區域能源與軍工板塊政治溢價仍難迅速消退。"
+        },
+        longTermImpact: "2026 年 12 月 10 日同時改寫了中東與跨大西洋的安全結構：以色列正式進入「後納坦雅胡時代」的少數派聯合政治試驗期，其能否撐過 2027 年 3 月預算大關將決定該國究竟走向制度自我修復抑或再次陷入右翼反撲；而在美國政治極化導致國會連傳統國防法案都難以如期過關的背景下，北約盟邦加速靠攏法國核嚇阻架構，標誌西方集體防禦正不可逆轉地邁向多極分擔。",
+        sources: [
+          { name: "The Guardian — Gadi Eisenkot Sworn In as Israeli PM, Ousting Netanyahu (12/10)", url: "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu" },
+          { name: "TIME — Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel's PM (12/10)", url: "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister" },
+          { name: "RFI — Who Is Israel's New PM Gadi Eisenkot and What Could Change (12/10)", url: "https://www.rfi.fr/en/international/20261210-who-is-gadi-eisenkot-and-what-could-change-for-israel-after-netanyahu" },
+          { name: "The New York Times — Shutdown Threat Dims as Senate Plans Vote on Stopgap Bill (12/10)", url: "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html" },
+          { name: "Politico / Yahoo — House GOP Chaos Tanks Defense Bill, FISA Renewal (12/10)", url: "https://www.yahoo.com/news/politics/articles/house-gop-chaos-tanks-defense-203824475.html" },
+          { name: "Reuters / Yahoo — NATO's Rutte and Allies Visit French Nuclear Submarine Base (12/10)", url: "https://www.yahoo.com/news/articles/natos-rutte-senior-diplomats-visit-091350272.html" }
+        ]
+      },
+      {
+        id: "2026-12-11-us-nov-cpi-wallstreet-selloff-eu-digital-euro",
+        rank: 4,
+        domain: "macro",
+        publishedWindow: "2026-12-10",
+        title: "美 11 月核心 CPI 彈升至 2.9%、整體維持 3.7%！鷹派 Fed 疊加 AI 融資恐慌引爆華爾街血洗（道瓊暴跌 1,586 點、標普挫 2.91%）；歐盟達成數位歐元歷史性協議",
+        metric: "美 CPI 月減 0.1%、年增 3.7%、核心年增 2.9%；道瓊 -3.13%（49,148.59）、S&P 500 -2.91%（7,046.57）、那指 -3.03%；歐盟拍板數位歐元架構",
+        overviewBullet: "延續前一日聯準會（Fed）升息 1 碼與暗示 2027 年再升兩次的鷹派衝擊（最新通膨數據與全球市場定價），美國勞工統計局（BLS）12 月 10 日公布 11 月 CPI 月減 0.1%（主因汽油月挫 8.6%）、年增率維持 3.7%，但核心 CPI 年增率反彈加速至 2.9%（前值 2.6%），徹底澆熄市場對明年初停止緊縮的幻想；加上 Nscale 暫停資料中心觸發 AI 融資疑慮，美股 12/10 全面崩跌——道瓊暴挫 1,586.58 點（-3.13%）、標普 500 重挫 2.91%（約 94% 成分股收黑）、那指跌 3.03%，美元指數衝上 105.5、比特幣回落至 4.72 萬美元；同一時間歐洲金融體制邁出重要一步，歐盟理事會與歐洲議會於 12 月 10 日正式就「數位歐元」與實體現金保障法案達成政治協議。",
+        lead: "過去 24 小時全球金融市場經歷了 2026 年第四季最劇烈的一次跨資產估值修正：一份「看似符合預期」的通膨報告之所以引發道瓊單日急殺近 1,600 點，關鍵在於核心物價反彈回 2.9% 證實了聯準會「2027 年繼續升息」的硬約束並非虛張聲勢，當高利率遇上高度依賴舉債擴張的 AI 算力建設時，股票風險溢價與估值倍數立即遭到雙重壓縮。",
+        keyFacts: [
+          "美國勞工統計局（BLS）12 月 10 日美東時間上午 8 時 30 分公布 11 月消費者物價指數（CPI）：整體 CPI 經季調月減 0.1%（符合預期，10 月為 +0.4%），主要歸功於能源價格急回（汽油月跌 8.6%、燃油月跌 12%），但年增率仍停留在 3.7%（與 9 月持平）；更具指標性的核心 CPI（扣除食品與能源）月增 0.2%、年增率由 9 月的 2.6% 加速升至 2.9%，且食品雜貨與外食通膨重回 3% 以上。同日公布的週初領失業金人數為 19.3 萬人（略高於預估 19.1–19.2 萬與前值 18.1 萬），11 月聯邦預算赤字為 1,830 億美元（優於預估的 -2,647 億）（Seeking Alpha / BLS、CryptoNews、Meta Trading Club）。",
+          "數據雖吻合共識，卻與前日聯準會鷹派點陣圖及 AI 資料中心融資中斷形成共振，引爆美股 12 月 10 日全面拋售（標普與那指創 11 月 20 日以來最慘單日，道瓊創 11 月 5 日以來最大跌幅）：標普 500 指數重挫 211.50 點（-2.91%）收 7,046.57 點（距歷史高點回檔 9.9%，約 94%–95% 成分股下跌，11 大類股全盤皆墨，科技股跌 4.15%、原物料跌 3.92%、工業跌 3.65%）；道瓊工業指數暴跌 1,586.58 點（-3.13%）收 49,148.59 點；那斯達克指數重挫 729.04 點（-3.03%）收 23,334.34 點；羅素 2000 小型股跌 2.99%（LA Times / AP、Meta Trading Club、Pulsafi）。",
+          "利率、匯率與替代資產劇烈波動：10 年期美債殖利率在 CPI 公布後一度跳升至 4.99%，隨後因股市大跌引導避險買盤回落至 4.92%；下午 30 年期公債標售得標利率達 5.300%（高於前次 5.289%）；美元指數大漲 0.9% 升抵約 105.5（2025 年 3 月以來最高）；2 月黃金期貨收跌 1.5% 報每盎司 3,745.80 美元；比特幣回跌至約 47,200 美元（前日一度突破 50,000 美元，今年初曾高達約 97,000 美元）；恐慌指數 VIX 飆升約 26% 至 26 附近（Meta Trading Club、LA Times / AP）。",
+          "房貸利率與消費循環股同日承壓：由於市場重新定價 2027 年聯準會可能升息兩至三次，居家裝修與建商股重挫，RH 盤後重跌約 11.5%（財報遜於自家展望並直言高房貸利率抑制購屋與家具需求）、Builders FirstSource 跌 6.7%、Lennar 跌 4.28%，網路設備廠 Ciena 因獲利不如預期大跌 11.62%，Birkenstock 展望疲弱暴跌 23.06%；Costco 盤後公布 Q1 營收 757.7 億美元、EPS 5.66 美元（扣除特別股利稅務利益與關稅退稅後約 4.93 美元，同店銷售不含油價匯率增 7.7%），微漲約 0.3%。總統川普同日則再次發文施壓聯準會應給出「全球最低利率」（LA Times / AP、Meta Trading Club）。",
+          "歐洲市場同步走弱之際，歐盟金融基建達成重大里程碑：歐盟理事會（Council of the EU）與歐洲議會於 12 月 10 日清晨正式就「單一貨幣包裹（Single Currency Package）」達成政治協議，確立歐洲央行（ECB）推動「數位歐元（Digital Euro）」的法律架構與實體現金強制收受保障。該架構定位數位歐元為線上與離線皆可用、基本服務免費且具隱私保護的央行數位公共貨幣，藉此降低歐元區日常零售支付對 Visa、Mastercard 等美資支付網路的依賴，同時透過個人持有上限防範銀行存款流失；依既定時程，ECB 將於 2027 年下半年展開為期一年的試點並目標於 2029 年正式發行（EU Council、EU Today）。"
+        ],
+        perspectives: {
+          industry: "核心 CPI 回升至 2.9% 與 30 年期美債標售利率站上 5.30%，直接抬高企業發債與專案融資的無風險基準利率；這不僅立即重擊 RH、Lennar 等高利率敏感型房地產鏈，也迫使資本密集的零售、電信與資料中心業者加速收縮低報酬投資、嚴控庫存與資本支出。",
+          policy: "聯準會與川普白宮之間的政策衝突已白熱化——即便汽油大跌拉低單月 CPI，核心物價上行讓聯準會握有充分經濟理據拒絕政治降息喊話；在歐洲，歐盟立法機構趕在 2026 年底拍板數位歐元政治協議，展現出歐洲在大西洋支付制裁與地緣摩擦陰影下全力推進「貨幣與支付主權」的堅定共識。",
+          market: "標普 500 單日抹去近 3% 且跌至距歷史高點僅差 0.1 個百分點即觸及 10% 技術回調門檻，顯示市場正把定價重心從「通膨見頂」切換為「高利率維持多久與企業盈餘能否支撐估值」；短期內除非核心服務通膨或美債殖利率回落，否則高估值科技股與槓桿資產將持續面臨高波動考驗。"
+        },
+        longTermImpact: "2026 年 12 月 10 日徹底打破了「能源價格回落就能自動帶動央行降息」的市場幻想。在關稅成本轉嫁、軍事與能源供應鏈重塑所造成的結構性核心物價黏性下，近 5% 的十年期美債殖利率正成為全球資產的長期定價錨；與此同時，歐盟通過數位歐元法律框架亦預示全球跨國支付體系正從單一美元卡片網路，正式走向主權數位貨幣與區域金融自主並存的新格局。",
+        sources: [
+          { name: "Los Angeles Times / AP — S&P 500 Sinks 2.9%, Dow Drops 1,586 Points on Inflation & Fed Fears (12/10)", url: "https://www.latimes.com/business/story/2026-12-10/s-p-500-sinks-2-9-dow-drops-1-500-in-wipeout-on-wall-street-as-inflation-stays-high" },
+          { name: "Meta Trading Club — Close Recap Dec 10: Market Selloff, Yields, Commodities & CPI Table (12/10)", url: "https://www.metatradingclub.com/close-recap-dec-10-2026-stock-market-selloff-dow-drops/" },
+          { name: "Seeking Alpha — November CPI Doesn't Change the Fed's Math (12/10)", url: "https://seekingalpha.com/article/4976860-november-cpi-doesnt-change-fed-math" },
+          { name: "Pulsafi — Today's Market Pulse & Sector Breakdown (12/10)", url: "https://www.pulsafi.com/market-today" },
+          { name: "Council of the EU — Council and Parliament Secure Agreement on Digital Euro & Cash Safeguards (12/10)", url: "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/" },
+          { name: "EU Today — EU Reaches Landmark Digital Euro Agreement for Monetary Sovereignty (12/10)", url: "https://eutoday.net/eu-digital-euro-agreement-european-monetary-sovereignty/" }
+        ]
+      },
+      {
+        id: "2026-12-11-copernicus-2c-november-eu-energy-160b-oil-china",
+        rank: 5,
+        domain: "climate",
+        publishedWindow: "2026-12-10",
+        title: "Copernicus 證實 11 月史上首破工業化前 +2.05°C！歐盟能源部長拍板電力網路費新規並揭露荷姆茲危機多燒 1,600 億歐元；中國原油進口飆 1,230 萬桶推升布蘭特重返 $90.18",
+        metric: "11 月全球均溫 14.53°C（較工業化前 +2.05°C）、聖嬰 Niño 3.4 達 30.02°C；歐盟因荷姆茲危機多付 €1,600 億；布蘭特收漲至 $90.18／桶",
+        overviewBullet: "歐盟哥白尼氣候變化服務（Copernicus C3S）12 月 10 日公布震撼氣候統計：2026 年 11 月成為人類有觀測紀錄以來首個全球單月均溫超越工業化前（1850–1900）2°C 的月份（高達 +2.05°C），且 11/28 單日距平飆至 +2.30°C、聖嬰 Niño 3.4 海區月均溫 30.02°C 寫下 ERA5 歷史極值，2026 全年已有逾七成機率追平或超越 2024 年史上最熱紀錄；能源與政策端，歐盟能源部長 12 月 10 日於布魯塞爾通過「電力網路收費法規」與「甲烷進口更新規則」理事會立場以壓低電價與穩住供氣，會中更揭露荷姆茲海峽戰事爆發以來歐洲已額外多付 1,600 億歐元能源代價；國際油市則因油輪安全風險與中國 11 月原油進口回升至 1,230 萬桶／日，推動布蘭特原油 12/10 反彈重返 90.18 美元。",
+        lead: "過去 24 小時全球能源與氣候體系同時釋放出「物理系統跨過臨界門檻」與「地緣燃料依賴的巨額財政代價」兩道警訊。在超級聖嬰與人為暖化疊加下，單月均溫首次衝破 +2°C 門檻證實極端氣候正加快演變；而歐盟官員自曝為維繫傳統化石燃料供應已額外付出高達 1,600 億歐元帳單，更讓歐洲各國把電網投資改革與擺脫進口燃料從「減碳目標」徹底升級為「經濟生存自救」。",
+        keyFacts: [
+          "歐盟哥白尼氣候變化服務（Copernicus C3S）於 12 月 10 日正式發布 11 月氣候公報：2026 年 11 月全球地表平均氣溫達 14.53°C，較 1850–1900 年工業化前基準高出 2.05°C，成為現代器測史上第一個單月均溫突破 +2°C 門檻的月份（同時為連續第四個月超過 +1.5°C），也使今年 9–11 月創下北半球史上最暖秋季；全月共出現創紀錄的 15 天單日均溫突破 +2°C（包含 11 月 19 至 30 日連續 12 天，以及 11 月 28 日單日距平創下驚人的 +2.30°C），且較 1991–2020 年均值高出 1.16°C、以史上最大幅度的 0.23°C 打破 2023 年 9 月舊紀錄（Copernicus C3S、AA、Der Spiegel）。",
+          "極端海溫與超級聖嬰（El Niño）推升 2026 年破紀錄機率：Copernicus 指出 11 月非極地全球海表均溫（SST）達 20.92°C 刷新該月紀錄，太平洋赤道中東部監測聖嬰的 Niño 3.4 區月均海溫更達 30.02°C（較 1991–2020 均值高 3.21°C–3.30°C），打破 ERA5 資料集有史以來所有高溫紀錄且高峰預估落在今年 12 月至明年 1 月；綜合前 11 個月數據，2026 年已有超過 70% 機率追平或超越 2024 年成為史上最暖年，並幾乎篤定成為繼 2024 年後第二個突破 +1.5°C 的年份。受北極海冰較均值萎縮約 10% 與極地渦旋異常擾動影響，中歐出現明顯冷暖分化，德國 11 月均溫僅 3.5°C 反創 25 年來最冷紀錄，而中東歐多條主要河道則因夏季以來低水位持續阻礙航運（Copernicus C3S、Der Spiegel）。",
+          "歐盟能源部長理事會（TTE Council）12 月 10 日在布魯塞爾達成兩項核心能源決議並推進能源安全架構整合：首先，部長會議正式通過「電力網路收費（network charges）法規」共同立場——網路費用目前佔歐盟家庭電費約四分之一，新規要求成員國電網費率透明可比較、反映真實輸配電成本並優先激勵智慧電表與非線路電網升級，藉此壓低用電成本並加速電氣化；其次，理事會正式批准更新版「甲烷法規（Methane regulation）」進口規則以在維持歐盟氣源安全下控管甲烷排放，並首度審議將天然氣安全與電力風險整備法規二合一、升級液體燃料戰略儲備的整合草案（Council of the EU、EU Today）。",
+          "歐盟能源部長午餐會更披露驚人財政代價：輪值主席愛爾蘭氣候能源與環境國務部長 Timmy Dooley 在會中指出，自荷姆茲海峽航道戰事中斷以來，歐洲僅為了維持既有的化石燃料供應，已累計額外付出高達 1,600 億歐元；同日保加利亞、希臘、匈牙利、羅馬尼亞與斯洛伐克聯手呼籲歐盟立即採取措施壓低高企電價，而法國與中東歐等八國則聯名要求 2030 年後框架堅持「技術中立（technological neutrality）」，以保留核電在歐洲減碳與工業競爭力中的核心地位（Council of the EU）。",
+          "國際原油市場於 12 月 10 日收斂前一日跌幅並小幅走揚：因波灣與荷姆茲海峽商船及 LNG 油輪遇襲風險持續壓過美國產量創高與庫存增加的利空，布蘭特原油（Brent）終場收漲 0.5% 至每桶 90.18 美元（WTI 原油收每桶 81.91 美元、微跌 0.10 美元）。最新貿易與海關數據顯示，中國 11 月原油進口量已自 6 月低谷（715 萬桶／日）強勁反彈至 5,031 萬噸（約 1,230 萬桶／日），其中加拿大經跨山油管輸往中國的原油創下 51.2 萬桶／日新高，更有兩艘載運 130 萬桶委內瑞拉 Merey 16 重油的油輪將於下週抵達中國（為今年首見）；相對地，遭美軍海上封鎖的伊朗自 8 月底後已無原油裝船紀錄、仍有約 4,400 萬桶滯留海上油輪，僅能靠成品油與 LPG 維持約 12–15 萬桶／日出口（LA Times / AP、Meta Trading Club、Energy News Beat）。"
+        ],
+        perspectives: {
+          industry: "歐盟正式將電網收費改革導向「智慧化與非線路增容」並同步為甲烷進口規則鬆綁，對歐洲電網數位化設備商、智慧電表與儲能系統整合商構成長期利多；同時中國煉油廠重啟大舉採購加拿大重油與委內瑞拉油源以填補伊朗斷供缺口，意味全球重質高硫原油的貿易流向與複雜煉油利潤正經歷結構性重配。",
+          policy: "11 月全球首破 +2°C 門檻固然受聖嬰高峰放大，但更棘手的是即將在 12 月 11 日接力開會的歐盟環境部長面臨東歐「壓低工業電價、主張技術中立」與西歐「2040 減碳 90% 嚴控碳市」的尖銳矛盾；1,600 億歐元的額外化石燃料帳單，正成為歐盟執委會說服各國投資本土電網、核能與綠電的最強財政武器。",
+          market: "布蘭特原油重回 90 美元關卡且中國重新大舉補庫（1,230 萬桶／日），與 IEA 預估 2027 年將出現每日 380 萬桶過剩的共識形成對撞；在荷姆茲封鎖未解、全球觀測商業與戰略庫存自開戰以來已累計消耗 4.62 億桶的現實下，明年上半年油市任何地緣擦槍走火仍極易引發價格跳漲。"
+        },
+        longTermImpact: "2026 年 12 月 10 日的兩組關鍵數字——「全球單月首次觸及 +2.05°C」與「歐洲因外購化石能源多花 1,600 億歐元」——共同指向同一個戰略結論：氣候變遷與化石能源地緣風險已不再是兩條平行線，而是同一個高通膨、高財政負擔的結構危機。未來五年能同時掌控低成本本土潔淨電力、智慧電網調度與關鍵礦產／儲能供應鏈的經濟體，才能在極端氣候與能源封鎖常態化的世界中保有工業競爭力。",
+        sources: [
+          { name: "Copernicus C3S — November 2026 First Month on Record to Exceed 2°C Above Pre-Industrial (12/10)", url: "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels" },
+          { name: "AA — Copernicus: November 2026 Exceeds 2C, 70%+ Chance to Rival Warmest Year (12/10)", url: "https://www.aa.com.tr/en/environment/november-sets-global-temperature-record-as-warming-exceeds-2c-for-first-time-eu-climate-service/4153802" },
+          { name: "Der Spiegel — Klimawandel: November reißt erstmals 2-Grad-Marke (12/10)", url: "https://www.spiegel.de/wissenschaft/klimawandel-november-ueberschreitet-weltweit-erstmals-2-grad-marke-a-5659c9b5-9597-4c70-957c-111354e150de" },
+          { name: "Council of the EU — Energy Council Agrees Network Charges, Methane Rules & Reveals €160B Cost (12/10)", url: "https://www.consilium.europa.eu/en/meetings/tte/2026/12/10/" },
+          { name: "EU Today — Brussels Reviews Electricity Emergency Plans & Network Charges (12/10)", url: "https://eutoday.net/eu-electricity-risk-preparedness-energy-security/" },
+          { name: "Energy News Beat — China Crude Imports Hit 12.3M bpd as Iran Seaborne Crude Dries Up (12/10)", url: "https://energynewsbeat.co/crude-oil/china-is-buying-crude-again-november-imports-hit-12-3-million-barrels-a-day-irans-seaborne-crude-is-gone/" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-10",
     weekday: "週四",
     window: "2026/12/09 08:00 – 12/10 08:00 (UTC+8)",
