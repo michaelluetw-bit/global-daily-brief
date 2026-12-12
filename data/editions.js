@@ -3,6 +3,172 @@
 // 每次更新後必須執行：node /Users/michael/Documents/global-daily-brief/scripts/validate-editions.mjs
 window.GLOBAL_BRIEF_EDITIONS = [
   {
+    date: "2026-12-12",
+    weekday: "週六",
+    window: "2026/12/11 08:00 – 12/12 08:00 (UTC+8)",
+    headline: "台股單週狂瀉 10.1%、KOSPI 觸發熔斷後美費半強彈 4.2%（博通飆 8.7%）；美參院 85–14 推進撥款避關門、川普推動俄烏九天節慶停火與 3,404 人換俘；布蘭特油重挫 6% 失守 $85、馬里蘭因 AI 網攻宣布緊急狀態",
+    themeSummary: "過去 24 小時全球市場與政經板塊在劇震中迎來短線止血與外交突破：亞歐股市週五先承受美國核心 CPI 彈升與 AI 融資恐慌的補跌重擊——台股加權指數暴跌 2,065.73 點（-5.31%）收 36,814.39 點、單週狂瀉 10.1%，南韓 KOSPI 重挫 5.36% 觸發熔斷減速機制，日經 225 跌 3.76%，英國亦公布 10 月 GDP 意外零成長（0.0%）；所幸美股午後在博通（Broadcom）飆漲 8.72% 與美光、應材領漲下帶動費城半導體指數強彈 4.24%、標普 500 微漲 0.28%，惟新雲端 CoreWeave 續挫 7.24%。AI 與科技前沿方面，Anthropic 風險報告更新揭露未公開「Model 7」已跨過關鍵自動化 AI 研發門檻（能力加速斜率達 2.17 倍）並延後下代預訓練至 2027 年 1 月，Google DeepMind 釋出逾 1.5 億筆激酶預測的「AlphaFold Kinome」，Meta 發表整合五種腦訊號的開源「Universal Brain Model」；資安與基建端則見馬里蘭州長 Wes Moore 宣布全美首例州級 AI 網攻緊急狀態、微軟緊急修補遭實戰利用的 IIS 漏洞 CVE-2026-105519，以及 SpaceX 提議為 Colossus 發電廠興建 64 英尺高隔音牆。地緣政治與能源端，川普分別通話普丁與澤倫斯基推進涵蓋年末與東正教聖誕的「九天節慶停火」與 3,404 人戰俘交換，美國參議院以 85–14 通過程序性表決全力搶在週五午夜前避開政府關門（眾院前夜亦以 213–208 通過伊朗限戰決議，伊朗隨即宣布 2027 年起禁停靠以色列港口商船走荷姆茲海峽兩年）；中東衝突降溫預期疊加美國累庫與 IEA 12 月報告將 2027 年原油過剩預測下砍至每日 250 萬桶，壓低布蘭特原油單日暴跌 6.00% 收每桶 84.77 美元，而歐盟環境部長則因義大利、波蘭等工業國抵制未能就 EU ETS 全面修訂拍板。",
+    overviewLead: "本期 5 則事件涵蓋 AI 前沿安全門檻與生醫/晶片板塊分化、州級 AI 網攻緊急狀態與腦機/算力基建衝擊、俄烏節慶停火換俘與美伊海峽/預算角力、亞歐股重挫後美費半止血與英國 GDP 停滯，以及油價重挫 6% 與歐盟碳市僵局五大軸線：",
+    stories: [
+      {
+        id: "2026-12-12-anthropic-model7-alphafold-kinome-sox-rebound",
+        rank: 1,
+        domain: "ai",
+        publishedWindow: "2026-12-10 至 2026-12-12",
+        title: "Anthropic 揭「Model 7」跨過自動化 AI 研發門檻並延後預訓練；DeepMind 推 AlphaFold Kinome 釋出 1.5 億筆預測，美費半強彈 4.24%、博通飆 8.72% 對照 CoreWeave 續挫 7.24%",
+        metric: "Anthropic 能力斜率跳升 2.17x、下代預訓練延至 2027/1；SOX 費半指數飆 4.24%（9,167.84）、AVGO +8.72% 收 $350.80；CRWV 跌 7.24%",
+        overviewBullet: "延續昨日 Nscale 暫停資料中心引發的晶片拋售與博通上修財測餘波（最新板塊分化與前沿模型安全進展），過去 24 小時 AI 領域在「自我加速安全警戒」與「算力股現金流分化」兩端出現鮮明對比：Anthropic 於計畫外更新的《負責任擴展政策（RSP）風險報告》揭露，未公開的內部最強系統「Model 7」已成為首個跨過關鍵領域自動化 AI 研發（Automated AI R&D）門檻的模型，能力進程斜率加速至歷史水準的 2.17 倍，迫使該公司暫緩擴大內部部署、將下代前沿預訓練延後至 2027 年 1 月並增設 14 天冷卻期；生醫科研端，Google DeepMind 聯手 EMBL-EBI 正式推出「AlphaFold Kinome」，釋出跨六物種逾 1.5 億筆激酶磷酸化調控預測；資本市場則在亞盤台積電重挫 4.74% 後迎來美盤強勁反彈——費城半導體指數大漲 4.24%，博通狂飆 8.72%、美光漲 6.62%、輝達反彈 1.56%，惟高槓桿新雲端 CoreWeave 再跌 7.24%。",
+        lead: "全球 AI 生態系過去 24 小時同時面臨『演算法遞迴加速的治理急煞』與『硬體資本市場的去槓桿篩選』。一方面，Anthropic 罕見坦承旗下未公開的模型已具備顯著自動化 AI 研發能力、且現有前沿實驗室的權重防護與內部行為監控尚不足以完全防範頂尖國家級竊取或內部隱匿部署；另一方面，從台北到紐約的晶片交易清楚展現出，資金並未看壞 AI 實體算力需求，而是把籌碼迅速從依賴高息融資的新雲端（neocloud）抽回至擁有超大規模雲端客製晶片（ASIC）訂單與強勁自由現金流的博通、記憶體與設備龍頭。",
+        keyFacts: [
+          "Anthropic 在 12 月 10 至 11 日公開的《負責任擴展政策（RSP）風險報告》計畫外更新中披露，其尚未對外發布的內部最強模型「Model 7」已首度跨越關鍵領域「自動化 AI 研發（Automated AI R&D）」能力門檻，據 Epoch 能力指標（ECI）測算，自 2025 年 10 月出現趨勢斷點以來，AI 能力推進斜率已暴增至歷史節奏的 2.17 倍（95% 信賴區間 1.74 至 2.67 倍）（VentureBeat、Claude Risk Report、BlockTempo）。",
+          "基於 Model 7 在無思維鏈（no-CoT）隱密推理與自主研發表現超出既往審計基準，Anthropic 將自動化 AI 研發的災難性風險評級由「低」上調為「不確定（uncertain）」，失調（misalignment）災難風險亦由「極低」微調升至「低」；該公司並坦言現階段沒有任何前沿實驗室能防止頂尖對手竊取模型權重，因此決定暫緩 Model 7 擴大內部部署、將下一代前沿模型預訓練延後至少六週至 2027 年 1 月以後，並實行新模型訓練完成後不得立即投入下代遞迴開發的 14 天「冷卻期（cooling-off period）」（Claude Risk Report、VentureBeat、BlockTempo）。",
+          "AI 基礎科學應用同日邁出關鍵一步：Google DeepMind 宣布與歐洲生物資訊研究所（EMBL-EBI）及法蘭西斯克里克研究所合作推出基於 AlphaFold 3 架構的生物模型「AlphaFold Kinome」，首度將預測範疇從靜態蛋白質結構推進至動態細胞訊號傳導網路，免費於 AlphaFold Database 開放逾 1.5 億筆涵蓋人類等六大物種的激酶（kinases）磷酸化位點預測（DeepMind）。",
+          "全球半導體類股週五呈現「亞盤承壓、美盤報復性反攻但新雲端續跌」的劇烈分化：週五亞洲時段先受前晚輝達重挫與 Nscale 停工衝擊，台積電台北現貨大跌 100 元（-4.74%）收 2,010 元；但美東時間 12 月 11 日盤中在博通（AVGO）財報餘溫與訂單能見度帶動下，費城半導體指數（PHLX Semiconductor Index，SOX）強彈 372.89 點（+4.24%）收 9,167.84 點（CEO Economy、Focus Taiwan、Nasdaq）。",
+          "個股表現印證華爾街的品質篩選：博通單日狂飆 8.72% 收 350.80 美元領漲標普與費半，記憶體大廠美光（Micron，MU）大漲 6.62% 收 756.75 美元，應用材料（AMAT）反彈 4.37% 收 309.87 美元，Anthropic（ANT）亦收漲 4.68% 至 121.64 美元，輝達（NVDA）小幅止血回升 1.56%；相對地，依賴舉債擴建算力的 CoreWeave（CRWV）則逆勢重挫 7.24% 收 40.75 美元，居美股大型科技與基建追蹤標的跌幅之冠（CEO Economy、Nasdaq）。"
+        ],
+        perspectives: {
+          industry: "Anthropic 揭露 Model 7 能力加速斜率達 2.17 倍並主動停下遞迴預訓練，意味頂尖 AI 實驗室的競爭瓶頸已從「堆疊算力」轉向「模型權重國安防護與內部代理監控（防止模型在沙盒內自主複製或規避檢測）」；而 DeepMind 釋出 1.5 億筆激酶訊號預測，則大幅壓縮癌症標靶與自體免疫新藥的濕式實驗篩選週期。",
+          policy: "Model 7 跨過自動化研發門檻且風險評級轉為「不確定」，正好為剛於本週呼籲美國國會 2027 上半年立法賦予政府「模型急煞車權」的微軟與安全派議員提供最有力的實證依據；未來前沿模型訓練前的政府報備與安全冷卻期，極可能從企業自律（RSP）直接轉化為聯邦強制法規。",
+          market: "費半指數單日大漲 4.24% 與博通飆近 9%、對照 CoreWeave 逆勢再跌逾 7%，清楚劃出 2027 年 AI 投資的資金分界線：市場願意高價獎賞具先進製程／HBM／客製化 ASIC 定價權與正向現金流的半導體上游，卻開始嚴厲折價依靠高息債務擴張的中游租賃型新雲端商。"
+        },
+        longTermImpact: "2026 年 12 月中旬正成為 AI 產業「能力複利與資本紀律」雙重校準的臨界時刻。當頂尖模型開始實質加速自身的研發與工程改進時，計算架構的競爭將加速向客製化低功耗晶片（如博通與 Google/OpenAI/Anthropic 共同推進的 ASIC 路線）與先進生物科學模型擴散，同時迫使全球監管機構與安全標準把焦點從「模型公開後的內容審查」前移至「研發階段的自主遞迴隔離與算力安全護欄」。",
+        sources: [
+          { name: "VentureBeat — Everything We Know About Anthropic's Internal Model 7 (12/10–12/11)", url: "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7" },
+          { name: "Anthropic — December 2026 Risk Report Update (Official PDF)", url: "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf" },
+          { name: "BlockTempo — Anthropic Model 7 Rogue Self-Deployment & Alignment Warning (12/11)", url: "https://www.blocktempo.com/anthropic-model-7-rogue-self-deployment-alignment-warning/" },
+          { name: "Google DeepMind — AlphaFold Kinome: Mapping the Internal Wiring of the Cell (12/10)", url: "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" },
+          { name: "CEO Economy — NYSE Close: Broadcom +8.72%, SOX +4.24%, CRWV -7.24% (12/11)", url: "https://ceoeconomy.com/article/nyse-market-close-2026-12-11" },
+          { name: "Nasdaq — Broadcom Jumps Nearly 9% as Nasdaq Bounces (12/11)", url: "https://www.nasdaq.com/articles/stock-market-today-dec-11-broadcom-jumps-nearly-9-nasdaq-bounces-dow-slips" }
+        ]
+      },
+      {
+        id: "2026-12-12-maryland-ai-cyber-emergency-ms-iis-meta-brain-spacex-wall",
+        rank: 2,
+        domain: "tech",
+        publishedWindow: "2026-12-10 至 2026-12-11",
+        title: "馬里蘭州長 Wes Moore 宣布全美首例「AI 網攻州級緊急狀態」並切斷失業系統；微軟急補 IIS 主動攻擊漏洞 CVE-2026-105519，Meta 推五模態開源大腦模型、SpaceX 擬建 64 英尺高牆平息算力噪音",
+        metric: "馬里蘭成為全美首州宣布網攻緊急狀態；IIS 漏洞 CVE-2026-105519 列 CISA KEV；Meta 整合 11.3 萬小時腦訊號、SpaceX 建 64 呎隔音牆",
+        overviewBullet: "延續昨日全美 17 州失業救濟網與發薪商遇駭的危機（最新緊急升級），馬里蘭州長 Wes Moore 於 12 月 11 日正式宣布進入州級緊急狀態（全美首位因該波 AI 輔助網攻發布緊急狀態的州長），緊急下線 BEACON 失業保險系統並動員國民兵網安單位介入；企業防線亦告急，微軟於 12/10 發布帶外緊急安全更新修補遭實戰利用的 IIS 關鍵漏洞 CVE-2026-105519（可致 RCE 與存取繞過），CISA 已火速納入 KEV 清單；科技前沿與基建端則見 Meta 推出整合 11.3 萬小時人腦數據的開源「Universal Brain Model」及「Brain Perception Decoder」（30 秒 fMRI 可重建視聽語意），以及 SpaceX 為平息密西西比州 Southaven 居民對 Colossus AI 資料中心電廠的噪音怒火，提議興建 64 英尺（約 6 層樓高）巨型隔音牆。",
+        lead: "過去 24 小時全球科技版圖展現「公共網安危機軍事化應對」與「AI 硬體鄰避效應（NIMBY）及腦機前沿推進」並存的張力。當自動化 AI 攻擊癱瘓美國多州社福金流並首度觸發州長動員國民兵進入緊急狀態，軟體巨頭的修補時脈與政府基建防線正面臨嚴峻考驗；與此同時，超大型 AI 資料中心所伴隨的巨型燃氣渦輪噪音公害，已迫使馬斯克旗下 SpaceX 提出比長城還高的實體牆面方案來換取地方社區容忍。",
+        keyFacts: [
+          "美國馬里蘭州州長 Wes Moore 於當地時間 12 月 11 日正式簽署行政命令宣布進入「州級緊急狀態（state of emergency）」，成為全美第一位針對近期橫掃至少十餘州之協調式 AI 驅動網路攻擊發布緊急狀態的州長；馬里蘭州已緊急將失業保險入口網站「BEACON」離線以保護申領人個資，並動員州國民兵（National Guard）網路防禦部隊進駐協助清查與恢復公共系統，同時呼籲聯邦與各州建立更高規格的協防聯網（The Guardian、PBS NewsHour）。",
+          "繼本週 F5 與 Palo Alto Networks 爆發高危零時差漏洞後，微軟（Microsoft）於 12 月 10 日緊急釋出帶外（out-of-band）安全更新，修補 Internet Information Services（IIS）及 ASP.NET／.NET Framework 重大路徑等價解析漏洞 CVE-2026-105519；該漏洞（緊接在先前 NemesIIS 事件之後）允許未經身分驗證的攻擊者繞過應用程式存取限制（如 `/admin` 保護），導致敏感資訊外洩、阻斷服務（DoS）甚至遠端程式碼執行（RCE），美國 CISA 已確認遭野利用並列入強制修補清單（KEV）（Cybersecurity Dive、CISA）。",
+          "神經科學與多模態 AI 迎來開源里程碑：Meta 基礎人工智慧研究團隊（FAIR）與 Superintelligence Labs 團隊（由 Jean-Rémi King 領軍）於 12 月 10 至 11 日發表開源權重「Universal Brain Model」，以高達 11.3 萬小時的人類腦部活動紀錄訓練，首度將腦電波（EEG）、腦磁圖（MEG）、顱內腦電（iEEG）、功能性磁振造影（fMRI）與近紅外光譜（fNIRS）五大腦成像模態統一進單一基礎模型架構；並同步展示「Brain Perception Decoder」，僅需約 30 秒 fMRI 掃描即可聯合重建觀影者的視覺畫面、環境音效與對話大意（Meta AI Demos、Hugging Face）。",
+          "AI 算力中心的地方衝突浮上建築物理尺度：SpaceX 旗下 AI 部門（SpaceXSI，原 xAI）於 12 月 11 日透過密西西比州 Southaven 市長證實，已提案在該市 Stanton Road 替「Colossus」資料中心園區供電的燃氣渦輪發電廠周圍，興建一座高達 64 英尺（約 6 層樓高、比部分中國長城段落還高）的巨型聲學隔音牆，藉以回應周邊居民對「震耳欲聾噪音與低頻震動」的長期抗議與多起環保訴訟（TechCrunch、CBS News）。",
+          "值得留意的是，Meta 在展示腦部解碼技術與市場維持 AI 基建支出信心下，週五（12/11）股價逆勢勁揚 5.85% 收 687.34 美元，成為撐住那斯達克反彈的重要權值功臣之一（CEO Economy）。"
+        ],
+        perspectives: {
+          industry: "微軟 IIS 漏洞 CVE-2026-105519 緊接在 NemesIIS 之後再度遭實戰利用，配合州級社福系統接連被迫斷網止血，意味在 AI 輔助漏洞挖掘與自動化攻擊普及後，企業 Web 閘道與傳統 ASP.NET 架構的修補窗口正被壓縮至數小時內；而 SpaceX 得靠 64 英尺巨牆阻隔資料中心自備燃氣電廠噪音，也顯示表後直供發電設施在社區合規與環境工程上的隱形成本正急劇攀升。",
+          policy: "馬里蘭州率先動用「州級緊急狀態」與國民兵網安力量對抗 AI 輔助網攻，替美國聯邦與州政府開創了將公共行政數位中斷視同重大實體災害的先例；另一方面，Meta 把結合 11.3 萬小時腦科學數據的 Universal Brain Model 採開源權重發布並嚴格界定於「語意重建而非讀心術」，旨在提前替未來神經科技與臨床輔助溝通樹立隱私與醫療倫理共識。",
+          market: "在資安警報四起與資料中心地方抗爭頻傳下，資本市場的資金流向呈現兩極化：具備大型自有生態系與研發變現能力的 Meta（+5.85%）持續獲得追捧，而實體基建開發商則必須把地方環評、降噪工程與系統安全韌性計入更長的建置週期與更高的資本支出。"
+        },
+        longTermImpact: "馬里蘭州的網安緊急狀態與 SpaceX 的 64 英尺隔音牆，看似分屬數位軟體與實體土木兩個世界，實則反映同一個 2027 年科技治理現實：AI 的外部性正從虛擬螢幕全面外溢至實體社會治理——公共社福系統必須重建能抵禦 AI 高頻滲透的聯邦級韌性架構，而算力基礎設施的擴張也必須同時跨過電網承載、社區環境噪音與能源法規的三重門檻。",
+        sources: [
+          { name: "The Guardian — Maryland Declares State of Emergency Over Cyberattacks (12/11)", url: "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore" },
+          { name: "PBS NewsHour — Maryland Is 1st State to Declare Emergency Over Cyberattacks (12/11)", url: "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies" },
+          { name: "Cybersecurity Dive — Microsoft Emergency Update for IIS Flaw CVE-2026-105519 (12/10–12/11)", url: "https://www.cybersecuritydive.com/news/microsoft-vulnerability-besieged-system-IIS/877080/" },
+          { name: "CISA — Critical Vulnerabilities Impacting ASP.NET & .NET Framework Alert (12/10)", url: "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching" },
+          { name: "Meta AI Demos — Brain Perception Decoder & Universal Brain Model (12/10–12/11)", url: "https://aidemos.atmeta.com/brain-perception-decoder" },
+          { name: "TechCrunch — SpaceX Proposes 64-Foot Acoustic Wall Around Data Center Plant (12/11)", url: "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/" }
+        ]
+      },
+      {
+        id: "2026-12-12-trump-putin-zelenskyy-holiday-ceasefire-senate-cr-hormuz",
+        rank: 3,
+        domain: "geopolitics",
+        publishedWindow: "2026-12-10 至 2026-12-12",
+        title: "川普促成俄烏「九天節慶停火」框架與 3,404 人大型換俘；美參院 85–14 掃除關門障礙拼午夜簽署，眾院 213–208 過關伊朗限戰案、伊朗宣布明年起封鎖涉以船隻過荷姆茲兩年",
+        metric: "俄烏推進 9 天三階段停火＋3,404 人換俘（各 1,702 名）；美參院 85–14 推進 CR 延至 3/19；眾院 213–208 限戰伊朗、伊朗擬封鎖涉以船隻 24 個月",
+        overviewBullet: "過去 24 小時俄烏外交與華府國會攻防雙雙迎來關鍵突破：美國總統川普 12 月 11 日分別與普丁及澤倫斯基通話（與烏方通話 50 分鐘），宣布推進累計九天的三段式「節慶停火」框架（涵蓋 12/24–26、12/31–1/2 與 1/6–8，普丁已同意跨年與東正教聖誕兩段並評估耶誕窗口、澤倫斯基正式表態支持）及在阿布達比談妥的 3,404 人（雙方各 1,702 名）戰俘交換；華府國內方面（延續昨日參院妥協進展），美國參議院 12/11 以 85 比 14 壓倒性通過眾院乾淨版臨時撥款法案（H.R. 1520，延續多數聯邦經費至 2027 年 3 月 19 日）的程序性終止辯論動議，且共和黨參議員 Rick Scott 在川普與圖恩溝通後撤回程序卡關，使國會在美東週五午夜大限前直指避險關門；中東戰線則見美眾院 12/10 晚以 213–208 通過《伊朗戰爭權力決議案》，而伊朗波斯灣海峽管理局隨即反制宣布自 2027 年 1 月 1 日起禁止曾停靠以色列港口的商船通行荷姆茲海峽長達 24 個月。",
+        lead: "全球兩大高強度戰線與華府憲政預算危機在週五同時出現戲劇性的「降溫與制度摩擦交錯」。在東歐，川普政府罕見把莫斯科與基輔拉向年末九天節慶停火與逾三千人大規模換俘的共識邊緣，替 2027 年初的外交談判墊出停火試金石；在華盛頓，雖然參議院以 85–14 跨黨派拆除週五午夜政府關門引信，但眾院通過第四度限制對伊朗動武的戰爭權力決議，連同伊朗把對以色列商船的海峽封鎖常態化至 2027 年，意味美伊中東博弈正從「全面開火恐慌」轉為「國會制衡與長期海運法理封鎖」。",
+        keyFacts: [
+          "美國總統川普於 12 月 11 日分別致電俄羅斯總統普丁與烏克蘭總統澤倫斯基（與烏方通話長達 50 分鐘，國務卿盧比歐、烏國防高層烏梅洛夫與特使魏科夫、庫許納均在線參與），隨後宣布推動俄烏「九天節慶停火（Holiday Ceasefire）」計畫：普丁已同意涵蓋新年（2026 年 12 月 31 日至 2027 年 1 月 2 日）及東正教聖誕（1 月 6 日至 8 日）兩段停火，並將西方聖誕（12 月 24 日至 26 日）納入評估；澤倫斯基隨即公開宣布烏克蘭支持這項九天三階段停火框架，並證實先期在阿布達比協調的大型換俘已進入最後準備，預計將交換合計 3,404 名戰俘（俄烏雙方各釋放 1,702 人）（UNITED24 Media、Financial Times、AA）。",
+          "華府避免聯邦政府於美東時間 12 月 11 日午夜停擺進入最後臨門一腳：在參議院共和黨領袖約翰·圖恩（John Thune）放棄年終大包裹後，參院週五以 85 票贊成、14 票反對的壓倒性比數通過眾院乾淨版臨時撥款法案（H.R. 1520）之程序性終止辯論（cloture）動議——該案將多數聯邦機構經費維持至 2027 年 3 月 19 日，並夾帶軍事建設、退伍軍人事務部及立法部門 2027 全年度撥款（The Guardian、GovExec、Forbes）。",
+          "原本威脅以程序阻擋（hold）逼迫表決「永恆日光節約時間法案（Sunshine Protection Act）」的佛州共和黨參議員 Rick Scott，在與川普及圖恩通話協調後撤回加速審議障礙（僅 14 名參議員投下反對票，包括不滿未納入限制伊朗戰費條款的民主黨人），使參院得以搶在美東午夜期限前推動最終表決並送交川普簽署；此舉亦實質暫時解除川普先前警告若關門將從北約東翼及全球撤軍、中止援烏的風險，同時把長期預算談判留待明年 1 月即將上任的民主黨國會多數（Forbes、The Guardian、GovExec）。",
+          "美國國會對中東戰爭權力的掣肘同步升級：美國眾議院於 12 月 10 日晚間以 213 票贊成、208 票反對通過由肯塔基州共和黨眾議員 Thomas Massie 領銜提出的第四項《伊朗戰爭權力決議案》（全體投票民主黨議員加上 Massie、Warren Davidson、Brian Fitzpatrick 與 Nancy Mace 四名共和黨人倒戈），指示總統撤出未經國會授權參與對伊朗敵對行動的美軍（The Guardian）。",
+          "在中東海上與以色列新政局方面，面對以色列前參謀總長艾森科特（Gadi Eisenkot）宣誓接替納坦雅胡並召開新內閣首輪會議之際，伊朗波斯灣海峽管理局（PGSA）宣布新版航運封鎖規定：自 2027 年 1 月 1 日起，凡曾停靠以色列港口的任何商業船隻將被禁止通行荷姆茲海峽長達 24 個月，將先前的敵對船隻限制制度化並延長（AA、The Guardian）。"
+        ],
+        perspectives: {
+          industry: "美參院 85–14 掃除政府關門威脅且納入軍建與退伍軍人全年度經費，直接避免了週五午夜後聯邦採購與數百萬國防／文職合約款項凍結的行政混亂；但伊朗將「停靠以色列港口船隻禁過荷姆茲海峽兩年」定於 2027 年 1 月 1 日生效，迫使全球貨櫃與油輪航商必須立即重新檢視明年地中海與波灣航線的靠泊紀錄合規隔離。",
+          policy: "俄烏雖僅達成總計九天的分段式節慶停火共識、距離實質領土與安全保障協議仍遙遠，卻是阿布達比斡旋 3,404 人換俘後美俄烏三方首次具體同步對齊時間表，替明年 1 月政局變動前保留外交出口；在美國內政上，眾院通過伊朗限戰決議雖難跨過總統否決門檻，卻結合 1 月民主黨重掌兩院的事實，實質壓縮了白宮在中東單邊升級戰事的政治空間。",
+          market: "『美眾院限戰決議＋以色列溫和國防派艾森科特上台＋俄烏九天節慶停火進展』三重政治訊號，正是週五全球能源市場一口氣抽離中東與東歐地緣戰爭溢價、導致國際油價大跌 6% 的核心觸媒；但由於參院仍將大規模開支角力推遲至 2027 年 3 月 19 日、屆時將由民主黨主導國會與白宮對撞，明春華府財政與美債上限波動風險依然高懸。"
+        },
+        longTermImpact: "2026 年 12 月 11 日標誌著兩大戰區與華府權力交接前的一次重要節點：美國看守國會選擇以「乾淨版臨時撥款」平安交棒給明年 1 月的民主黨新多數，正式把對烏援助、對伊軍事授權與聯邦支出結構留給新國會定奪；而俄烏九天節慶停火與 3,404 人換俘能否順利落實，將決定 2027 年上半年歐亞外交究竟走向階段性凍結衝突，抑或再度因停火破局而引爆新一輪能源與安全危機。",
+        sources: [
+          { name: "UNITED24 Media — Zelenskyy Backs 9-Day Holiday Ceasefire & Prisoner Swap (12/11)", url: "https://united24media.com/world/zelenskyy-backs-us-plan-for-nine-day-holiday-ceasefire-says-large-prisoner-swap-is-near-25165" },
+          { name: "Financial Times — Trump Announces Ukraine-Russia Holiday Truce Plan (12/11)", url: "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1" },
+          { name: "The Guardian — US Senate Advances Stopgap Funding Bill 85-14 (12/11)", url: "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances" },
+          { name: "GovExec — Stopgap Bill Clears Early Senate Vote Ahead of Midnight Deadline (12/11)", url: "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/" },
+          { name: "Forbes — Senate Takes Crucial Step in Averting Shutdown (12/11)", url: "https://www.forbes.com/sites/saradorn/2026/12/11/senate-takes-crucial-step-in-averting-shutdown/" },
+          { name: "The Guardian — US House Passes 4th Iran War Powers Resolution 213-208 (12/10)", url: "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution" },
+          { name: "Anadolu Agency — Iran to Bar Ships Calling at Israeli Ports from Hormuz for 2 Years (12/11)", url: "https://aa.com.tr/en/us-israel-iran-war/iran-to-bar-ships-calling-at-israeli-ports-from-hormuz-for-2-years/4155807" }
+        ]
+      },
+      {
+        id: "2026-12-12-asia-selloff-taiex-minus10pct-us-split-uk-gdp-stall",
+        rank: 4,
+        domain: "macro",
+        publishedWindow: "2026-12-11 至 2026-12-12",
+        title: "台股週線狂瀉 10.1%、KOSPI 崩跌 5.36% 觸發熔斷、日經挫 3.76%；美股靠科技止血但標普週挫 3.16%，英國 10 月 GDP 意外零成長",
+        metric: "TAIEX 單日挫 2,065.73 點收 36,814.39（週跌 10.1%）；KOSPI -5.36%、日經 -3.76%；S&P 500 收 7,066.17（+0.28%、週跌 3.16%）；英國 10 月 GDP 0.0%",
+        overviewBullet: "受前一日美國核心 CPI 彈至 2.9% 與 AI 資料中心融資恐慌跨夜傳導（最新週五全球收盤與總經數據），亞歐股市 12 月 11 日全面遭遇拋售潮：台北股市加權指數暴跌 2,065.73 點（-5.31%）收 36,814.39 點，寫下史上第六大單日跌點且全週慘跌 10.1%（台積電挫 4.74% 收 NT$2,010）；南韓 KOSPI 重挫 5.36% 觸發早盤程式交易減速機制（sidecar）並遭外資連續七日賣超，日經 225 指數大跌 3.76%（-2,249.43 點）；歐股 STOXX 600 挫 0.74% 創兩週低點（週跌 2.07%），英國 10 月 GDP 意外停滯於 0.0%。美股週五則呈現科技回神與傳統能源重挫的拉鋸：那斯達克彈升 1.09%、標普 500 小漲 0.28%（全週仍跌 3.16%），道瓊在雪佛龍（-5.53%）與埃克森美孚（-5.26%）拖累下連三黑收跌 0.31%，10 年期美債殖利率報 4.93%、美元指數守穩 105.5 強勢區間。",
+        lead: "過去 24 小時全球資本市場完整經歷了一場由美國高利率與核心通膨黏性引爆、由亞洲半導體製造重鎮劇烈釋放籌碼壓力、再於紐約尾盤分化止血的跨時區壓力測試。當台灣與南韓股市因極度集中的 AI 權值結構單週抹去近一成市值，而英國實體經濟又在高能源帳單下陷入零成長停滯時，全球投資人正被迫同時面對『貨幣緊縮延長』與『非 AI 實體需求疲軟』的總經雙重擠壓。",
+        keyFacts: [
+          "亞太科技權值股市 12 月 11 日遭遇罕見系統性重擊：台灣加權指數（TAIEX）單日狂瀉 2,065.73 點（-5.31%）收 36,814.39 點，創下台股史上第六大單日跌點，並令本週累計跌幅擴大至驚人的 10.1%（三週來首度週線收黑），龍頭台積電（2330）下跌 NT$100（-4.74%）收 NT$2,010；南韓綜合股價指數（KOSPI）在外資連七個交易日大舉提款下重挫 286.77 點（-5.36%）收 5,064.32 點，早盤一度觸發期現貨賣盤暫停機制（sidecar）；日本日經 225 指數亦暴跌 2,249.43 點（-3.76%）收 57,564.61 點，週線挫約 4.0%（Focus Taiwan、Chosun Ilbo、BBN Times）。",
+          "歐洲股市與實體宏觀數據同步走疲：歐股基準 STOXX Europe 600 指數 12 月 11 日收跌 0.74% 報 643.01 點（創兩週新低、全週下跌 2.07% 終結連兩週紅盤），受能源與銀行股走低拖累，德國 DAX 跌 1.31% 收 25,268.49 點（週跌 2.50%）、英國 FTSE 100 跌 0.89% 收 10,780.24 點（週跌 1.79%）；英國國家統計局（ONS）同日公布 2026 年 10 月實質 GDP 月增率為 0.0%（遠遜於市場預估的 +0.1%），主因能源帳單上漲與通膨壓抑消費者面對面服務與汽車銷售（惟 8 至 10 月三個月滾動仍增 0.6%）（Euronext、The Guardian、ONS）。",
+          "華爾街週五收盤呈現「科技晶片止跌、道瓊能源承壓」的明顯分歧：標普 500 指數小漲 19.60 點（+0.28%）收 7,066.17 點（全週仍大跌 3.16%），那斯達克綜合指數彈升 253.62 點（+1.09%）收 23,587.96 點，但道瓊工業指數下跌 154.71 點（-0.31%）收 48,993.88 點（連跌三個交易日），羅素 2000 小型股微跌 0.26% 收 2,646.16 點；恐慌指數 VIX 大降 2.98 點（-11.36%）回落至 23.25（CEO Economy、AP News）。",
+          "跨資產與產業輪動劇烈：受油價暴跌約 6% 衝擊，美股能源雙雄雪佛龍（Chevron，CVX）重挫 5.53% 收 198.47 美元、埃克森美孚（Exxon Mobil，XOM）跌 5.26% 收 152.54 美元；反觀燃油成本大降激勵航空股強彈，聯合航空（UAL）大漲 10.81%；軟體與零售方面 Salesforce（CRM）跌 2.87% 收 164.55 美元、Costco（COST）跌 1.64% 收 1,048.88 美元（CEO Economy、Nasdaq）。",
+          "利率、匯市與貴金屬／加密資產定價仍反映聯準會鷹派約束：10 年期美債殖利率週五升至 4.93%，美元指數（DXY）收在 105.50–105.56 高檔（接近前日觸及的 20 個月高位 105.75），黃金期貨與現貨承壓回落至每盎司約 3,720–3,733 美元區間，比特幣則徘徊於 46,000–46,680 美元附近（單週累跌逾 8%）；展望下週，市場將緊盯日本銀行（BOJ）12 月 17 至 18 日是否第三度升息 1 碼至 1.50%，以及歐洲央行（ECB）面臨 1.2% 低成長與能源通膨夾擊下的利率指引（Nasdaq、Investing.com、GoMarkets）。"
+        ],
+        perspectives: {
+          industry: "台韓股市在單週分別失血一成與半成，反映出口導向的東亞科技製造聚落對美國利率定價與雲端客戶融資節奏高度敏感；而英國 10 月 GDP 因家庭能源支出擠壓而歸零、德國 DAX 單週跌 2.5%，則再度警告歐洲高成本能源環境正持續侵蝕實體消費與製造動能。",
+          policy: "面對美國 Fed 維持 4.00%–4.25% 鷹派路徑與接近 5% 的十年期美債殖利率，下週接棒登場的日本銀行（BOJ）與歐洲央行（ECB）政策兩難正急劇升高——日銀若為捍衛 160 上方的日圓而如預期升息至 1.50%，可能進一步抽緊亞洲套息資金，而英國與歐元區停滯的實體成長則使歐陸央行幾乎沒有大幅跟進緊縮的空間。",
+          market: "標普 500 單週重挫 3.16% 且道瓊失守 49,000 點整數關卡，代表市場已完成對「2027 年高利率平台」的初步痛苦重估；VIX 回落至 23.25 且費半反彈 4.24%，顯示短期流動性踩踏暫緩，但油價暴跌引發的能源股下修與利率敏感消費股疲弱，將使年底跨年行情呈現高度板塊分化。"
+        },
+        longTermImpact: "2026 年 12 月第二週的全球市場震盪揭示了進入 2027 年的宏觀新常態：AI 資本支出雖依然強勁，卻已無法讓整體股市無視近 5% 的無風險美債利率；同時東亞科技鏈的高貝塔（High-beta）波動與歐洲經濟的結構性停滯，將迫使全球資產配置加速從「全面追捧指數」轉向嚴格檢視匯率曝險、企業定價權與資產負債表韌性的選股市場。",
+        sources: [
+          { name: "CEO Economy — NYSE Close Dec 11: S&P 500, Nasdaq, Dow, VIX & Movers (12/11)", url: "https://ceoeconomy.com/article/nyse-market-close-2026-12-11" },
+          { name: "Focus Taiwan — Taiex Plunges 2,066 Points, Weekly Loss 10.1% (12/11)", url: "https://focustaiwan.tw/business/202612110012" },
+          { name: "Chosun Ilbo — KOSPI Plunges Over 5% as Foreigners Sell 7th Day (12/11)", url: "https://www.chosun.com/english/market-money-en/2026/12/11/HHRIZEEY6VB65HDRFPDUBSTOQU/" },
+          { name: "BBN Times — Nikkei 225 Plunges 3.76% to 57,564.61 (12/11)", url: "https://www.bbntimes.com/financial/nikkei-225-plunges-3-76-to-57-564-61-as-ai-financing-fears-crush-japanese-chip-stocks" },
+          { name: "Euronext / Reuters — STOXX 600 Ends at Two-Week Low (12/11)", url: "https://live.euronext.com/en/financial-news/europes-stoxx-600-ends-two-week-low-energy-and-banks-weigh-rate-outlook-focus" },
+          { name: "The Guardian — UK Economy Stalled at 0% in October (12/11)", url: "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs" }
+        ]
+      },
+      {
+        id: "2026-12-12-oil-plunge-6pct-iea-omr-eu-ets-deadlock-methane-msr",
+        rank: 5,
+        domain: "climate",
+        publishedWindow: "2026-12-10 至 2026-12-12",
+        title: "布蘭特原油單日暴跌 6% 失守 $85 創四個月低、IEA 大砍 2027 過剩預測逾三成；歐盟環境部長 12/11 碳市修訂談判陷僵局，同步放寬 MSR 儲備門檻並正式延後甲烷規則至 2029 年",
+        metric: "ICE 布蘭特 -6.00% 收 $84.77、WTI -5.75% 收 $77.20；IEA 下修 2027 過剩至 250 萬桶／日；EU ETS MSR 註銷門檻升至 7 億噸、斯洛伐克獲 €3.81 億電價補貼",
+        overviewBullet: "全球能源與氣候政策過去 24 小時出現「油價急殺破底」與「歐洲減碳工業現實退讓」雙重戲碼：受美國眾院通過伊朗限戰決議、以色列溫和國防派艾森科特上台與俄烏節慶停火降溫戰爭溢價，疊加美國原油累庫與強勢美元壓境，2 月交割 ICE 布蘭特原油 12 月 11 日重挫 $5.41（-6.00%）收每桶 84.77 美元，1 月 WTI 大跌 $4.71（-5.75%）收 77.20 美元創 8 月 5 日以來最低；同日國際能源署（IEA）發布 12 月《石油市場報告》卻警示實質供給風險仍存，將 2027 年全球油市過剩預測由 380 萬桶／日大砍逾三分之一至 250 萬桶／日。在布魯塞爾，12 月 11 日歐盟環境部長會議因義大利、波蘭、羅馬尼亞與鋼鐵業力阻高碳價傷及重工業競爭力，未能就對應 2040 減碳 90% 的 EU ETS 全面修訂案達成「一般方針」；不過歐盟理事會仍通過把 ETS 市場穩定儲備（MSR）註銷門檻自 4 億大幅提高至 7 億噸、正式拍板將石油與天然氣進口甲烷新規延後兩年至 2029 年，執委會並核准斯洛伐克 3.81 億歐元工業電價補貼。",
+        lead: "12 月 11 日的能源市場與布魯塞爾會議廳共同揭示了一項殘酷現實：短期內地緣政治一出現降溫跡象，金融油價便在需求疲弱預期下迅速擠出戰爭溢價；但當各國政府真正坐下來審議攸關工業命脈的減碳制度時，高企的電價、戰時天然氣風險與全球製造業競爭壓力，已迫使歐盟在「2040 年減碳 90%」的法律雄心與「保護本土鋼鐵石化」之間出現明顯路線撕裂。",
+        keyFacts: [
+          "國際原油期貨於 12 月 11 日創下四個月來最劇烈單日崩跌：2 月交割 ICE 布蘭特原油（Brent）大跌 5.41 美元（-6.00%）收每桶 84.77 美元，1 月交割 NYMEX 西德州中級原油（WTI）重挫 4.71 美元（-5.75%）收每桶 77.20 美元（創 8 月 5 日以來最低近月結算價），主要反映美眾院限戰決議、以色列新政府就任與俄烏節慶停火推動市場大幅拋售地緣戰爭風險溢價，並消化美國商用原油庫存增 240 萬桶與美元走強壓力（Argus Media、EnergyNow）。",
+          "儘管盤面油價暴跌，國際能源署（IEA）同日（12/11）發布的 12 月《石油市場報告（OMR）》卻對供給脆弱度發出相反警訊：11 月全球石油供給月減 230 萬桶至每日 1.031 億桶（幾乎抹去 10 月全部回升），鑑於中東航道襲擊、俄國能源設施遇襲與 OPEC+ 缺乏新增產目標，IEA 將 2027 年全球供給過剩預測由先前估計的每日 380 萬桶大砍逾三分之一至 250 萬桶（估 2026 全年全球需求萎縮 270 萬桶／日、2027 年反彈 220 萬桶／日至 1.044 億桶／日，但仍低於 2025 年水準）（Egypt Oil & Gas、EnergyNow）。",
+          "布魯塞爾 12 月 11 日召開的歐盟環境部長理事會（Environment Council）未能如願拍板 EU ETS 全面修訂案「一般方針（general approach）」：在愛爾蘭輪值主席國提出的妥協文本（已刪除原擬將 5,000 公里內離境航班納入 ETS 的航空擴容條款）表決討論中，瑞典、丹麥與荷蘭等氣候進步派堅守碳市場減排訊號，但義大利明確表態在缺乏更強工業保護前無法支持基礎文本，波蘭、羅馬尼亞、保加利亞及歐洲鋼鐵工業協會（EUROFER）亦要求減輕鋼鐵與化工負擔，使這項對齊 2040 年淨減碳 90% 的核心修法被迫延至 2027 年初再戰（Agence Europe、Embapower）。",
+          "相對地，歐盟各國在替能源與碳市場「減壓」的具體條款上快速放行：歐盟理事會針對《歐盟排放交易體系市場穩定儲備（MSR）》通過獨立修訂案，將觸發永久註銷過剩碳權配額的庫存門檻由現行的 4 億份大幅調高至 7 億份，藉此保留更多配額緩衝價格暴衝；此外，理事會亦給予《歐盟甲烷法規》修正案最終批准，將進口原油、天然氣與煤炭的強制監測報告與核查（MRV）規則正式延後兩年至 2029 年 1 月 1 日上路（甲烷強度申報延至 2030 年 8 月 5 日）（Carbon Pulse、PubAffairs Bruxelles）。",
+          "同日歐盟執委會（European Commission）並依據「潔淨工業協議（Clean Industrial Deal）」國家補助框架，正式核准斯洛伐克總額 3.81 億歐元的工業電價紓困計畫，為當地高耗能製造業提供臨時電費補貼；會中並正式向各國部長簡報土耳其安塔利亞 COP31 與亞美尼亞葉里溫 CBD COP17 成果，丹麥、法國等五國暨挪威則聯署提交非正式文件促請加快 PFAS 永久化學品淘汰時程（The Brussels Times、Consilium）。"
+        ],
+        perspectives: {
+          industry: "布蘭特跌破 85 美元雖立即替航空、航運與石化下游降低燃料成本，但歐盟正式把甲烷進口 MRV 門檻延至 2029 年且允許斯洛伐克祭出 3.81 億歐元工業電價補貼，代表全球油氣出口商（特別是美國 LNG 與中東產油國）與歐洲高耗能製造業暫時逃過 2027 年初即刻面臨的合規成本懸崖。",
+          policy: "12 月 11 日歐盟環境部長會議在 EU ETS 2040 修訂案陷入僵局、卻順利通過上調 MSR 註銷門檻至 7 億份與延後甲烷規則，清楚展示當前歐洲氣候政治的真實天平：當歐盟能源部長前一日剛揭露荷姆茲危機已令歐洲額外多付 1,600 億歐元化石代價時，沒有任何工業國願意在 2027 年冒著工廠倒閉風險強推剛性高碳價。",
+          market: "油價單日暴跌 6% 與 IEA 下調 2027 過剩預測至 250 萬桶／日形成短線與中線定價背離——短線演算法交易正在消化停火與庫存增加的利空，但 11 月全球實際供給日減 230 萬桶且荷姆茲自明年起將封鎖涉以船隻，意味 WTI 在 75 美元附近將重新遭遇實體供給脆弱度的買盤考驗。"
+        },
+        longTermImpact: "2026 年 12 月中旬的能源與氣候轉折點說明，全球能源轉型正從「歐盟領跑的單邊碳定價擴張」退守為「兼顧工業生存與供應鏈韌性的務實調節」。未來兩年，EU ETS 最終妥協版本如何設計剩餘碳洩漏機制（RECLA）與免費配額退場節奏，連同各國直接補貼重工業電價的趨勢，將深刻重塑 2030 年代全球綠色鋼鐵、化工與清潔能源製造的區位版圖。",
+        sources: [
+          { name: "Argus Media — Oil Futures: WTI Falls Nearly 6% to $77.20, Brent $84.77 (12/11)", url: "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2916266-oil-futures-wti-falls-by-6pc-update" },
+          { name: "Egypt Oil & Gas — IEA Dec 2026 OMR Cuts 2027 Surplus Forecast (12/11)", url: "https://egyptoil-gas.com/news/iea-sees-oil-demand-falling-by-2-7-mmbbl-d-in-2026-as-supply-risks-persist/" },
+          { name: "Agence Europe — EU Environment Ministers Divided on ETS Revision (12/11)", url: "https://agenceurope.eu/en/bulletin/article/14000/11/european-ministers-hope-to-reach-agreement-on-ets-revision-on-friday" },
+          { name: "Carbon Pulse — EU Council Adopts 700M Allowance MSR Invalidation Threshold (12/11)", url: "https://carbon-pulse.com/580871/" },
+          { name: "PubAffairs Bruxelles — EU Council Final Green Light to 2-Year Methane Delay (12/10–12/11)", url: "https://www.pubaffairsbruxelles.eu/eu-institution-news/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/" },
+          { name: "The Brussels Times — EU Approves €381M Slovak Industrial Electricity Relief (12/11)", url: "https://www.brusselstimes.com/eu-affairs/2446301/eu-backs-e381m-slovak-plan-to-curb-electricity-costs-for-energy-intensive-firms/" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-11",
     weekday: "週五",
     window: "2026/12/10 08:00 – 12/11 08:00 (UTC+8)",
