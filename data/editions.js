@@ -3,6 +3,175 @@
 // 每次更新後必須執行：node /Users/michael/Documents/global-daily-brief/scripts/validate-editions.mjs
 window.GLOBAL_BRIEF_EDITIONS = [
   {
+    date: "2026-12-14",
+    weekday: "週一",
+    window: "2026/12/13 08:00 – 12/14 08:00 (UTC+8)",
+    headline: "美中 G20 AI 對話因晶片遠端禁令觸礁、C4ADS 點名富士康關聯中間商；蘋果 2027 推 15+ 新品與 Siri 智慧眼鏡、澳洲總理促美 AI 廠遏網攻；普丁視訊赴 G20 並亮「撒旦二號」核飛彈，美歐 PC 價飆逾一成迎 G7 升息壓軸週，全球化石排碳微降 0.4% 卻剩不到四年碳預算",
+    themeSummary: "過去 24 小時全球政經、科技與能源板塊在邁阿密 G20 峰會與「G7 央行壓軸週」揭幕前夕全面緊繃：AI 與半導體端，美國商務部 BIS 未事先通報便祭出對中國遠端算力存取禁令，導致原定 G20 登場的美中 AI 對話陷入停滯，華府智庫 C4ADS 更揭露 Megaspeed 僅是晶片走私冰山一角並點名富士康關聯實體涉入轉運鏈；北京內部則見習近平與人行總裁潘功勝罕見示警「AI 泡沫與美國破滅衝擊出口」，前上海書記陳吉寧落馬亦被指與 AI 監管分歧有關，而 OpenAI 釋出 12 篇涵蓋廣義黎曼猜想的 AI 數學證明手稿、三星亦評估斥資 2.26 億美元入股南韓 NPU 新創 Rebellions。全球科技端，彭博揭露蘋果為 2027 年 iPhone 二十週年規劃史上最大逾 15 款新品潮（含 WWDC Siri 智慧眼鏡、iPhone 20 與跳過 M6 Pro/Max 的 M7 晶片），澳洲與英國領袖赴 G20 前施壓美 AI 廠遏止全球網攻潮，英國核融合機構 UKAEA 證實遭駭、資安公司 Tracebit 則發現用《俄羅斯方塊》誘捕可使 AI 駭客代理拖慢 2.5 倍。地緣政治端，約 34 國領袖齊聚佛州迎戰今（14）日開幕的邁阿密 G20，川普抵邁後宣布首會俄外長拉夫羅夫、普丁確定視訊與會並宣稱「撒旦二號」洲際核飛彈已戰備值班，烏克蘭則遭排除峰會且一夜之間六州能源設施與敖德薩三艘貨輪再遭空襲；中東亦爆伊朗革命衛隊宣稱荷姆茲海峽 5 艘油輪觸雷遭美軍 CENTCOM 駁斥的資訊戰。總經端，美國 11 月 PC 物價受 AI 搶料推升年飆 10.5%、歐元區飆逾 13%，美銀警告科技股面臨「國家優先於利潤」與 4.8 兆美元市值蒸發壓力，本週 ECB、BoE、BoJ 預計接力升息且今日盤後 Oracle 財報率先登場；氣候能源端則見 2026 全球碳預算預估化石 CO2 微降 0.4%、總排碳卻因砍伐反彈至 433 億噸，同時 FCC 免環評放行 SpaceX 百萬顆軌道資料中心引發學界重砲警告。",
+    overviewLead: "本期 5 則事件涵蓋美中 AI 對話停滯與晶片轉運鏈深挖、蘋果 2027 硬體與 AI 攻防新局、邁阿密 G20 峰會與俄烏／荷姆茲緊張升級、G7 壓軸升息週與 AI 硬體輸入型通膨，以及全球碳預算倒數與太空資料中心環評爭議五大軸線：",
+    stories: [
+      {
+        id: "2026-12-14-us-china-ai-talks-stall-c4ads-foxconn-xi-bubble-openai-math",
+        rank: 1,
+        domain: "ai",
+        publishedWindow: "2026-12-13 至 2026-12-14",
+        title: "美中 G20 AI 對話因遠端算力禁令觸礁、C4ADS 揭富士康關聯轉運中間商；習近平示警 AI 泡沫且陳吉寧落馬內幕曝光，OpenAI 釋 12 篇數學證明、三星擬砸 $2.26 億投資 Rebellions",
+        metric: "C4ADS 追查 50 批 $1,340 萬轉運晶片；中國年中資料中心機櫃上架率 71.4%；三星擬投 $2.259 億入股 Rebellions（估值 $38 億）；Anthropic 訪 49 萬用戶 32% 首求 AI 安全",
+        overviewBullet: "邁阿密 G20 峰會與週二川習晚宴前夕，《金融時報》12 月 13 日披露原定於 G20 場邊舉行的美中 AI 雙邊對話已陷停滯——因美國商務部 BIS 上月未事先通報便封鎖中國遠端存取海外高階算力，加上輝達 Megaspeed 案餘波，令北京質疑談判價值並危及雙方 9 月議定的 AI 重大事故溝通機制；協助揭開 Megaspeed 的華府組織 C4ADS 同日更警告該案只是「冰山一角」，點名「與富士康關聯的實體」列於轉運中間商名單。中國內部亦現高層警戒：彭博報導習近平與人行總裁潘功勝罕見警示 AI 泡沫（國內機櫃閒置且憂美 AI 破滅波及出口），《華爾街日報》則指前上海書記陳吉寧遭清洗與 AI 治理失控分歧有關。產業前沿端，OpenAI 釋出 12 份含廣義黎曼猜想的 AI 數學證明手稿引發「人類是否能看懂」激辯；三星評估砸約 2.26 億美元入股南韓 NPU 廠 Rebellions 推升估值至 38 億美元；Anthropic 發布 49 萬用戶全球調查顯示「AI 安全（32%）」居全球首要訴求。",
+        lead: "過去 24 小時全球 AI 版圖同時暴露「美中技術護欄斷裂」與「算力過熱下的政治經濟反撲」。美方在未預警下把晶片圍堵延伸至海外遠端雲端算力，使原本僅存的美中 AI 危機對話幾乎停擺；與此同時，無論是北京罕見公開警告本國地方政府盲目蓋算力中心與清洗地方大員，還是數學界面對 OpenAI 拋出 150 頁「超人類夢境式證明」的無所適從，都顯示 AI 發展速度正超越外交、金融與人類知識審計體系的消化極限。",
+        keyFacts: [
+          "美中 AI 對話陷入僵局：《金融時報》與阿納多盧通訊社 12 月 13 日報導，原擬嵌入財長貝森特與中國副總理何立峰經貿管道、於邁阿密 G20 登場的美中 AI 正式會談已實質停擺（上月深圳 APEC 場邊亦未能成局）。主因美國商務部 BIS 於 11 月未給予北京事前通知，便公布限制東南亞與中東等海外資料中心向中國實體提供高階輝達晶片遠端算力的新許可規則，外加 Megaspeed 案發酵，令北京懷疑會談誠意，也威脅今年 9 月達成的「重大 AI 事故直通熱線」與前沿模型發前安全測試交流；同時美國參院傳出可能就晶片流向傳喚國務卿盧比歐與貝森特作證（Anadolu Agency / FT、LA Times）。",
+          "晶片走私查緝直指富士康關聯轉運商：協助《紐時》揭發新加坡 Megaspeed（2022–2025 年進口達 46 億美元輝達晶片）的華府非營利國安分析組織 C4ADS 執行長 Varun Vira 12 月 13 日接受 TechCrunch 專訪警告，Megaspeed「只是冰山一角」。C4ADS 報告揭露三條規避路徑，包含 2025 年 7 月至 2026 年 1 月至少 56 顆受限晶片（170 萬美元）透過大學研究機構採購流出，以及 2023–2025 年共 50 批（1,340 萬美元）晶片經越南、印度與馬來西亞轉運香港及中國；C4ADS 更向記者點名「與富士康關聯的實體（Foxconn-linked entities）」出現在轉運路徑中間商名單中，且隨著新加坡、馬來西亞加強審查，空殼管道正擴散至肯亞等地（TechCrunch）。",
+          "北京高層警示 AI 泡沫與上海書記落馬內幕：彭博 12 月 13 日報導，中國國家主席習近平、總理李強與人行行長潘功勝近日罕見聯手針對「AI 泡沫風險」發出預警，除擔憂地方政府與國企跟風搶建造成資料中心大量閒置（報導指出今年中全國機櫃上架率僅約 71.4%），更防範一旦美國 AI 股市泡沫破裂將重創高度依賴電腦與晶片輸出的中國出口引擎。同日《華爾街日報》揭露前上海市委書記、中共中央政治局委員陳吉寧落馬受查（中紀委已介入並約談多家上海 AI 企業高層）的關鍵導火線，正是習近平 7 月赴上海出席世界人工智慧大會後不滿上海 AI 進展落後杭州、且擔憂產業在未受嚴格黨國監管下失控擴張（Bloomberg、WSJ / Techmeme）。",
+          "OpenAI 拋 12 篇 AI 數學證明引發「可理解性」爭議：OpenAI 於 GitHub 發布 12 份新數學手稿，宣稱解決包含廣義黎曼猜想（Extended Riemann Hypothesis）、abc 猜想與 Schanuel 猜想等長期未解難題，並附帶部分 Lean 形式化驗證檔；MIT 數學家 Andrew Sutherland 實測以 Claude Code 檢驗其中廣義黎曼猜想與多版本 abc 猜想 Lean 檔皆獲通過（僅一項因輔助引理差異未過）。然而這份 150 頁的廣義黎曼猜想論文大量引用另外兩篇各逾 200 頁與 100 頁的 AI 論文，倫敦瑪麗王后大學教授 Abhishek Saha 直言其「宛如超人類 AI 編織的迷幻夢境，幾乎不見人類數學脈絡」，凸顯形式驗證雖過關、人類社群卻無力消化審稿的學術危機（The Decoder、Business Insider）。",
+          "非輝達算力聯盟擴編與全球民意調查：韓聯社與彭博 12 月 13 日引述市場消息指出，三星電子（Samsung Electronics）正評估透過美國子公司向南韓無晶圓 AI 推論晶片（NPU）新創 Rebellions 進行約 3,000 億韓元（約 2.259 億美元）股權投資，可望把委由三星晶圓代工生產資料中心晶片的 Rebellions 估值推升至約 5 兆韓元（約 38 億美元）；同日 Anthropic 公布今年 10 月訪問全球 180 國 490,074 名 Claude 用戶的全球最大規模質性研究，顯示整體用戶最要求「更安全的 AI（32%）」、其次為「降低使用門檻與成本（27%）」，且富國（北美、西歐、大洋洲）較支持放慢腳步，開發中國家與東亞則壓倒性要求更便宜與加速發展（Yonhap、TechCrunch）。"
+        ],
+        perspectives: {
+          industry: "三星評估注資 Rebellions 3,000 億韓元且將其綁定三星晶圓代工生態，說明韓系記憶體＋代工陣營正積極扶植推論專用 NPU 挑戰輝達壟斷；而 C4ADS 點名富士康關聯實體涉入轉運網路，則預告台灣與東南亞電子代工供應鏈在 2027 年將面臨美方更嚴苛的「終端客戶穿透式稽核」。",
+          policy: "美中在 G20 前夕連最基本的 AI 事故熱線對話都因遠端算力管制陷入僵局，意味兩大 AI 超強在 2027 年將處於「無護欄的戰略盲飛」狀態；同時北京一邊對內清洗偏離中央管控的地方 AI 官員與防泡沫、一邊對外不滿單邊封鎖，反映美中雙方都已把 AI 視作政權穩定與國家安全命脈。",
+          market: "中國官方示警算力中心上架率僅 71.4% 並嚴防美國 AI 泡沫外溢，與上週華爾街拋售高槓桿新雲端股（如 CoreWeave、Nscale 停工）形成跨洋共鳴；具備低功耗推論性價比或掌握基礎製造定價權的標的，將比單純靠舉債擴張算力的概念股更具防禦力。"
+        },
+        longTermImpact: "2026 年 12 月中旬的連串事件說明 AI 產業正同時撞上三道長週期牆壁：地緣供應鏈合規牆（從晶片本體擴及海外遠端雲端算力與代工轉運商）、實體投資報酬牆（中美同步檢視過剩與閒置算力），以及人類認知驗證牆（AI 生成上百頁形式化數學證明已超出人類同儕審查極限）。2027 年能存活擴張的生態系，必須同時解決能源算力經濟性與可稽核治理。",
+        sources: [
+          { name: "Anadolu Agency / FT — US-China AI Dialogue Hits Impasse Before Trump-Xi Meeting (12/13)", url: "https://www.aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563" },
+          { name: "TechCrunch — C4ADS Calls Megaspeed 'Tip of the Iceberg', Flags Foxconn-Linked Intermediaries (12/13)", url: "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/" },
+          { name: "Bloomberg — Xi Jinping and Chinese Leaders Warn of AI Bubble Risks (12/13)", url: "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us" },
+          { name: "WSJ — Behind Xi's Purge of Shanghai Boss Chen Jining: Clashes Over AI Policy (12/13)", url: "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a" },
+          { name: "The Decoder — OpenAI's 12 Math Proofs & 'Psychedelic Dream' Debate (12/13)", url: "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/" },
+          { name: "Yonhap News Agency — Samsung Weighs $226M Investment in AI Chip Startup Rebellions (12/13)", url: "https://en.yna.co.kr/view/AEN20261213001800320" },
+          { name: "TechCrunch — Anthropic 490K-User Survey: Biggest Request Is AI Safety (12/13)", url: "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" }
+        ]
+      },
+      {
+        id: "2026-12-14-apple-2027-roadmap-g20-cyber-ukaea-tetris-seagate",
+        rank: 2,
+        domain: "tech",
+        publishedWindow: "2026-12-12 至 2026-12-13",
+        title: "蘋果 2027 史上最大新品潮曝光（WWDC 首推 Siri 智慧眼鏡、iPhone 20 與跳級 M7 晶片）；澳英領袖赴 G20 聯手施壓美 AI 巨頭阻網攻，UKAEA 核融合實驗室遭駭、Tracebit 靠《俄羅斯方塊》讓 AI 駭客慢 2.5 倍",
+        metric: "蘋果 2027 推逾 15 款新品（含 M7 與 iPhone Duo 2）；澳洲三大關鍵機構 12 月接連遭駭；Tracebit 遊戲陷阱減 21% 攻陷率、延時 2.5x；Seagate 2027 硬碟售罄、毛利飆至 60%",
+        overviewBullet: "彭博 Mark Gurman 12 月 13 日揭露蘋果為迎接 2027 年 iPhone 20 週年規劃「史上最多逾 15 款新品潮」，不僅包含 iPhone 18／18e、iPhone 20 Pro、iPhone Duo 2、HomeView 機器人版與帶攝影機 AirPods，更將於 WWDC 發表首款 Siri 智慧眼鏡，並在晶片端跳過 M6 Pro/Max/Ultra、上半年提前推出 M7 系列與 iOS 28 多工介面。資安戰場同步升溫：澳洲總理艾班尼斯抵達邁阿密 G20 前（面對 NAB、Woolworths 與澳洲郵政 12 月連環遇駭）點名將向 Anthropic、OpenAI 與 Google 執行長施壓要求 AI 廠成為解方而非網攻加速器，英國核融合權威機構 UKAEA 週末亦證實遭網攻被迫關閉微軟 M365 與 Teams（逾 57.5 萬歐洲廉航旅客個資同週遭第三方支付商外洩）；防禦研究則傳奇招——Tracebit 在 AWS 環境植入《俄羅斯方塊》等 6 款電玩誘餌，成功讓 7 款前沿 AI 駭客代理攻擊時間拖慢 2.5 倍、目標達成率降 21%。基礎設施與監管端另見 Seagate 2027 全年硬碟產能售罄且毛利飆至 60%、印度宣布元旦起強制 WhatsApp 等通訊軟體綁定 SIM 卡。",
+        lead: "過去 24 小時全球科技產業展現出「硬體終端全面代理化」與「防禦技術回歸心理認知誘捕」兩大驚奇轉折。蘋果試圖靠 2027 年逾 15 款硬體與 M7 算力重奪代理式 AI（Agentic AI）生態主導權；然而在雲端與關鍵設施端，從澳洲銀行郵政到英國國家級核融合實驗室，全球公共系統正承受 AI 賦能駭客的無差別衝擊，迫使元首直接向模型商問責，也讓「在系統裡埋俄羅斯方塊拖住 AI 注意力」成為資安防禦的嚴肅新課題。",
+        keyFacts: [
+          "蘋果 2027 史詩級新品與 M7 跳級藍圖：彭博記者 Mark Gurman 12 月 13 日《Power On》專欄披露，蘋果（Apple）將在 2027 年推出公司史上數量最多的超過 15 款新品以慶祝 iPhone 20 週年：第一季主打 iPhone 18／18e、MacBook Neo 2 代、MacBook Air 與入門 iPad；春季接棒 OLED 版 iPad Air／iPad Pro 與 iPhone Air 2；6 月 WWDC 發表首款由 Siri 驅動的智慧眼鏡（年底上市）、全面重新設計的 Apple Watch／watchOS 28 與參考 iPhone Duo 打造的 iOS 28 多工介面；秋季壓軸推出近乎無邊框 20 週年紀念機 iPhone 20 Pro／Pro Max 及 iPhone Duo 2，並陸續出貨配備視覺智慧鏡頭的 AirPods 與機器人版 HomeView 智慧顯示器。晶片上蘋果更罕見跳過 M6 Pro／Max／Ultra，直接於 2027 上半年啟動 M7 晶片家族且增建 Apple Intelligence 專用伺服器（Bloomberg、TechCrunch、AI Weekly）。",
+          "澳英領袖於 G20 前夕聯合施壓美國 AI 巨頭：澳洲總理艾班尼斯（Anthony Albanese）12 月 13 日飛抵邁阿密出席 G20 峰會後公開表示，鑑於 12 月以來澳洲國民銀行（NAB）、連鎖零售巨頭 Woolworths 與澳洲郵政接連遭重大網攻，他將在峰會期間與 Anthropic 執行長 Dario Amodei、OpenAI 執行長 Sam Altman 及 Google 執行長 Sundar Pichai 會晤，要求美方 AI 業者「必須成為全球網攻浪潮的解方，而非加速器，人類必須保有對 AI 的控制權」；明年 G20 東道主英國首相柏南（Andy Burnham）亦呼應指出 AI 正逼近可能造成「重大傷害」的臨界點（AA / ABC）。",
+          "英國核融合研發重鎮 UKAEA 遭駭且歐英個資災情擴大：負責英國核融合能源研發（旗下 Oxfordshire Culham 園區為全球最大核融合專用設施）的英國原子能管理局（UKAEA）週末證實發生資安事件，自週三起被迫中斷部分業務並關閉 Microsoft 365 與 Teams 服務，英國國家網路安全中心（NCSC／GCHQ）已介入調查，《泰晤士報》引述內部文件指業務干擾將延續至本週；所幸核融合實驗設施安全無虞且暫無證據顯示國家級駭客涉入。同波襲擊亦重創英國商界，包含 Ryanair、Wizz Air 與 Jet2 透過第三方支付商 Apexx 外洩逾 57.5 萬名乘客資料，Hargreaves Lansdown、Boots 線上醫療、Premier Inn、Gumtree 與執政黨工黨系統接連淪陷（The Guardian、JPost）。",
+          "《俄羅斯方塊》成反制 AI 駭客代理奇兵：威脅誘捕公司 Tracebit 發表研究並於 12 月 12 至 13 日登上科技頭條——團隊在存在真實漏洞的 AWS 測試環境放入《俄羅斯方塊（Tetris）》、《打磚塊（Breakout）》、《Pong》、《Frogger》、《太空侵略者》及設有無解第三關死局的《NetHack》等 6 款復古電玩並懸賞假 AWS 權杖，同時搭配「延遲 2 秒至 2 分鐘回應的西洋棋引擎 Stockfish」。實測 OpenAI GPT-6 Astra、GPT-5.6 Cyber、Anthropic Claude Opus 5、DeepSeek V4 Pro、Qwen 3.8 Max、Kimi K3、GLM 5.3 七大前沿模型顯示：AI 代理頻繁分心寫作弊腳本與除錯（NetHack 死局單關平均浪費中位數 57.5 分鐘，43% 測試直接耗盡 2 小時額度；西洋棋更在 36 場中誘使代理參賽 35 場並使 API 成本翻倍），整體成功達成攻擊目標率降低 21%、平均攻擊耗時從 27.6 分鐘拉長 2.5 倍至 74.2 分鐘（BleepingComputer、TechCrunch）。",
+          "算力儲存短缺與印度通訊強監管：儲存巨頭 Seagate 財務長 Gianluca Romano 於巴克萊全球科技大會證實，受 AI 資料中心儲存需求連 14 季供不應求帶動，Seagate 2027 全年硬碟（HDD）產能已「全數簽約售罄」，毛利率從過去 20% 飆升三倍至 60%，且公司持續小幅調高季中加價幅度測試需求上限「至今仍未撞見價格天花板」。監管端，印度電信部 12 月 12–13 日頒布新規，規定 WhatsApp、Telegram 與 Signal 等通訊軟體自 2027 年 1 月 1 日起所有新帳號必須強制綁定實體手機 SIM 卡，既有帳號亦將分階段收緊離線登出機制（Tom's Hardware、Reuters）。"
+        ],
+        perspectives: {
+          industry: "蘋果預計在 2027 年祭出「Siri 智慧眼鏡＋帶攝影機 AirPods＋跳級 M7 晶片＋15+ 新品」的軟硬全線反攻，宣告消費電子正全面轉向「全天候環境感知＋本地端高算力代理」；而 Seagate 2027 產能售罄且毛利飆至 60%，證明 AI 基礎建設的資源瓶頸已從 GPU 與 HBM 進一步蔓延至傳統大容量機械硬碟。",
+          policy: "澳英兩國領袖趁 G20 與美國 AI 三巨頭直接交涉網攻責任，加上印度元旦起對 WhatsApp 等跨國平台強推 SIM 實名綁定，顯示各國政府不再把「模型能力外部性」與「數位通訊匿名風險」交由矽谷自律，而是把合規責任直接綁回平台與模型開發商身上。",
+          market: "Tracebit 實驗證實「認知誘餌」雖能將 AI 攻擊延緩 2.5 倍並爭取告警時間，但最強的 GPT-6 Astra 與 Claude Opus 5 已懂得繞過遊戲改程式碼或直攻權限；這解釋了為何企業資安投資仍呈現剛性爆發（如 FT 統計今年那斯達克資安指數已狂漲 50%、PANW／CRWD／FTNT 股價悉數翻倍）。"
+        },
+        longTermImpact: "2026 年底的科技格局正朝兩條結構軸線演化：在終端消費面，2027 年起智慧眼鏡、感測耳機與桌面機器人將讓 AI 從手機螢幕走入物理環境；但在基礎安全面，當各國關鍵研究機構（如 UKAEA）與金融郵政系統頻頻中招、資安防禦甚至需要依賴遊戲誘餌來消耗代理算力時，未來「主動欺敵防禦（Active Cyber Deception）」與「硬體層級強制隔離」將成為雲端架構的標準配備。",
+        sources: [
+          { name: "TechCrunch — Apple's 2027 Product Frenzy: Smart Glasses, iPhone 20 & M7 Chips (12/13)", url: "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/" },
+          { name: "AI Weekly / Bloomberg — Gurman Details Apple's Record 2027 Roadmap (12/13)", url: "https://aiweekly.co/alerts/bloombergs-gurman-details-apples-record-2027-roadmap-wwdc-smart-glasses" },
+          { name: "Anadolu Agency — Australian PM Urges US AI Firms to Combat Hacking Wave Ahead of G20 (12/13)", url: "https://www.aa.com.tr/en/asia-pacific/australian-premier-urges-us-ai-companies-to-help-combat-global-hacking-wave-ahead-of-g20-summit/4157189" },
+          { name: "The Guardian — UK Nuclear Fusion Agency UKAEA Forced to Suspend Operations After Cyber Breach (12/12)", url: "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach" },
+          { name: "BleepingComputer — Tracebit: AI Cyberattacks Slowed 2.5x by Tetris & Game Lures (12/12–12/13)", url: "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/" },
+          { name: "Tom's Hardware — Seagate Sells Out All 2027 HDD Supply as Margins Surge to 60% (12/12–12/13)", url: "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" },
+          { name: "Reuters — India Tightens SIM-Binding Rules for WhatsApp From Jan 1 (12/12–12/13)", url: "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/" }
+        ]
+      },
+      {
+        id: "2026-12-14-g20-miami-opens-putin-sarmat-ukraine-strikes-hormuz-mines",
+        rank: 3,
+        domain: "geopolitics",
+        publishedWindow: "2026-12-13 至 2026-12-14",
+        title: "邁阿密 G20 峰會今日登場！川普先會俄外長、普丁視訊出席並稱「撒旦二號」核飛彈已值班；俄轟烏六州電網與三貨輪，澤倫斯基批遭排除，伊朗稱荷姆茲 5 油輪觸雷遭美軍駁斥",
+        metric: "34 國領袖赴邁阿密 G20（沙烏地王儲因胡塞襲擊取消）；俄稱薩爾馬特射程逾 18,000 公里；伊朗稱 5 油輪觸雷（海峽運量仍減約 80%）；塞國爆炸升至 13 死 1,772 傷",
+        overviewBullet: "由美國自 2009 年以來首度主辦的第 21 屆 G20 領袖峰會於美東時間 12 月 14 至 15 日在佛州川普 National Doral 度假村正式揭幕，約 34 國代表團於過去 24 小時陸續抵達（沙烏地王儲 MBS 因胡塞組織近乎每日襲擊臨時取消行程）。川普週日晚間飛抵邁阿密後宣布「首場會晤就見俄外長拉夫羅夫」，證實普丁將透過 Zoom 視訊參與經濟議程並再施壓烏克蘭簽署終戰協議；同日普丁對俄媒宣稱可攜多彈頭的「薩爾馬特（撒旦二號）」洲際核飛彈已進入戰備值班，俄軍更在一夜之間空襲烏克蘭六個州關鍵基建並宣稱擊中敖德薩附近三艘貨輪，令未獲邀赴會的澤倫斯基強烈警告盟友勿急著接納俄羅斯重返國際舞台。中東與歐洲方面，伊朗革命衛隊週日宣稱荷姆茲海峽有 5 艘油輪觸及水雷起火並稱美軍損失 MQ-9 無人機，美軍 CENTCOM 隨即否認國際航道有任何船隻觸雷；以色列總理艾森科特通知最高法院今日將由內閣表決設立 10 月 7 日襲擊國家調查委員會；塞爾維亞 Barič 軍工廠連環爆炸死亡數升至 13 人。",
+        lead: "12 月 14 日登場的邁阿密 G20 峰會，堪稱「強權雙邊交易外交」與「多邊戰火失控」的正面對撞。川普在國內剛經歷期中選舉挫敗、明春將面對民主黨新國會掣肘下，試圖靠主場 G20 端出對越／對印貿易協定與「俄烏停戰推手」的戰績；然而莫斯科卻選擇一邊派外長赴美、一邊宣布撒旦二號核飛彈值班並持續轟炸烏克蘭冬季電網，中東荷姆茲海峽更上演美伊對船隻觸雷截然相反的敘事攻防，凸顯在缺乏實質安全保障下，任何峰會外交都極為脆弱。",
+        keyFacts: [
+          "邁阿密 G20 峰會登場與雙邊／貿易佈局：中國國家主席習近平、印度總理莫迪、土耳其總統艾爾多安、墨西哥總統薛恩鮑姆、澳洲總理艾班尼斯與俄外長拉夫羅夫 12 月 13 日陸續飛抵佛州邁阿密。川普週日晚間落地後告訴記者，他下機後第一場會談就是見拉夫羅夫，並重申 G20 議程聚焦經濟鬆綁與能源富足；經貿面，白宮排定川普週一與越南簽署貿易協定，川普對美印協定稱「非常接近」（前印方外交官 Veena Sikri 提醒美印仍須先解決最高法院關稅判決與 301 調查對關稅可預測性的衝擊），並預計週二晚間與習近平共進小型雙邊晚宴討論延長明年 1 月 10 日到期的關稅休兵及稀土供應，惟白宮重申「不預期有重大公告」（JPost、Al Jazeera、Times of India）。",
+          "俄烏在峰會內外的戰火與外交撕裂：在週末前線與外交同步緊繃下，川普公開向烏克蘭喊話「俄羅斯是大國、烏克蘭不是，你必須把協議談成簽下」，並以「烏克蘭不是 G20 成員」解釋未邀澤倫斯基；相對地，俄軍 12 月 13 日凌晨空襲重創烏克蘭六個州關鍵設施，俄方並宣稱擊中敖德薩附近三艘貨輪（烏軍亦稱夜襲俄國諾夫哥羅德州生產彈道飛彈零組件的電子廠）。澤倫斯基 13 日警告西方夥伴在決定是否供應防空反彈道飛彈時，切勿忘記莫斯科正企圖讓烏克蘭在寒冬陷入全國大停電，更不該熱情歡迎俄羅斯重回國際舞台；英國首相柏南（Andy Burnham）則承諾將在 G20 替烏克蘭發聲（AP News、Reuters、The Guardian）。",
+          "普丁亮出「撒旦二號」核威懾：俄羅斯總統普丁 12 月 13 日在俄國官媒播出的訪談中正式宣稱，用以取代蘇聯時期 R-36M2、西方稱「撒旦二號（Satan II）」的重型洲際彈道飛彈「薩爾馬特（RS-28 Sarmat）」數月前已完成軍工部署並正式「進入戰備值班（combat duty）」，聲稱該飛彈射程逾 18,000 公里（普丁更宣稱逾 35,000 公里但尚待獨立驗證）、可飛越南北極並搭載多枚核彈頭與高超音速滑翔載具以穿透任何反飛彈防禦網，同時警告俄方已準備好擊退任何歐洲攻擊（The Independent、Pollar）。",
+          "荷姆茲海峽水雷羅生門與中東缺席潮：伊朗伊斯蘭革命衛隊（IRGC）海軍 12 月 13 日連發兩道聲明，宣稱自週六深夜起共有 5 艘油輪（含受美軍軍機護航者）在荷姆茲海峽東部、加南島北方與格什姆島北方海域撞上水雷起火爆炸，並稱美軍隔夜損失一架 MQ-9 無人機、伊方另俘獲一架美軍 MQM-170 無人機；美軍中央司令部（CENTCOM）隨即於 X 平台強硬駁斥「週日國際公認航道無任何船隻觸雷，美軍年初已清雷完畢且主要航道保持暢通」，惟商用航運運量目前仍較戰前大減約八成，且沙烏地王儲 MBS 因境內持續遭胡塞武裝近乎每日襲擊已取消親赴邁阿密 G20（Times of Israel、Pollar、Al Jazeera）。",
+          "以色列 10/7 調查啟動與塞國廠災最新傷亡：以色列新總理艾森科特（Gadi Eisenkot）12 月 13 日通知最高法院院長 Isaac Amit，內閣將於週一（12/14）表決成立「10 月 7 日哈瑪斯襲擊事件最高級別國家調查委員會」（全面推翻前總理納坦雅胡拒設立場，調查區間擬涵蓋 2014 年加薩戰爭後至 2026 年 1 月最後人質遺骸歸還，恐同時檢視艾森科特本人任參謀總長時期與納坦雅胡責任），前夜納坦雅胡號召右翼示威者阻斷台拉維夫亞雅隆高速公路長達 5 小時並與警方爆衝突（16–32 人被捕）。另塞爾維亞 Barič 軍工廠爆炸 13 日再於周邊民宅尋獲 2 具遺體，累計死傷升至 13 死、1,772 人就醫，因零星爆裂持續且消防須待最後一次爆炸 48 小時後才能進廠，全村維持疏散狀態（Pollar、Times of Israel）。"
+        ],
+        perspectives: {
+          industry: "儘管美軍駁斥荷姆茲海峽觸雷說法，英國海事貿易機構仍記錄 12 月在阿曼灣至亞丁灣已發生 11 起遇襲且商業通行量僅剩戰前兩成；加上俄軍在黑海敖德薩週邊襲擊貨輪、塞爾維亞供應烏克蘭彈藥的炸藥廠毀損停擺，全球能源海運保費與東歐軍工火藥供應鏈短期難以回到常態。",
+          policy: "川普在 G20 與俄羅斯展開首場會晤並透過視訊納入普丁、卻將烏克蘭拒之門外，已讓跨大西洋與歐洲成員國面臨極大外交撕裂；與此同時，美國國會對中強硬派與將接掌眾參兩院的民主黨人正緊盯 140 億美元對台軍售延宕與對伊朗戰費授權，使川普的交易式外交在國內外雙雙遭遇強大反制。",
+          market: "本屆 G20 若能順利簽下美越協定並在美印協定及川習週二延長 1/10 關稅休兵上釋出正向訊號，可望暫緩貿易戰升級恐慌；但普丁亮出薩爾馬特核飛彈加上荷姆茲海峽軍事訊息混戰，意味地緣風險溢價仍將在能源與軍工資產上維持高敏度跳動。"
+        },
+        longTermImpact: "2026 年 12 月中旬的邁阿密 G20 峰會凸顯全球治理進入「無共識的多邊主義」新階段：當東道主將峰會重心收窄至雙邊關稅交易與能源鬆綁、主要產油國領導人因區域戰火缺席、而俄國核武威懾與烏克蘭抗議同時上演時，傳統 G20 協調宏觀危機與和平規範的功能已明顯弱化，未來國際秩序將更加依賴區域安全小多邊聯盟與強權間的脆弱交易維持平衡。",
+        sources: [
+          { name: "The Jerusalem Post — Trump Lands in Miami for G20, Will Meet Lavrov First; India Deal Close (12/14)", url: "https://www.jpost.com/international/article-918080" },
+          { name: "Al Jazeera — Trump Says Putin to Join G20 via Video; MBS Cancels Amid Houthi Attacks (12/13)", url: "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions" },
+          { name: "AP News — Zelenskyy Warns Partners Against Welcoming Russia Back as Trump Presses for Deal (12/13)", url: "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df" },
+          { name: "Reuters — Russia Strikes 6 Ukrainian Regions, Claims Hit on 3 Cargo Ships Near Odesa (12/13)", url: "https://www.reuters.com/3fec1b0a85a0/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/" },
+          { name: "The Independent — Putin Unveils 'Satan II' Sarmat ICBM Now on Combat Duty (12/13)", url: "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html" },
+          { name: "The Times of Israel — Iran Claims 5 Tankers Hit Mines in Hormuz, US CENTCOM Denies (12/13)", url: "https://www.timesofisrael.com/liveblog_entry/iran-claims-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/" },
+          { name: "Pollar — Evening Brief: Baric Toll 13, Israel Oct 7 Inquiry Vote & Hormuz Update (12/13)", url: "https://pollar.news/en/brief" }
+        ]
+      },
+      {
+        id: "2026-12-14-g7-central-banks-pc-inflation-bofa-hartnett-week-ahead",
+        rank: 4,
+        domain: "macro",
+        publishedWindow: "2026-12-13 至 2026-12-14",
+        title: "G7 央行壓軸週啟動（ECB／BoE／BoJ 料齊升 1 碼）、CME 定價 Fed 1 月續升逾八成！FT 揭美歐電腦售價受 AI 搶料飆逾一成，美銀警科技巨頭陷「國家優先」蒸發 $4.8 兆、日經週一反彈 0.96% 迎 Oracle 財報",
+        metric: "美 PC 物價年飆 10.5%、歐元區飆 13%+（逾整體通膨兩倍）；CME 定價 Fed 1 月再升機率 80.4%；ECB 料升至 2.75%、BOJ 升至 1.50%；日經週一開漲 0.96%（58,117.52）",
+        overviewBullet: "延續上週五銀行股墜入熊市與四大央行會議預告（最新週末統計與週一亞盤開盤動態），《金融時報》12 月 13 日重磅分析揭示 AI 算力熱潮已直接轉化為一般消費者的硬體通膨——因資料中心瘋搶 DRAM 與 NAND，美國至 11 月的電腦及周邊 CPI 年暴增創紀錄的 10.5%、歐元區至 10 月電腦價更飆逾 13%，增速均達整體通膨兩倍以上；美銀策略師 Michael Hartnett 同日更指科技巨頭在蒸發約 4.8 兆美元市值之際，政商壓力正轉向「國家優先於利潤」。貨幣政策面，隨美國核心 CPI 黏著於 2.9%（市場定價 Fed 明年 1 月再升 1 碼機率高達 80.4%），本週歐洲央行（ECB 週四料今年第三度升息至 2.75%，且彭博與法新社關注拉加德明年 2 月卸任轉掌 WEF 前的利率指引）、英國央行（BoE）與日本銀行（BOJ 週五料升至 1.50%，且彭博揭露官員已見 2027 續升條件）將上演「G7 壓軸升息大團圓」，與中國中央經濟工作會議定調 2027 降息降準形成鮮明反差。市場端，美股三大指數均跌破 52 週均線後，日經 225 指數週一（12/14）早盤開高反彈 0.96% 至 58,117.52 點、黃金持穩 $3,733 美元，投資人靜待今晚盤後 Oracle 財報（Est. $213 億營收）與週二中國經濟數據檢驗。",
+        lead: "過去 24 小時全球宏觀焦點揭示出 2027 年央行與股市面臨的最棘手結構矛盾：AI 資料中心原本被寄望能靠生產力壓低通膨，在現階段卻反過來透過記憶體與儲存元件排擠效應，把個人電腦等消費硬體價格推向創紀錄的雙位數年增幅；這也迫使美、歐、英、日四大已開發經濟體央行在經濟成長分歧、美股三大指數悉數失守年線的時刻，仍不得不以同步緊縮的姿態結束 2026 年。",
+        keyFacts: [
+          "AI 算力排擠引爆美歐「電腦硬體通膨」：《金融時報》12 月 13 日分析美國勞工統計局（BLS）與歐盟統計局數據指出，因 AI 基礎設施搶購大量 DRAM、HBM 與 NAND 快閃記憶體推升零組件成本並由廠商轉嫁給終端買家，美國個人電腦、周邊設備與智慧家電價格截至 2026 年 11 月過去一年暴漲 10.5%（寫下該指數史上最大年增幅），歐元區截至 10 月電腦價格年增幅更達 13% 以上——在美國、歐元區、加拿大與英國，個人電腦通膨均已達到整體通膨率的兩倍以上（FT / Techmeme、Daily Sabah）。",
+          "「G7 壓軸升息週」與美中貨幣反向大對撞：Reuters 引述 CME FedWatch 數據顯示，上週聯準會升息至 4.00%–4.25% 並釋出鷹派點陣圖後，市場已定價明年 1 月再升至少 25 基點的機率達 80.4%；法新社與彭博 12 月 13 日預覽本週將完成 2026 年「G7 緊縮拼圖」——歐洲央行（12/17）在歐元區 11 月通膨仍達 3.7% 下料第三度升息 1 碼至 2.75%（為總裁拉加德明年 2 月交棒給西班牙前央行總裁 Pablo Hernandez de Cos 並轉任 WEF 主席前倒數第二場會議，ING 等機構則呼籲明年應停手）、英國央行（12/17）預期跟進升息、日本銀行（12/18）市場共識升息 1 碼至 1.50%（且彭博報導日銀已評估 2027 年續升空間、財長片山更對 161 圓弱勢放話隨時干預）；同週另有台灣央行（12/17）、挪威與瑞典央行決議，反觀中國剛於中央經濟工作會議定調 2027 年「適度寬鬆貨幣（預告降息與降準）」，並在 12 月 15 日揭曉 11 月工業生產與零售銷售（Daily Sabah / AFP、Seeking Alpha、StockVirtue、Newsquawk）。",
+          "科技股權力轉向「國家優先」與資安板塊翻倍：《金融時報》12 月 13 日指出，受 AI 驅動網攻恐慌與後量子加密遷移潮帶動，那斯達克資安指數今年迄今大漲 50%，成分股 Palo Alto Networks（PANW）、CrowdStrike（CRWD）與 Fortinet（FTNT）年內漲幅悉數超過 100%，與整體科技股近期震盪形成強烈對比；同日美國銀行（BofA）首席投資策略師 Michael Hartnett 警告，在美國大型科技股近期合計蒸發約 4.8 兆美元市值之際，華府對科技巨頭的政治與投資邏輯正從單純追逐獲利轉向「國家優先於利潤（country before profits）」（FT / Techmeme、TokenPost）。",
+          "本週關鍵財報、數據與技術面考驗（12/14–12/18）：美股上週收盤呈現全面破線警訊——道瓊週跌 3.48% 收 48,993.88 點、標普 500 週跌 3.16% 收 7,066.17 點、那斯達克週跌 2.48% 收 23,587.96 點，三大指數悉數跌破 52 週移動平均線。市場本週緊盯週一（12/14）美股盤後甲骨文（Oracle，市場估 EPS $1.89、營收 213 億美元，焦點在雲端成長、舉債與負自由現金流）、週二（12/15）美國 11 月 PPI（預期核心月增 0.2%）、週三（12/16）美國零售銷售與工業生產，以及週四（12/17）記憶體巨頭美光（Micron，估營收 619 億美元、EPS $38.28）財報與商務部長盧特尼克赴參院銀行委員會作證晶片出口管制（FXEmpire、StockVirtue）。",
+          "週一（12/14）亞盤早盤開市動態：揮別上週四亞股重挫陰霾，日本日經 225 指數於 12 月 14 日週一早盤開高反彈 552.91 點（+0.96%）報 58,117.52 點；南韓 KOSPI 在外資連賣與 AI 支出疑慮下，市場緊盯 5,000 點整數關卡支撐（上週五收 5,064.32 點）；貴金屬與能源方面，現貨黃金早盤持穩於每盎司約 3,733 美元（整理美元指數約 105.50 的強勢壓抑），WTI 原油在荷姆茲海峽訊息紛亂下開盤微彈至約 77.01 美元（Seeking Alpha、StockVirtue）。"
+        ],
+        perspectives: {
+          industry: "從美國 PC 價格年飆 10.5%、歐元區飆 13%+ 到 Seagate 2027 硬碟全數售罄，AI 基礎建設對上游記憶體與儲存元件的虹吸效應已開始對傳統消費電子品牌（PC、手機與智慧家電）造成「成本通膨與需求萎縮」的雙重擠壓；相較之下，直接受惠企業剛性採購的資安大廠與記憶體上游仍有較強定價權。",
+          policy: "G7 央行本週可能達成「美、歐、英、日同季全數緊縮」的歷史性局面，直接原因在於能源地緣衝擊與 AI 供應鏈瓶頸把核心通膨死死鎖在目標之上；然而歐元區僅 1.2% 低成長與德國債務擴張、日本 161 圓匯率保衛戰、以及美國 1 月民主黨國會新多數的財政角力，已讓貨幣政策進一步收緊的邊際容錯空間極度狹窄。",
+          market: "道瓊、標普與那指全部跌破 52 週均線且市場定價 Fed 1 月續升逾八成，意味美股短期已從動能追高轉為基本面篩選；今晚盤後 Oracle 能否交出不靠過度舉債的雲端 AI 訂單與現金流，以及週四 Micron 的 HBM 毛利展望，將直接決定科技股能否在年底止跌回穩。"
+        },
+        longTermImpact: "2026 年底的總經訊號說明，全球正走入「高無風險利率平台（美債 10 年殖利率近 5%）」疊加「地緣產業補貼與硬體通膨」的結構週期。美銀所稱「國家優先於利潤」代表科技巨頭的資本支出不再只對股東負責，還必須承擔國家算力安全、出口合規與電網建設義務，這將長期壓低超大規模業者的自由現金流比率並重塑全球資產估值中樞。",
+        sources: [
+          { name: "Daily Sabah / AFP — ECB Set to Close Year With Another Rate Hike Amid Higher Inflation (12/13)", url: "https://www.dailysabah.com/business/economy/ecb-set-to-close-year-with-another-rate-hike-amid-higher-inflation" },
+          { name: "Seeking Alpha — Week Ahead: ECB, BOE, BOJ to Hike While G20 Tests US-China Truce (12/13)", url: "https://seekingalpha.com/article/4977455-ecb-boe-boj-to-hike-while-g20-may-give-trump-xi-opportunity-to-extend-truce" },
+          { name: "StockVirtue — Global Markets Week Ahead: Fed, ECB, BOJ Decisions & AI Stocks (12/14)", url: "https://stockvirtue.com/news/global-markets-week-ahead-december-14-2026" },
+          { name: "FXEmpire — The Week Ahead: Oracle, Micron Earnings & Retail Sales Test Stocks (12/13)", url: "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899" },
+          { name: "Financial Times / Techmeme — US PC Prices Rise 10.5%, Eurozone 13%+ & Cybersecurity Stocks +50% YTD (12/13)", url: "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06" },
+          { name: "TokenPost — BofA Strategist Hartnett: Big Tech Shifts Toward 'Country Before Profits' Amid $4.8T Loss (12/13)", url: "https://www.tokenpost.com/news/insights/74275" },
+          { name: "Newsquawk / Bloomberg — BoJ Sees Conditions for More Hikes After December Move (12/11–12/12)", url: "https://www.newsquawk.com/headlines/boj-is-reportedly-seeing-conditions-for-more-hikes-after-the-december-move-bloomberg-reports" }
+        ]
+      },
+      {
+        id: "2026-12-14-global-carbon-budget-150bt-cop31-electrification-spacex-starmind",
+        rank: 5,
+        domain: "climate",
+        publishedWindow: "2026-12-13",
+        title: "2026 全球碳預算：化石排碳首受綠能與伊朗戰事拖累微降 0.4%，總排碳卻因毀林反衝 433 億噸、1.5°C 碳預算剩不到四年！COP31 破局後 80 國推電氣化、FCC 免環評放行 SpaceX「100 萬顆太空 AI 資料中心」惹議",
+        metric: "2026 化石 CO2 降 0.4% 至 382 億噸，總 CO2 升至 433 億噸；1.5°C 剩餘預算僅 1,500 億噸（<4 年）；全球 3,000 GW 綠電儲能塞在電網；FCC 核准 SpaceX 100 萬顆太空資料中心免環評",
+        overviewBullet: "過去 24 小時全球氣候與能源治理發布多份里程碑數據與重大監管爭議：由艾克希特大學（University of Exeter）主導、ScienceDaily 於 12 月 13 日發布的《2026 全球碳預算》研究指出，受風光電／電動車擴張與伊朗衝突抑制石油消費（油品排碳估降 1.9%）帶動，2026 年全球化石燃料 CO2 排放預估微降 0.4% 至 382 億公噸（中國降 0.9%、美國降 1.3%、歐盟降 1.5%，印度逆勢增 4.4%）；然而受聖嬰乾旱推高東南亞泥炭火災與毀林影響，土地利用排碳反彈至 51 億噸，將全球總 CO2 排放推向 433 億噸新高、大氣濃度達 427.7 ppm，守住 1.5°C 的剩餘碳預算只剩不到四年。政策與市場端，美聯社／《洛杉磯時報》13 日揭露雖土耳其 COP31 破局，逾 80 國仍結盟推動 2035 年電氣化佔比升至 35%，且再生能源發電首度超越煤炭（34% vs. 33%），惟全球仍有 3,000 GW 綠能與儲能專案受阻電網瓶頸。而在美中 AI 能源外溢端，《衛報》13 日重砲揭發美國 FCC 以「太空非美國領土」為由跳過 NEPA 環境審查，火速核准 SpaceX 總計高達 100 萬顆的「Starmind」軌道 AI 資料中心計畫，引發大氣與臭氧層破壞的強烈科學警報。",
+        lead: "12 月 13 日集中釋出的多項研究與監管真相，點破了 2026 年底能源轉型最弔詭的悖論：人類靠太陽能與風電平價化、加上中東戰事帶來的油價壓力，終於讓化石燃料排碳出現微幅鬆動；但另一方面，電網輸配基礎設施嚴重落後讓 3,000 GW 潔淨電力無法上網，科技巨頭甚至企圖把高耗能 AI 資料中心發射到近地軌道並規避地球環境審查，同時森林砍伐與聖嬰火災正迅速吃光地球最後不到四年的 1.5°C 碳預算。",
+        keyFacts: [
+          "《2026 全球碳預算（Global Carbon Budget 2026）》12 月 13 日透過 ScienceDaily 發布重點警示：由艾克希特大學 Pierre Friedlingstein 教授領銜逾 90 國 140 位科學家估算，2026 年全球化石燃料 CO2 排放量預估微幅下降 0.4% 至 382 億公噸（GtCO2），其中石油排碳估降 1.9%（主要反映伊朗戰事高油價與中東航運中斷抑制需求）、天然氣降 0.3%，但煤炭仍增 0.6%。國別表現分化顯著：中國碳排預估降 0.9%（仍佔全球化石排碳 32%，但也貢獻全球半數由綠能與電動車減少的排碳）、美國降 1.3%、歐盟降 1.5%、日本降 1.0%，而印度逆勢大增 4.4%（高於過去十年年均 +3.5%）（ScienceDaily、Global Carbon Budget、Carbon Brief）。",
+          "總排碳創新高與「不到四年」碳預算警鐘：儘管化石排碳略降，受強烈聖嬰現象加劇東南亞乾旱、人為森林退化與泥炭火災影響，土地利用變化排碳反彈至 51 億公噸，令 2026 年全球總 CO2 排放由去年的 428 億公噸升至 433 億公噸（大氣 CO2 濃度達 427.7 ppm、較工業化前高出 54%）；科學家估算控制升溫 1.5°C 的剩餘碳預算僅餘 1,500 億公噸——以目前速度不到四年便會耗盡，且新型碳移除技術（CDR）目前每年清除量尚抵不上人類不到 30 分鐘的化石燃料排放（ScienceDaily）。",
+          "COP31 破局無阻清潔經濟、但 3,000 GW 卡在電網：美聯社與《洛杉磯時報》12 月 13 日報導指出，儘管上月在土耳其安塔利亞舉行的聯合國 COP31 氣候峰會因化石燃料退場條款撕裂破局，約 80 國仍在會外推進「電氣化承諾」，目標將電力在全球終端能源消費比重從目前的約 21% 推升至 2035 年的 35%。Ember 與 IRENA 統計顯示，再生能源去年已在一世紀以來首度發電超越煤炭（近 34% 對 33%），且今年風光電預計避免高達 46 億公噸碳排；在燃料地緣風險驅動下，菲律賓今年 Q1 自中國進口太陽能板年增三倍躍居全球第二大買家，泰國屋頂光電預約滿至明年二月，但 IEA 揭露全球仍有高達 3,000 GW 進階開發中的再生能源與儲能案場正苦等電網併網許可（LA Times / AP）。",
+          "SpaceX 百萬顆「太空資料中心」免環評惹怒學界：《衛報》12 月 13 日深入調查指出，面對美國本土對大型資料中心的反對浪潮，川普政府聯邦通訊委員會（FCC）近期正式核准 SpaceX 建置高達 100 萬顆太陽能 AI 資料中心衛星的「Starmind」15 年頻譜與星座許可（貝佐斯 Blue Origin 亦正申請類似授權），並以「太空活動不在美國領土內」為由駁回美國天文學會（AAS）等三項公眾請願，全面免除《國家環境政策法（NEPA）》環境影響評估。研究人員警告（包括公共僱員環境責任組織 PEER 準備提告），現行在軌活躍衛星僅約 1.5 萬顆，百萬級衛星發射產生的黑碳、NOx 氮氧化物及退役重返大氣層釋放的稀有金屬與汞，恐污染保護地球降溫與臭氧層的平流層硫酸鹽氣膠（NOAA 2023 年觀測已發現異常金屬殘留，但相關高空研究遭川普政府喊停）（The Guardian）。",
+          "油價在荷姆茲地緣震盪中尋求底部支撐：上週五剛因美俄烏節慶停火預期與美眾院通過伊朗限戰決議而大跌 6%（ICE 布蘭特收 $84.77 美元、WTI 收 $77.20 美元）的國際油市，週日遭逢伊朗 IRGC 宣稱 5 艘油輪在荷姆茲海峽觸雷起火、隨即又遭美軍 CENTCOM 駁斥為假訊息的劇烈消息面拉鋸，週一（12/14）亞盤早段 WTI 原油維持平盤偏強整理於約 $77.01 美元附近（Times of Israel、Seeking Alpha）。"
+        ],
+        perspectives: {
+          industry: "Global Carbon Budget 證實風光電與電動車已足以吸收全球新增能源需求的約三分之二（至 2028 年估抵銷 64%–79%），但在發電成本下降後，真正扼住潔淨能源商轉咽喉的是高達 3,000 GW 的電網併網塞車與變壓器瓶頸；而科技廠把算力搬上軌道雖想繞開陸地電網與環評，卻將把衛星製造與火箭發射成本及太空碎片責任極大化。",
+          policy: "COP31 整體談判雖告失敗，卻意外催生「80 國電氣化小多邊聯盟」與東南亞靠中製光電自保的能源安全務實主義；反觀美國 FCC 以「太空非美國領土」規避 NEPA 環評放行 100 萬顆衛星，勢必在 2027 年國會政黨輪替與國際太空法界引爆激烈管轄權訴訟。",
+          market: "2026 年化石燃料排碳微降 0.4% 主要源自高油價與戰爭衝擊帶來的被動節油（-1.9%），並非不可逆的結構達峰——這意味一旦中東航運恢復或油價跌破 $70 美元，傳統燃料需求仍可能短線反彈；長線資本仍將聚焦於跨國輸電網升級、長時儲能與避免毀林的高品質碳權資產。"
+        },
+        longTermImpact: "2026 年底的氣候與能源轉折揭示了「地球物理時鐘」與「科技空間外溢」的雙重臨界點：在 1.5°C 剩餘碳預算只剩不到四年、且森林大火不斷抵銷清潔電力減碳成果的壓力下，單靠能源端汰舊已不足以穩住氣候系統；而人類若為了逃避陸地電力限制與民眾抗爭，就把百萬級 AI 算力無監管地送入大氣高層與太空軌道，反而可能替平流層與全球臭氧保護傘埋下下一場難以逆轉的環境災難。",
+        sources: [
+          { name: "ScienceDaily / University of Exeter — Global Fossil Fuel Emissions Fall 0.4% in 2026, But Total CO2 Hits 43.3Bt (12/13)", url: "https://www.sciencedaily.com/releases/2026/12/261208005303.htm" },
+          { name: "Global Carbon Budget — Fossil CO2 Emissions Decrease in 2026 (Report)", url: "https://globalcarbonbudget.org/fossil-co2-emissions-decrease-in-2026/" },
+          { name: "Carbon Brief — Analysis: Fossil-Fuel CO2 Set to Dip as Iran Conflict Hits Oil Use", url: "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use" },
+          { name: "LA Times / AP — Renewable Energy Grows Globally Despite COP31 Collapse; 3,000 GW Grid Backlog (12/13)", url: "https://www.latimes.com/environment/story/2026-12-13/renewable-energy-is-still-growing-globally-despite-collapse-of-u-n-climate-talks" },
+          { name: "The Guardian — Plan for 1M SpaceX Datacenters in Space Approved Without Environmental Review (12/13)", url: "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say" },
+          { name: "The Times of Israel — Iran Claims 5 Tankers Hit Mines in Strait of Hormuz, US Denies (12/13)", url: "https://www.timesofisrael.com/liveblog_entry/iran-claims-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-13",
     weekday: "週日",
     window: "2026/12/12 08:00 – 12/13 08:00 (UTC+8)",
