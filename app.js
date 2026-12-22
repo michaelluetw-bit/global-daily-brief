@@ -17,19 +17,46 @@
     xlarge: "特大"
   };
 
+  const MORNING_SECTION_META = {
+    all: "全部區塊",
+    news: "重點新聞",
+    social: "社群熱門",
+    ai: "AI 重大動態",
+    longform: "長文推薦",
+    deepdive: "深度解析"
+  };
+
   const editions = Array.isArray(window.GLOBAL_BRIEF_EDITIONS)
     ? window.GLOBAL_BRIEF_EDITIONS
     : [];
+  const morningEditions = Array.isArray(window.MORNING_BRIEF_EDITIONS)
+    ? window.MORNING_BRIEF_EDITIONS
+    : [];
+
+  function getInitialMode() {
+    try {
+      const param = new URLSearchParams(window.location.search).get("mode");
+      if (param === "morning" || param === "deep") return param;
+      const saved = localStorage.getItem("brief-mode");
+      if (saved === "morning" || saved === "deep") return saved;
+    } catch {}
+    return morningEditions.length > 0 ? "morning" : "deep";
+  }
 
   const state = {
+    mode: getInitialMode(),
     editionIndex: 0,
+    morningIndex: 0,
     domain: "all",
+    morningSection: "all",
     query: ""
   };
 
   const el = {
     themeToggleBtn: document.getElementById("themeToggleBtn"),
     fontButtons: Array.from(document.querySelectorAll(".font-btn")),
+    modeButtons: Array.from(document.querySelectorAll(".mode-tab")),
+    sectionJump: document.getElementById("sectionJump"),
     editionMeta: document.getElementById("editionMeta"),
     editionTabs: document.getElementById("editionTabs"),
     searchInput: document.getElementById("searchInput"),
@@ -312,12 +339,69 @@
     });
   }
 
+  function renderSectionJump() {
+    if (!el.sectionJump) return;
+    if (state.mode === "morning") {
+      if (morningEditions.length === 0) {
+        el.sectionJump.hidden = true;
+        return;
+      }
+      el.sectionJump.hidden = false;
+      el.sectionJump.innerHTML = `
+        <a href="#sec-m-metrics">關鍵指標</a>
+        <a href="#sec-m-news">重點新聞</a>
+        <a href="#sec-m-social">社群熱門</a>
+        <a href="#sec-m-ai">AI 重大動態</a>
+        <a href="#sec-m-longform">長文推薦</a>
+        <a href="#sec-m-deepdive">深度解析</a>
+      `;
+      return;
+    }
+    el.sectionJump.hidden = false;
+    el.sectionJump.innerHTML = `
+      <a href="#sec-headlines">一、焦點新聞</a>
+      <a href="#sec-overview">二、重點概覽</a>
+      <a href="#sec-deepdive">三、深度分析</a>
+    `;
+  }
+
+  function applyMode(mode, persist = true, notify = false) {
+    state.mode = mode === "morning" ? "morning" : "deep";
+    for (const btn of el.modeButtons) {
+      btn.setAttribute("aria-selected", String(btn.dataset.mode === state.mode));
+    }
+    if (persist) {
+      try {
+        localStorage.setItem("brief-mode", state.mode);
+      } catch {}
+    }
+    renderSectionJump();
+    renderEditionTabs(false);
+    renderDomainFilters();
+    renderCurrentView();
+    if (notify) {
+      announce(state.mode === "morning" ? "已切換至晨間新聞（08:00）" : "已切換至深度日報");
+    }
+  }
+
+  function initModeSwitcher() {
+    for (const btn of el.modeButtons) {
+      btn.addEventListener("click", () => applyMode(btn.dataset.mode, true, true));
+    }
+    applyMode(state.mode, false, false);
+  }
+
   function selectEdition(idx, moveFocus = false) {
-    if (idx < 0 || idx >= editions.length) return;
-    state.editionIndex = idx;
+    const list = state.mode === "morning" ? morningEditions : editions;
+    if (idx < 0 || idx >= list.length) return;
+    if (state.mode === "morning") {
+      state.morningIndex = idx;
+    } else {
+      state.editionIndex = idx;
+    }
     renderEditionTabs(moveFocus);
     renderDomainFilters();
-    renderEdition();
+    renderCurrentView();
     const activeTab = el.editionTabs.querySelector('[aria-selected="true"]');
     if (activeTab) {
       activeTab.scrollIntoView({ block: "nearest", inline: "nearest" });
@@ -325,30 +409,35 @@
   }
 
   function renderEditionTabs(moveFocus = false) {
+    const list = state.mode === "morning" ? morningEditions : editions;
+    const activeIdx = state.mode === "morning" ? state.morningIndex : state.editionIndex;
     const fragment = document.createDocumentFragment();
-    editions.forEach((ed, idx) => {
-      const isSelected = idx === state.editionIndex;
+    list.forEach((ed, idx) => {
+      const isSelected = idx === activeIdx;
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "edition-tab";
       btn.role = "tab";
       btn.tabIndex = isSelected ? 0 : -1;
       btn.setAttribute("aria-selected", String(isSelected));
-      btn.textContent = `${ed.date} ${ed.weekday}`;
+      btn.textContent =
+        state.mode === "morning"
+          ? ed.shortLabel || ed.date
+          : `${ed.date} ${ed.weekday}`;
       btn.addEventListener("click", () => selectEdition(idx, false));
       btn.addEventListener("keydown", (e) => {
         if (e.key === "ArrowRight") {
           e.preventDefault();
-          selectEdition((idx + 1) % editions.length, true);
+          selectEdition((idx + 1) % list.length, true);
         } else if (e.key === "ArrowLeft") {
           e.preventDefault();
-          selectEdition((idx - 1 + editions.length) % editions.length, true);
+          selectEdition((idx - 1 + list.length) % list.length, true);
         } else if (e.key === "Home") {
           e.preventDefault();
           selectEdition(0, true);
         } else if (e.key === "End") {
           e.preventDefault();
-          selectEdition(editions.length - 1, true);
+          selectEdition(list.length - 1, true);
         }
       });
       fragment.appendChild(btn);
@@ -362,6 +451,46 @@
   }
 
   function renderDomainFilters() {
+    const fragment = document.createDocumentFragment();
+    if (state.mode === "morning") {
+      const ed = morningEditions[state.morningIndex];
+      if (!ed) {
+        el.domainFilters.replaceChildren();
+        return;
+      }
+      const counts = {
+        all:
+          (ed.leadNews ? 1 : 0) +
+          (ed.sideNews?.length || 0) +
+          (ed.social?.length || 0) +
+          (ed.ai?.length || 0) +
+          (ed.longform?.length || 0) +
+          (ed.deepdive?.length || 0),
+        news: (ed.leadNews ? 1 : 0) + (ed.sideNews?.length || 0),
+        social: ed.social?.length || 0,
+        ai: ed.ai?.length || 0,
+        longform: ed.longform?.length || 0,
+        deepdive: ed.deepdive?.length || 0
+      };
+      Object.entries(MORNING_SECTION_META).forEach(([key, label]) => {
+        const count = counts[key] || 0;
+        if (key !== "all" && count === 0) return;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chip-btn";
+        btn.setAttribute("aria-pressed", String(state.morningSection === key));
+        btn.textContent = `${label} (${count})`;
+        btn.addEventListener("click", () => {
+          state.morningSection = key;
+          renderDomainFilters();
+          renderCurrentView();
+        });
+        fragment.appendChild(btn);
+      });
+      el.domainFilters.replaceChildren(fragment);
+      return;
+    }
+
     const ed = editions[state.editionIndex];
     const counts = { all: ed ? ed.stories.length : 0 };
     if (ed) {
@@ -370,7 +499,6 @@
       }
     }
 
-    const fragment = document.createDocumentFragment();
     Object.entries(DOMAIN_META).forEach(([key, meta]) => {
       const count = counts[key] || 0;
       if (key !== "all" && count === 0) return;
@@ -382,7 +510,7 @@
       btn.addEventListener("click", () => {
         state.domain = key;
         renderDomainFilters();
-        renderEdition();
+        renderCurrentView();
       });
       fragment.appendChild(btn);
     });
@@ -569,18 +697,266 @@
     `;
   }
 
+  function matchesMorningQuery(item) {
+    if (!state.query) return true;
+    const q = state.query.toLowerCase();
+    const parts = [
+      item?.tag,
+      item?.platform,
+      item?.source,
+      item?.shortTitle,
+      item?.title,
+      item?.subtitle,
+      item?.body,
+      item?.summary,
+      item?.value,
+      item?.background,
+      item?.response,
+      item?.impact,
+      ...(Array.isArray(item?.stats)
+        ? item.stats.map((st) =>
+            typeof st === "string" ? st : `${st?.label ?? ""} ${st?.val ?? ""}`
+          )
+        : []),
+      ...(Array.isArray(item?.sources) ? item.sources.map((s) => s?.name) : [])
+    ];
+    return parts.filter(Boolean).join(" ").toLowerCase().includes(q);
+  }
+
+  function renderSourcePills(sources) {
+    if (!Array.isArray(sources) || sources.length === 0) return "";
+    const pills = sources
+      .map(
+        (src) =>
+          `<a class="source-pill" href="${escapeHtml(safeUrl(src.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name)} ↗</a>`
+      )
+      .join("");
+    return `<div class="sources-row"><span class="sources-label">來源：</span>${pills}</div>`;
+  }
+
+  function renderMorningCard(item) {
+    const tag = item.tag || item.platform || item.source || "";
+    const bodyText = item.body || item.summary || item.value || "";
+    return `
+      <article class="morning-card">
+        ${tag ? `<span class="morning-tag">${escapeHtml(tag)}</span>` : ""}
+        <h3>${formatInlineText(item.title)}</h3>
+        <div class="morning-card-body">${renderParagraphs(bodyText, "prose-p", 130)}</div>
+        ${renderSourcePills(item.sources)}
+      </article>
+    `;
+  }
+
+  function renderMorningEdition() {
+    if (morningEditions.length === 0) {
+      el.editionMeta.textContent = "目前尚未收錄晨間新聞期數";
+      el.emptyState.hidden = true;
+      el.editionContent.innerHTML = `
+        <section class="morning-empty-card">
+          <h2>晨間新聞（08:00）頻道已就緒</h2>
+          <p>每天上午 08:00 排程完成後，系統會自動將當日國際頭條、社群熱門、AI 重大動態、深度長文與 3 篇深析寫入此分頁並自動部署上線。</p>
+        </section>
+      `;
+      return;
+    }
+
+    const ed = morningEditions[state.morningIndex];
+    el.editionMeta.textContent = `共 ${morningEditions.length} 期 · ${ed.fullDate || ed.date}`;
+
+    const showSection = (key) =>
+      state.morningSection === "all" || state.morningSection === key;
+
+    const leadMatches = ed.leadNews && showSection("news") && matchesMorningQuery(ed.leadNews);
+    const sideItems = showSection("news") ? (ed.sideNews || []).filter(matchesMorningQuery) : [];
+    const socialItems = showSection("social") ? (ed.social || []).filter(matchesMorningQuery) : [];
+    const aiItems = showSection("ai") ? (ed.ai || []).filter(matchesMorningQuery) : [];
+    const longformItems = showSection("longform") ? (ed.longform || []).filter(matchesMorningQuery) : [];
+    const deepdiveItems = showSection("deepdive") ? (ed.deepdive || []).filter(matchesMorningQuery) : [];
+
+    const totalVisible =
+      (leadMatches ? 1 : 0) +
+      sideItems.length +
+      socialItems.length +
+      aiItems.length +
+      longformItems.length +
+      deepdiveItems.length;
+
+    if (totalVisible === 0) {
+      el.editionContent.replaceChildren();
+      el.emptyState.hidden = false;
+      announce("找不到符合條件的晨間新聞");
+      return;
+    }
+    el.emptyState.hidden = true;
+
+    const metricsHtml = Array.isArray(ed.metrics) && ed.metrics.length > 0 && !state.query && state.morningSection === "all"
+      ? `
+        <section id="sec-m-metrics" class="brief-section">
+          <h2 class="section-title">今日關鍵指標 <small>4 個核心數字速覽</small></h2>
+          <div class="kpi-grid">
+            ${ed.metrics
+              .map(
+                (m) => `
+                  <div class="kpi-card kpi-tone-${escapeHtml(m.tone || "blue")}">
+                    <span class="kpi-label">${escapeHtml(m.label)}</span>
+                    <strong class="kpi-val">${escapeHtml(m.val)}</strong>
+                    <span class="kpi-note">${escapeHtml(m.note)}</span>
+                  </div>
+                `
+              )
+              .join("")}
+          </div>
+        </section>
+      `
+      : "";
+
+    let newsHtml = "";
+    if (leadMatches || sideItems.length > 0) {
+      const leadHtml = leadMatches
+        ? `
+          <div class="morning-lead-card">
+            ${ed.leadNews.tag ? `<span class="morning-tag">${escapeHtml(ed.leadNews.tag)}</span>` : ""}
+            <h3>${formatInlineText(ed.leadNews.title)}</h3>
+            <div class="story-lead">${renderParagraphs(ed.leadNews.body, "prose-p", 135)}</div>
+            ${
+              Array.isArray(ed.leadNews.stats) && ed.leadNews.stats.length > 0
+                ? `<div class="lead-stats-grid">${ed.leadNews.stats
+                    .map((st) => {
+                      const text =
+                        typeof st === "string"
+                          ? st
+                          : `${st.label ? `${st.label}：` : ""}${st.val ?? ""}`;
+                      return `<div class="lead-stat-chip">${formatInlineText(text)}</div>`;
+                    })
+                    .join("")}</div>`
+                : ""
+            }
+            ${renderSourcePills(ed.leadNews.sources)}
+          </div>
+        `
+        : "";
+      const sideHtml = sideItems.length > 0
+        ? `<div class="morning-grid">${sideItems.map(renderMorningCard).join("")}</div>`
+        : "";
+      newsHtml = `
+        <section id="sec-m-news" class="brief-section">
+          <h2 class="section-title">一、重點新聞 <small>國際與區域焦點頭條</small></h2>
+          ${leadHtml}
+          ${sideHtml}
+        </section>
+      `;
+    }
+
+    const socialHtml = socialItems.length > 0
+      ? `
+        <section id="sec-m-social" class="brief-section">
+          <h2 class="section-title">二、社群熱門 <small>X / Reddit / PTT / Threads 話題焦點</small></h2>
+          <div class="morning-grid">${socialItems.map(renderMorningCard).join("")}</div>
+        </section>
+      `
+      : "";
+
+    const aiHtml = aiItems.length > 0
+      ? `
+        <section id="sec-m-ai" class="brief-section">
+          <h2 class="section-title">三、AI 重大動態 <small>模型發布・技術突破・產業趨勢</small></h2>
+          <div class="morning-grid">${aiItems.map(renderMorningCard).join("")}</div>
+        </section>
+      `
+      : "";
+
+    const longformHtml = longformItems.length > 0
+      ? `
+        <section id="sec-m-longform" class="brief-section">
+          <h2 class="section-title">四、精選長文推薦 <small>深度專題與必讀好文</small></h2>
+          <div class="morning-grid">${longformItems.map(renderMorningCard).join("")}</div>
+        </section>
+      `
+      : "";
+
+    const deepdiveHtml = deepdiveItems.length > 0
+      ? `
+        <section id="sec-m-deepdive" class="brief-section">
+          <h2 class="section-title">五、重點議題深度解析 <small>事件背景 × 官方回應 × 深層影響</small></h2>
+          <div class="story-list">
+            ${deepdiveItems
+              .map(
+                (d, idx) => `
+                  <section class="story-card">
+                    <div class="story-header">
+                      <span class="morning-tag">焦點 ${idx + 1}${d.shortTitle ? ` · ${escapeHtml(d.shortTitle)}` : ""}</span>
+                    </div>
+                    <h3>${formatInlineText(d.title)}</h3>
+                    ${d.subtitle ? `<p class="deepdive-subtitle">${formatInlineText(d.subtitle)}</p>` : ""}
+                    <div class="perspectives-grid">
+                      <div class="perspective-box">
+                        <span class="perspective-label">事件背景</span>
+                        ${renderParagraphs(d.background, "prose-p", 130)}
+                      </div>
+                      ${
+                        d.response
+                          ? `
+                            <div class="perspective-box">
+                              <span class="perspective-label">官方與各方回應</span>
+                              ${renderParagraphs(d.response, "prose-p", 130)}
+                            </div>
+                          `
+                          : ""
+                      }
+                    </div>
+                    <div class="story-block" style="margin-top: 1rem; margin-bottom: 0;">
+                      <h4>深層影響分析</h4>
+                      <div class="impact-box">${renderParagraphs(d.impact, "prose-p", 130)}</div>
+                    </div>
+                  </section>
+                `
+              )
+              .join("")}
+          </div>
+        </section>
+      `
+      : "";
+
+    el.editionContent.innerHTML = `
+      <section class="edition-hero">
+        <div class="hero-kicker">
+          <span>${escapeHtml(ed.fullDate || ed.date)}</span>
+          <span>·</span>
+          <span>每日 08:00 晨間新聞摘要</span>
+          <span>·</span>
+          <span>顯示 ${totalVisible} 則內容</span>
+        </div>
+        <h2>${formatInlineText(ed.leadNews?.title || ed.fullDate || ed.date)}</h2>
+      </section>
+      ${metricsHtml}
+      ${newsHtml}
+      ${socialHtml}
+      ${aiHtml}
+      ${longformHtml}
+      ${deepdiveHtml}
+    `;
+  }
+
+  function renderCurrentView() {
+    if (state.mode === "morning") {
+      renderMorningEdition();
+    } else {
+      renderEdition();
+    }
+  }
+
   function initSearch() {
     el.searchInput.addEventListener("input", () => {
       state.query = el.searchInput.value.trim();
       el.clearSearchBtn.hidden = state.query.length === 0;
-      renderEdition();
+      renderCurrentView();
     });
 
     el.clearSearchBtn.addEventListener("click", () => {
       el.searchInput.value = "";
       state.query = "";
       el.clearSearchBtn.hidden = true;
-      renderEdition();
+      renderCurrentView();
       el.searchInput.focus();
     });
 
@@ -588,16 +964,15 @@
       el.searchInput.value = "";
       state.query = "";
       state.domain = "all";
+      state.morningSection = "all";
       el.clearSearchBtn.hidden = true;
       renderDomainFilters();
-      renderEdition();
+      renderCurrentView();
     });
   }
 
   initFontScaleControls();
   initThemeToggle();
   initSearch();
-  renderEditionTabs();
-  renderDomainFilters();
-  renderEdition();
+  initModeSwitcher();
 })();

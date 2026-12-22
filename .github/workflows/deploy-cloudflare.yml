@@ -29,6 +29,9 @@ jobs:
       - name: Validate editions data
         run: node scripts/validate-editions.mjs
 
+      - name: Validate morning briefs data
+        run: node scripts/validate-morning.mjs
+
       - name: Prepare static site directory
         run: |
           rm -rf dist
