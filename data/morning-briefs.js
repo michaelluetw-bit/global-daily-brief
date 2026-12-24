@@ -1,6 +1,250 @@
 // 每日 08:00 晨間新聞與熱門話題摘要資料檔（最新一期在最上方）
 window.MORNING_BRIEF_EDITIONS = [
   {
+    "date": "2026-12-24",
+    "shortLabel": "12/24 (四)",
+    "fullDate": "2026 年 12 月 24 日 · 星期四",
+    "metrics": [
+      {
+        "label": "美中貿易休戰延長至",
+        "val": "2027/07/10",
+        "note": "貝森特宣布再延 6 個月，暫免關稅戰",
+        "tone": "teal"
+      },
+      {
+        "label": "台股 12/23 單日重挫",
+        "val": "-1,396.36 點",
+        "note": "收 37,271.13 點，財委會初審國安基金增至 1 兆",
+        "tone": "red"
+      },
+      {
+        "label": "美 11 月核心 PCE 年增",
+        "val": "3.4%",
+        "note": "高於預期創近年高，但費半仍強彈",
+        "tone": "amber"
+      },
+      {
+        "label": "日本 2027 預算案",
+        "val": "151.7 兆日圓",
+        "note": "歷史新高，納消費稅調降與國防支出",
+        "tone": "blue"
+      }
+    ],
+    "leadNews": {
+      "id": "us-china-truce-extension-rare-earth",
+      "tag": "頭條焦點 · 美中貿易與關鍵礦產",
+      "title": "美中同意貿易休戰再延半年至 2027/07/10！但北京傳擬擴大稀土出口管制反制晶片法案",
+      "body": "美國財政部長貝森特（Scott Bessent）12 月 23 日宣布，美中雙方已同意將原訂 2027 年 1 月 10 日到期的釜山貿易休戰協議延長 6 個月至 2027 年 7 月 10 日，維持較低關稅稅率。然而路透同日引述消息人士披露，為反制美國國會通過更嚴格的 AI 晶片出口管制法案，北京同步評估擴大稀土出口管制、甚至不排除全面禁止出口，並可能將含有中國稀土材料的海外製晶片設備納入許可範圍（中國占全球精煉稀土磁鐵產量約 91%）。",
+      "stats": [
+        "休戰期限：延長 6 個月至 2027/07/10",
+        "稀土籌碼：中國掌控全球 91% 精煉磁鐵產量",
+        "市場反應：休戰利多壓過 PCE 爆表，輝達領漲費半"
+      ],
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+        },
+        {
+          "name": "聯合新聞網",
+          "url": "https://udn.com/news/story/6809/9959289"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+        },
+        {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
+        }
+      ]
+    },
+    "sideNews": [
+      {
+        "tag": "台灣財經",
+        "title": "台股 12/23 重挫 1,396 點失守 3 萬 8；立院財委會初審通過國安基金擴編至 1 兆元",
+        "body": "受晶片出口管制法案與輝達降評拖累，台股 23 日暴跌 1,396.36 點收在 37,271.13 點。立法院財政委員會同日初審通過《國安基金條例》修正草案，將可運用資金上限由新台幣 5,000 億元倍增至 1 兆元，並附帶決議要求審慎評估進場時機、保留重大金融危機因應量能。隨美中延長休戰激勵美股輝達領漲費半，市場關注今日台股能否迎來聖誕假期前反彈。",
+        "sources": [
+          {
+            "name": "銘報",
+            "url": "https://mknews.com.tw/2026/12/1060457/"
+          },
+          {
+            "name": "經濟日報",
+            "url": "https://money.udn.com/money/story/5607/9959341?from=edn_newest_index"
+          }
+        ]
+      },
+      {
+        "tag": "俄烏與日本",
+        "title": "SpaceX 證實曾對烏克蘭星鏈限速 80 英里；日本公布 151.7 兆日圓史上最高預算案",
+        "body": "SpaceX 發布聲明證實，為防止星鏈網路遭用於未經授權的攻擊性無人機任務，曾對烏克蘭漫遊帳戶實施時速 80 英里限制（目前已為保護平民解除，但俄軍占領區仍維持限制），同時強調美軍掌控的 Starshield 專網未受影響。亞洲方面，日本首相高市早苗宣布 2027 年度中央政府總預算案達 151.7 兆日圓創新高（較 2026 年度 122 兆大增），納入消費稅調降與國防支出。",
+        "sources": [
+          {
+            "name": "Courthouse News",
+            "url": "https://www.courthousenews.com/spacex-confirms-its-limiting-starlink-starshield-in-ukraine/"
+          },
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/"
+          },
+          {
+            "name": "Kingtop 國際重點新聞",
+            "url": "https://www.kingtop.com.tw/detail.php?type=lastest&id=57038"
+          }
+        ]
+      }
+    ],
+    "social": [
+      {
+        "platform": "X / Reddit / 全球影壇",
+        "title": "奧斯卡傳奇克林伊斯威特（Clint Eastwood）辭世，享耆壽 96 歲！全球影迷悼念",
+        "body": "好萊塢傳奇演員與導演克林伊斯威特 22 日於加州卡梅爾牧場平靜離世，享壽 96 歲。橫跨逾八十年的影壇生涯中，他曾憑《殺無赦》與《登峰造擊》兩度奪下奧斯卡最佳影片與最佳導演，消息曝光後迅速洗版 X、Reddit 與全球各大媒體。",
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
+          },
+          {
+            "name": "TMZ",
+            "url": "https://www.tmz.com/2026/12/22/clint-eastwood-dead/"
+          }
+        ]
+      },
+      {
+        "platform": "PTT 股板 / 投資社群",
+        "title": "兩天跌掉 2,249 點後美中突宣布延長休戰！股民熱議國安基金 2000 年護盤舊帳",
+        "body": "台股 22、23 日合計狂瀉近 2,250 點引發投資人恐慌，但今晨美中延長貿易休戰半年消息一出，台指期與費半強勢回神；另因立委質詢國安基金首次護盤是否虧損 9 成，財政部晚間緊急澄清「前三次任務合計淨獲利 186 億元」，意外成為政經社群熱門話題。",
+        "sources": [
+          {
+            "name": "經濟日報",
+            "url": "https://money.udn.com/money/story/7307/9958774"
+          },
+          {
+            "name": "CMoney",
+            "url": "https://cmnews.com.tw/article/cmoneyairesearcher-e8e984c7-ff24-11f1-953f-3f5aa877659f"
+          }
+        ]
+      },
+      {
+        "platform": "X / 科技與腦機圈",
+        "title": "馬斯克宣布 Neuralink「盲視（Blindsight）」準備首次人體植入，只待 FDA 核准",
+        "body": "繼前一日星艦完成雙回收創舉後，馬斯克再拋重訊宣布旗下腦機介面公司 Neuralink 的視覺恢復裝置「Blindsight」已準備好展開首次人體植入，僅待美國食藥署（FDA）核准；同時 SpaceX 澄清烏克蘭星鏈限速始末，引發正反兩派激辯。",
+        "sources": [
+          {
+            "name": "ETtoday",
+            "url": "https://www.ettoday.net/news/20261224/3293909.htm"
+          },
+          {
+            "name": "群益期貨科技要聞",
+            "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/BreakingNewsArticle?ContentId=C26122300185"
+          }
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "tag": "AI 監管與安全",
+        "title": "Sam Altman 宣布 OpenAI 主動放緩能力提升！呼籲設聯邦機構制定統一 AI 能力上限",
+        "body": "OpenAI 執行長 Sam Altman 發文直言，目前 AI 在部分重要領域已超越人類，屬於「緊迫時刻」，宣布 OpenAI 已主動大幅放緩模型能力提升速度並強化安全論證（自 12/22 起所有模型推理研究均須通過核准的安全論證），同時呼籲美國國會設立專門的聯邦監管機構，對開發前沿模型的少數企業設定統一能力上限與檢查權。",
+        "sources": [
+          {
+            "name": "InvestingLive",
+            "url": "https://investinglive.com/stocks/altman-says-openai-has-slowed-its-ai-progress-wants-us-agency-to-cap-how-smart-ai-gets/"
+          },
+          {
+            "name": "PANews / TradingView",
+            "url": "https://tw.tradingview.com/news/panews:7c9ed183eacdf:0/"
+          },
+          {
+            "name": "美南新聞",
+            "url": "https://scdaily.com/post/104209"
+          }
+        ]
+      },
+      {
+        "tag": "美中 AI 競局",
+        "title": "中國大模型 2027 邁向 10 兆參數，彭博指美中性能差距因晶片管制恐再度擴大",
+        "body": "《經濟日報》與彭博社指出，隨著美國收緊輝達先進晶片管制，中國 AI 企業雖加速轉用國產晶片並力拚明年邁向 10 兆參數規模，但海光信息董事長預估未來三至五年中國可用算力將「極度緊缺」。今年 9 月中美頂尖模型基準差距曾縮至約 3%，如今騰訊與阿里巴巴已雙雙預警旗艦模型訓練與雲業務增速可能放緩。",
+        "sources": [
+          {
+            "name": "經濟日報",
+            "url": "https://money.udn.com/money/story/5604/9958946"
+          },
+          {
+            "name": "聯合早報",
+            "url": "https://www.zaobao.com.sg/news/china/story20261223-10193913"
+          }
+        ]
+      },
+      {
+        "tag": "AI 資安攻防",
+        "title": "假期 AI 網攻潮升溫：美銀季度防禦支出增 2 億美元，澳洲 Woolworths 估損 11 億澳元",
+        "body": "Palo Alto Networks Unit 42 揭露攻擊者已結合開源框架與 DeepSeek／智譜 GLM 模型對 19 家機構發動 25 次自動化滲透。全球金融與零售機構全面戒備：美國銀行 CEO 透露季度 AI 網安支出增加 2 億美元，澳洲最大連鎖超市 Woolworths 本季估受網攻衝擊損失約 11 億澳元，香港證監會亦急發聖誕防駭警告。",
+        "sources": [
+          {
+            "name": "群益期貨科技要聞",
+            "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/BreakingNewsArticle?ContentId=C26122300185"
+          },
+          {
+            "name": "美南新聞",
+            "url": "https://scdaily.com/post/104209"
+          }
+        ]
+      }
+    ],
+    "longform": [
+      {
+        "source": "Unite.AI",
+        "title": "China Weighs Rare-Earth Retaliation Over US AI Chip Export Bill",
+        "body": "深度解析北京可能動用的兩張底牌——不僅包含 7 類受控稀土元件許可管制，更可能將含有中國稀土占比僅 0.1% 的海外製晶片設備納入管制；文章同時結合德勤（Deloitte）報告，剖析 AI 伺服器與 HBM 擠壓傳統 DRAM 產能下，全球記憶體短缺將一路延燒至 2028 年下半年的結構性風險。",
+        "sources": [
+          {
+            "name": "Unite.AI",
+            "url": "https://www.unite.ai/china-weighs-rare-earth-retaliation-over-us-ai-chip-export-bill/"
+          }
+        ]
+      },
+      {
+        "source": "The Guardian",
+        "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+        "body": "完整回顧克林伊斯威特從西部電視劇《Rawhide》、義大利西部片《無名客三部曲》、《緊急追捕令》到晚年轉型奧斯卡雙料名導與小鎮市長的八十年傳奇，是年末電影迷必讀的人物長文。",
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
+          }
+        ]
+      }
+    ],
+    "deepdive": [
+      {
+        "shortTitle": "美中休戰與稀土",
+        "title": "一邊延長貿易休戰半年，一邊醞釀稀土反制：美中「邊談邊打」新常態",
+        "subtitle": "關稅戰暫緩至 2027/07/10，科技與礦產供應鏈角力卻同步升溫",
+        "background": "原定 2027 年 1 月 10 日到期的美中釜山貿易休戰協議，在美國財長貝森特宣布延長 6 個月後暫解關稅戰燃眉之急；但同一時間，美國國會剛通過三合一晶片出口管制法案，促使北京研擬擴大稀土與相關設備管制。",
+        "response": "白宮尚未明確表態川普是否簽署晶片法案，選擇先敲定貿易休戰替市場降溫；北京雖暫未正式公布新稀土禁令，但消息人士透露中方已向歐洲晶片設備商發出警告，若配合美方限制損害中企利益恐面臨後果。",
+        "impact": "這意味著 2027 年上半年美中博弈進入「關稅休兵、關鍵資源與算力短兵相接」的雙軌結構。即使關稅暫緩提供市場喘息空間，只要 0.1% 中國稀土含量的海外設備規則一旦啟動，全球半導體設備與 HBM／DRAM 供應鏈都將面臨新一輪合規震盪。"
+      },
+      {
+        "shortTitle": "Altman 喊放緩",
+        "title": "OpenAI 主動放緩研發並籲設「AI 能力上限」：安全轉向還是法規護城河？",
+        "subtitle": "繼 Anthropic 呼籲緩衝期後，兩大前沿實驗室罕見同時談減速",
+        "background": "在 Anthropic 傳出內部預測 2027 年中將出現遞迴式自我改進（RSI）後隔天，OpenAI 執行長 Sam Altman 公開表態已主動放緩模型能力提升速度，要求所有推理研究通過安全論證，並提議設立聯邦監管機構控管前沿 AI 企業。",
+        "response": "Altman 強調聯邦法規應優先於各州零散立法，並建議設定隨人類能力調整的「AI 能力上限」；但新機構設立須經國會批准，而白宮至今仍傾向沿用既有法規架構監管，業界亦出現此舉可能墊高後進者門檻、形成監管護城河的質疑。",
+        "impact": "隨著 AI 輔助網攻（如 Unit 42 揭露案例）與失控事件頻傳，2027 年美國 AI 產業的競爭焦點將從單純「誰跑最快」加速轉向「聯邦統一許可證與安全論證（Safety Case）」制度化，中小與開源團隊的合規成本恐大幅攀升。"
+      },
+      {
+        "shortTitle": "台股與國安基金",
+        "title": "台股兩日急殺 2,250 點後迎轉機：國安基金擴編至 1 兆元的實戰意義",
+        "subtitle": "面對外部地緣震盪與高檔槓桿波動，政策護盤銀彈倍增",
+        "background": "在美國晶片管制法案與標普調降輝達信評雙重利空衝擊下，台股 22、23 日連續重挫，累計跌點達 2,249.56 點，指數退守 37,271 點。適逢立法院財委會審查國安基金條例修正案，朝野達成初審共識將可用資金規模從 5,000 億元倍增至 1 兆元。",
+        "response": "財政部一方面澄清前三次護盤合計淨獲利 186 億元以回應虧損質疑，一方面支持調高上限至 1 兆元；財委會並通過附帶決議，要求未來進場必須審慎評估金融危機程度，避免過早耗盡量能。",
+        "impact": "在台股市值規模數倍成長、且深度綁定全球 AI 資本支出的新結構下，擴編至 1 兆元主要是強化面對極端流動性危機時的心理嚇阻與承接能力；短線隨美中休戰延長帶動輝達反彈，聖誕連假前後成交量縮恐仍放大震盪，核心觀察點仍是川普對晶片法案的最終簽署動向。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "shortLabel": "12/23 (三)",
     "fullDate": "2026 年 12 月 23 日 · 星期三",
