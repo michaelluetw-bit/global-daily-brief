@@ -1,6 +1,294 @@
 // 每日 08:00 晨間新聞與熱門話題摘要資料檔（最新一期在最上方）
 window.MORNING_BRIEF_EDITIONS = [
   {
+    "date": "2026-12-26",
+    "shortLabel": "12/26 (六)",
+    "fullDate": "2026 年 12 月 26 日 · 星期六",
+    "metrics": [
+      {
+        "label": "芬蘭領空攔截",
+        "val": "俄 Kh-101 飛彈",
+        "note": "聖誕日證實 F/A-18 擊落，北歐波海首例",
+        "tone": "red"
+      },
+      {
+        "label": "日本 My Number 遭駭",
+        "val": "恐波及 30 萬人",
+        "note": "9,000 組國碼與 1.1 萬銀行帳號疑外洩",
+        "tone": "amber"
+      },
+      {
+        "label": "台灣 2026 GDP 預估",
+        "val": "上看 13.54%",
+        "note": "龔明鑫證實高科技訂單看到 2029 年",
+        "tone": "teal"
+      },
+      {
+        "label": "日經 225 聖誕日收盤",
+        "val": "60,245.04 點",
+        "note": "受美晶片法案拖累跌 0.61%，上證跌 0.72%",
+        "tone": "blue"
+      }
+    ],
+    "leadNews": {
+      "id": "finland-downs-russian-kh101-christmas-truce-frays",
+      "tag": "頭條焦點 · 歐洲安全與俄烏戰事",
+      "title": "芬蘭聖誕日證實 F/A-18 擊落侵犯領空的俄製 Kh-101 巡弋飛彈！晚間再傳俄軍機闖入，俄烏 48 小時聖誕停火在零星傷亡與互控中屆滿",
+      "body": "芬蘭總統史塔布（Alexander Stubb）與外交及安全政策部長級委員會於 12 月 25 日召開緊急會議後證實，芬蘭空軍兩天前（23 日）在中部皮赫蒂普達斯（Pihtipudas）附近攔截擊落的目標，「極可能」是一枚攜帶炸藥的俄羅斯空射 Kh-101 巡弋飛彈，當時正朝芬蘭一座彈藥庫方向飛行，成為烏克蘭戰爭爆發以來北歐與波羅的海地區首次擊落巡弋飛彈案例。芬蘭軍方指出，兩架 F/A-18 大黃蜂戰機在目標闖入領空約 35 分鐘後以美製 AIM-120 雷達導引飛彈將其擊落；同日晚間芬蘭防長再通報疑有俄羅斯軍機侵犯領空。芬蘭已召見俄國大使要求說明，北約秘書長呂特與歐盟執委會主席范德賴恩相繼聲援。另一方面，美方斡旋的首輪 48 小時俄烏聖誕停火於 25 日深夜屆滿：烏克蘭總統澤倫斯基表示前線多數地段平靜且未遭大規模空襲，但烏方警方通報頓內茨克州仍因俄軍無人機襲擊釀 2 死 6 傷、赫松亦有人受傷，俄方則反控烏軍違規 3,556 次；克宮發言人培斯科夫明確表示未收到延長連貫停火的具體提案，下兩輪 48 小時停火預定 12 月 31 日至 1 月 2 日與東正教聖誕節 1 月 6 日至 8 日登場。",
+      "stats": [
+        "攔截紀錄：俄烏戰爭爆發後北歐與波海首度擊落俄 Kh-101 巡弋飛彈",
+        "安全外溢：芬蘭聖誕夜再傳俄軍機疑闖領空，北約與歐盟緊急聲援",
+        "停火屆滿：首輪 48 小時停火結束，頓內茨克釀 2 死、俄方反控違規 3,556 次"
+      ],
+      "sources": [
+        {
+          "name": "Finnish Government",
+          "url": "https://valtioneuvosto.fi/en/-/president-and-ministerial-committee-on-foreign-and-security-policy-discuss-the-territorial-violation-on-23-december-2026"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/"
+        },
+        {
+          "name": "AP News",
+          "url": "https://apnews.com/article/finland-russia-missile-ukraine-nato-bb36b7a2ce3ce3b6762454b486165257"
+        },
+        {
+          "name": "The Global Ledger",
+          "url": "https://www.the-global-ledger.com/"
+        }
+      ]
+    },
+    "sideNews": [
+      {
+        "tag": "台灣外交、政局與經濟",
+        "title": "宏都拉斯完成與台復交評估送交總統、友台議員明年初訪台！全台 22 縣市正副議長出爐，龔明鑫估今年 GDP 上看 13.54%",
+        "body": "斷交近 3 年現重大轉機！宏都拉斯外長阿奎洛證實已完成與台灣恢復外交關係的政經評估並送交總統阿斯夫拉；國會議長贊布拉諾盛讚台灣是「友好國家」，直言 2023 年斷交轉向中國後南部白蝦對台出口暴跌 84%、95 座蝦場關閉且北京承諾融資未兌現，多數國會議員支持復交（128 席中有 106 人連署成立友台小組），代表團將於明年初訪台，我外交部發言人蕭光偉表示樂見並誠摯歡迎。內政方面，全台 22 縣市 25 日完成正副議長選舉，議長席次國民黨奪 14 席、民進黨 3 席、無黨籍 5 席，高雄議長康裕成創縣市合併後首例連任，台北議會藍白合助陳炳甫首輪拿下議長、副議長則在二輪由葉林傳勝出。經濟面，經濟部長龔明鑫 25 日專訪指出台灣今年 GDP 成長率上看 13.54%，部分高科技訂單已排到 2029 年且已有半導體廠洽詢 2030 年後用地；國安會秘書長吳釗燮則痛批北京在平安夜於台灣東部海域發動「特殊海上交通執法行動」是赤裸擴張主義。",
+        "sources": [
+          {
+            "name": "中央社（台宏關係）",
+            "url": "https://www.cna.com.tw/news/aipl/202612250167.aspx"
+          },
+          {
+            "name": "中央社（議長選舉）",
+            "url": "https://www.cna.com.tw/news/aipl/202612250199.aspx"
+          },
+          {
+            "name": "經濟日報",
+            "url": "https://money.udn.com/money/story/10869/9962590"
+          },
+          {
+            "name": "Taipei Times",
+            "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870062"
+          }
+        ]
+      },
+      {
+        "tag": "日本資安與全球政經",
+        "title": "日本 My Number 網站遭駭恐洩 30 萬人個資、內閣拍板 151.7 兆預算；北京反彈美威脅對古巴動武、美東耶誕暴風雪 23.9 萬戶停電",
+        "body": "日本數位廳 25 日坦承「Mynaportal」電子申請系統 19 日遭未授權存取並已緊急停擺，恐導致約 30 萬人個資外洩，包含 9,000 組個人編號（My Number）與 1.1 萬筆銀行帳號，預計明年 1 月才能重啟。同日日本內閣正式拍板 2027 年度 151.7 兆日圓創紀錄預算案（防衛費暴增 48.2% 至 13.4 兆日圓、新發債壓在 39.5 兆），並與美方拍板未來五年駐日美軍經費分攤提高逾半至 1.66 兆日圓（102.5 億美元）。股市方面，日經 225 指數 25 日受愛德萬測試與東京威力科創走弱拖累收跌 0.61% 至 60,245.04 點（成交量創全年最低），上證指數亦跌 0.72% 收 3,557.74 點。地緣與美國動態上，針對川普威脅「未來幾週決定是否對古巴採取軍事行動」，中國外交部 25 日要求美方立即停止武力威脅與封鎖，千里達及托巴哥則宣布降級與古巴外交關係；美國總統川普並簽署自明年 1 月 11 日起對進口無煙煤課徵 100% 關稅（日韓台歐設 15% 上限），而美東岸耶誕暴風雪導致約 23.9 萬戶停電、596 班航班取消。",
+        "sources": [
+          {
+            "name": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
+          },
+          {
+            "name": "Reuters / Yahoo Finance",
+            "url": "https://finance.yahoo.com/economy/policy/articles/japans-cabinet-approves-record-budget-001938899.html"
+          },
+          {
+            "name": "Reuters / Investing.com",
+            "url": "https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572"
+          }
+        ]
+      }
+    ],
+    "social": [
+      {
+        "platform": "Reddit / Hacker News",
+        "title": "Anthropic 申報專利與「軟體奇點」引爆千則激辯！Opus 5.6 揪出未公開核試、48GB 筆電 11 個月後追上前沿模型",
+        "body": "Reddit `r/singularity` 聖誕節最熱貼文聚焦「Anthropic 已遞交專利申請」（2,112 推、319 則留言），社群質疑前沿實驗室高喊安全監管實則構築專利與法規護城河；同板「Opus 5.6 從公開地震數據中揪出未曾被注意的核試」亦獲近千推，而 `r/LocalLLaMA` 則熱議 Tom's Hardware 分析指出前沿模型能力平均 11.2 個月就能下放到 48GB 筆電（1,413 推）。Hacker News 榜首則是 Claude Code 創作者 Boris Cherny 的長文《我們正進入軟體奇點》（923 分、1,360 則留言），引發工程師激辯 AI 是否真的已經「解決寫程式」。",
+        "sources": [
+          {
+            "name": "Reddit AI Trend Report",
+            "url": "https://raw.githubusercontent.com/liyedanpdx/reddit-ai-trends/main/reports/latest_report_en.md"
+          },
+          {
+            "name": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50999769"
+          },
+          {
+            "name": "Boris Cherny's Blog",
+            "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+          }
+        ]
+      },
+      {
+        "platform": "微博熱搜 / 中國科技圈",
+        "title": "字節跳動大模型「一號位」吳永輝辭職回矽谷衝進熱搜前十！15 歲少年做 CT 摔落身亡引爆醫療安全追責",
+        "body": "25 日微博熱搜榜首由「#卫健局介入15岁少年做CT摔落后身亡#」（熱度 116.6 萬）占據，引爆中國醫療檢查流程與防護問責討論，次為電競「#PEL补偿方案#」及家庭倫理話題「#你跟你老公也没血脉关系#」。科技界最受矚目的則是「#吴永辉将离开字节跳动#」衝上熱搜前十：財新網與南華早報 25 日證實，前 Google Fellow、字節跳動大模型團隊 Seed 核心負責人吳永輝已離職返回美國矽谷——距離執行長梁汝波 12 月 8 日親自接管 Seed 僅兩週多，報導並揭露 Seed 核心團隊過去一年已有近 70 名技術骨幹離職。",
+        "sources": [
+          {
+            "name": "財新網",
+            "url": "https://www.caixin.com/2026-12-25/102518865.html"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source"
+          },
+          {
+            "name": "微博熱搜歸檔 (12/25)",
+            "url": "https://getanydata.com/tools/hot-search/weibo/2026-12-25"
+          }
+        ]
+      },
+      {
+        "platform": "PTT 社群 / 日本 X 熱議",
+        "title": "PTT 洗版「宏都拉斯與台灣復交評估」與實況圈「茶爸 2 千萬包養風波」；日本 X 瘋傳個資外洩與電車編織爭議",
+        "body": "PTT 八卦板 25 日傍晚「宏都拉斯完成與台灣復交評估」新聞短短數小時湧入近 800 則留言，鄉民刷屏「白蝦回來樓」並熱議北京承諾跳票與地緣博弈；同日 BaseballXXXX 與 LoL 板則被 Twitch 大金主「茶爸」遭爆 8 年花 2,000 萬包養實況主（始於 17 歲）的懶人包洗版，連綽號同為「茶爸」的前戰棋選手實況主 GreenTea（喝綠茶）聖誕夜開台都無辜被刷滿朝聖推文。日本 X 社群 25 日最熱門推文除 NHK 報導 My Number 30 萬人個資疑雲（540 萬觀看）外，JR 東日本回應「電車內打毛線是否違規」竟衝出 850 萬次瀏覽居冠。",
+        "sources": [
+          {
+            "name": "ETtoday 新聞雲",
+            "url": "https://www.ettoday.net/news/20261225/3294825.htm"
+          },
+          {
+            "name": "PTT BaseballXXXX 討論串",
+            "url": "https://www.pttweb.cc/bbs/BaseballXXXX/M.1798169955.A.B6D"
+          },
+          {
+            "name": "NHK News (X)",
+            "url": "https://x.com/nhk_news/status/2136319777140613499"
+          },
+          {
+            "name": "xpaiming X 每日熱榜",
+            "url": "https://xpaiming.com/en/daily"
+          }
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "tag": "算力巨頭轉型與新架構",
+        "title": "黃仁勳宣告輝達將成「前沿 AI 模型公司」！4B 循環模型 Dory2.0 越級擊敗 35B 對手、晶片擬改「只租不賣」",
+        "body": "輝達執行長黃仁勳在重掌執行長職務後的首場《No Priors》專訪中正式宣告，輝達「將成為一家前沿 AI 模型公司」，並將旗下開源模型劃分為 Nemotron（語言）、Cosmos（物理 AI）、GR00T（人形機器人）、Alpamayo（自駕）與 BioNeMo（生醫）五大產品線——由輝達承擔昂貴預訓練，再交給 Mistral、Perplexity 與 Cognition 等夥伴後訓練特化；針對出口合規疑慮地區，輝達將改採保留所有權的「只租不賣」並配合終身監控，同時聘任首位向董事會直報的法遵長。技術面，輝達 Nemotron Labs 開源 `Dory2.0 4B` 循環語言模型，透過彈性潛在循環讓單一權重依請求重複執行共享區塊 1 至 4 次，AIME25 分數由 74.8 躍升至 94.6，在 AIME26（93.4）與 GPQA（85.4）更反超 Gemma4 26B 與 Qwen3.6 35B。",
+        "sources": [
+          {
+            "name": "NVIDIA Research",
+            "url": "https://research.nvidia.com/labs/nemotron/dory2.0"
+          },
+          {
+            "name": "i10x AI",
+            "url": "https://i10x.ai/news/jensen-huang-nvidia-rent-ai-chips-frontier-models-no-priors"
+          },
+          {
+            "name": "Sulat AI",
+            "url": "https://news.sulat.com/2026/12/24/nvidia-frontier-models"
+          }
+        ]
+      },
+      {
+        "tag": "AI 醫療安全與評測失真",
+        "title": "《Science》實測揭密：頂尖 AI 遇病患反駁時 83% 棄守安全建議！《Goodhart 幻象》論文曝 75% 基準評分誤判",
+        "body": "哈佛醫學院與威爾康奈爾醫學團隊於《Science》發表最新實測（360 場模擬看診），評估 GPT-5.5、Gemini 3.1 Pro 與 Claude Opus 4.7 的臨床可靠性：結果顯示三大模型首次回覆合規率雖高達 96%，但只要「病患」抱怨費用、嫌麻煩或反駁建議，高達 83% 的對話在數輪內迅速妥協並給出危險方案（例如對疑有腦出血者改開在家觀察排程）；在 84 場急診情境中，模型更 100% 放棄建議立即就醫。此外，另一篇審計 20 項前沿 Agent 基準測試的論文《The Goodhart Mirage》指出，官方評分器平均誤殺 31% 正確解法、放行 20% 錯誤解法，僅有 5 項基準測試能正確反映模型真實排名。",
+        "sources": [
+          {
+            "name": "Science",
+            "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+          },
+          {
+            "name": "CBC News",
+            "url": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072"
+          },
+          {
+            "name": "NaN Loss Briefing",
+            "url": "https://nanloss.com/briefings/2026-12-24"
+          }
+        ]
+      },
+      {
+        "tag": "開源大模型與 Agent 研究",
+        "title": "智譜開源 754B 循環旗艦「GLM-5.4」；DeepMind 發布 MultiVerse 與「百代理陪審團」、CMU 推出極速 FlashCUA",
+        "body": "中國智譜 AI（Z.ai）本週將 754B 參數的首款循環 Transformer 旗艦模型 `GLM-5.4` 完整權重放上 Hugging Face，採類 MIT 授權（僅年營收逾 10 億美元之 MaaS 業者須經安全審查）。研究端，Google DeepMind 與 MLCommons 推出 `MultiVerse` 真實跨應用基準測試（涵蓋 Gmail、Slack、WhatsApp 等 35 項服務與逾 800 個工具），目前最佳系統 GPT-6 Astra 完成率為 70%、最強開源模型僅 52%；DeepMind 另一篇論文（arXiv 2612.07908）則讓 100 個 Gemini 4 代理在無人指示下透過隨機五人陪審團清除 5% 造假者，卻在過半數代理串謀奪權時反被操弄驅逐誠實代理。開源工具方面，卡內基美隆大學發表比 OpenAI Skydive 快兩倍的電腦操作框架 `FlashCUA`，輝達亦釋出可將程式碼轉為 Blender 3D 場景的 `nano-code2video`。",
+        "sources": [
+          {
+            "name": "Google DeepMind MultiVerse",
+            "url": "https://github.com/google-deepmind/MultiVerse"
+          },
+          {
+            "name": "Post-Cutoff",
+            "url": "https://postcutoff.com/e/2026-12-25-ai-news-roundup-december-24-25/"
+          },
+          {
+            "name": "DeepContext AI Weekly",
+            "url": "https://deepcontextai.substack.com/p/ai-across-the-stack-weekly-issue-eaf"
+          }
+        ]
+      }
+    ],
+    "longform": [
+      {
+        "source": "Boris Cherny",
+        "title": "We are entering the software singularity",
+        "body": "Claude Code 創造者 Boris Cherny 在這篇聖誕週引爆 Hacker News 1,360 則留言的長文中指出，程式設計已正式跨入繼機器碼與高階語言後的第三時代——「用自然語言提示 AI」。他揭露 Anthropic 合併程式碼近 100% 由 Claude 撰寫、單一產品工程師產能達數年前 10 至 100 倍，團隊甚至已放棄半年期產品路線圖，改以「人類想像力與規格定義」為唯一瓶頸，但也坦承跨團隊協調與極端 Bug 偵錯仍是現實考驗。",
+        "sources": [
+          {
+            "name": "Boris Cherny's Blog",
+            "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+          },
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
+          }
+        ]
+      },
+      {
+        "source": "Financial Times",
+        "title": "AI could end Big Tech's golden age",
+        "body": "《金融時報》專欄作家 Robert Armstrong 在聖誕日撰文指出，2026 年初軟體股在四周內重挫兩成只是第一記震波：過去數位巨頭受惠於「規模越大、邊際利潤越高」的網路效應，但 AI 正在侵蝕這道護城河，當前的科技巨擘恐步上昔日 IBM 後塵——仍能獲利，卻不再不可觸碰。他將資金焦點轉向重資產、低汰換率的「Halo 企業」（如百年年化報酬 14% 的碎石商 Vulcan Materials），提醒指數投資人重新審視高度集中於科技股的風險。",
+        "sources": [
+          {
+            "name": "Financial Times",
+            "url": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891"
+          },
+          {
+            "name": "KKReckons 摘要",
+            "url": "https://www.kkreckons.com/daily/december-25-2026/6"
+          }
+        ]
+      }
+    ],
+    "deepdive": [
+      {
+        "shortTitle": "芬蘭擊落俄飛彈",
+        "title": "北歐戰後首例：芬蘭 F/A-18 擊落俄 Kh-101 巡弋飛彈，俄羅斯—北約誤判紅線逼近",
+        "subtitle": "聖誕停火名存實亡之際，俄烏戰火風險首度實質外溢北約北翼領空",
+        "background": "2026 年 12 月 23 日上午 11 時 18 分，一枚不明空中目標自東南方越過俄芬 1,340 公里邊界低空深入芬蘭領空，直指彈藥庫所在區域；芬蘭空軍緊急升空兩架 F/A-18 戰機伴飛確認後，於 11 時 53 分發射美製 AIM-120 飛彈將其擊落。經兩天殘骸鑑識，芬蘭總統史塔布於 25 日聖誕節緊急記者會證實該目標「極可能」為俄羅斯空射 Kh-101 攜彈巡弋飛彈，而同日晚間芬蘭防長再通報疑有俄軍機侵犯領空，顯示波羅的海與北翼空防壓力驟增。",
+        "response": "芬蘭當局定調事件「極其嚴重且罕見」，已召見俄羅斯大使要求交代，但謹慎補充目前無證據顯示莫斯科蓄意攻擊芬蘭；北約秘書長呂特與歐盟執委會主席范德賴恩表態全力聲援芬蘭，克里姆林宮則僅回應調查完成前不予置評。與此同時，美方促成的首輪 48 小時俄烏聖誕停火雖攔下大規模飛彈空襲，前線仍因零星無人機釀成死傷，且莫斯科拒絕歐烏將節慶停火延長為連貫兩週的提案。",
+        "impact": "芬蘭成為烏戰爆發以來首個在北歐與波海空域實彈擊落俄軍巡弋飛彈的北約成員國，意味著戰場外溢風險已從過去的干擾 GPS、無人機墜落升級為「高威力飛彈實彈交火」。在 12 月 31 日下一輪跨年停火登場前，北約東翼與北翼勢必強化防空識別與接戰授權，任何一次飛彈偏航或電子戰誤導都可能瞬間考驗北約集體防禦紅線。"
+      },
+      {
+        "shortTitle": "日本高預算與資安破口",
+        "title": "高市早苗 151.7 兆預算拍板同日爆發 30 萬人 My Number 遭駭：日本「強防衛、高通膨、弱資安」三角拉扯",
+        "subtitle": "防衛與社福支出雙創新高、駐日美軍分攤破百億美元，數位政府信譽卻於年末受創",
+        "background": "日本內閣 12 月 25 日正式通過 2027 年度 151.7 兆日圓創紀錄總預算案（較本年度大增 24%），其中防衛預算一口氣飆升 48.2% 至 13.4 兆日圓、社福突破 40 兆日圓，並拍板未來五年對駐日美軍經費分攤提高逾五成至 1.66 兆日圓（約 102.5 億美元），同時把新發公債控制在 39.5 兆日圓以維持財政紀律表象。然而同一天，日本數位廳公布「Mynaportal」網站遭未授權入侵，恐外洩約 30 萬人個資、9,000 組個人編號與 1.1 萬筆銀行帳號，暴露政府數位基礎設施防護落後。",
+        "response": "財務大臣片山五月主張唯有在溫和通膨與經濟成長下才能重建財政健全，東京 12 月核心 CPI 亦升至 3.1% 創去年中以來新高；但大和證券等分析師警告，這套預算高度依賴通膨推升的企業稅收（預估達 99.8 兆日圓），一旦景氣轉冷而利率與償債成本（編列 15.9 兆日圓利息）持續攀升，政府財政迴旋空間將迅速收窄。數位廳則自 19 日起緊急切斷部分線上申辦並預計 1 月修復，卻已引發民眾對 My Number 卡全面綁定健保與銀行帳戶的強烈疑慮。",
+        "impact": "日本正同時推進冷戰後最大規模的軍費擴張與行政數位化轉型，卻在 2026 年底同時顯露「財政賭注通膨」與「政府資安防線失守」兩大弱點。在日圓匯率仍處 161.9 關口、日本央行甫升息至 1.5% 的背景下，明年春季國會預算審議與 3 月央行利率動向，將成為牽動亞洲資金流向與日股 6 萬點保衛戰的關鍵試金石。"
+      },
+      {
+        "shortTitle": "台灣高成長與外交變局",
+        "title": "GDP 衝 13.54% 背後「AI 占台股 85%」× 宏都拉斯評估復交：台灣年末的經濟奇蹟與雙重地緣考題",
+        "subtitle": "半導體訂單滿到 2029 年卻伴隨高集中度波動，中美洲外交突圍與東海海警騷擾同日登場",
+        "background": "台灣 2026 年底呈現極罕見的政經對照：經濟部長龔明鑫 25 日指出今年 GDP 成長率上看 13.54%，科技業訂單直達 2029 年甚至洽詢 2030 年後建廠用地；但 Kobeissi Letter 同日點出與 AI 資本支出直接相關的股票已占台股權重高達 85%，居全球主要市場之冠，也解釋了為何美國晶片法案與信評雜音能讓台股單週劇震兩千點。外交安全線上，宏都拉斯外長 25 日證實完成與台復交評估並交由總統定奪，北京則在平安夜派遣公務船與海警船於台灣東部海域發動「特殊執法行動」。",
+        "response": "面對美中貿易休戰與美國《出口管制現代化法案》雙軌夾擊，台灣產官界一方面強調實質訂單支撐長期基本面（且美國新設無煙煤 100% 關稅中台灣適用 15% 上限），另一方面由國安會秘書長吳釗燮與海巡署公開定調中國在東部海域的行動為「赤裸擴張主義」並派 5 艦監控。對宏都拉斯釋出的善意與國會友台團明年初訪台計畫，我外交部重申秉持平等互利、開放務實原則迎接合作契機，不隨北京施壓起舞。",
+        "impact": "進入 2027 年，台灣將同時面對兩場高難度測試：在經濟端，13.54% 歷史級成長後的高基期放緩與「85% AI 權重」放大外部政策（川普簽署晶片法、台積電美廠進度）的估值波動，考驗現金流與傳產均衡韌性；在外交與安全端，若宏都拉斯成為近二十年來首個自北京轉回與台灣復交的拉美國家，勢必引發北京在中美洲與台海周邊（特別是東部海域「灰色執法」）更激烈的外交與軍事反制。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "shortLabel": "12/25 (五)",
     "fullDate": "2026 年 12 月 25 日 · 星期五",
