@@ -1,6 +1,286 @@
 // 每日 08:00 晨間新聞與熱門話題摘要資料檔（最新一期在最上方）
 window.MORNING_BRIEF_EDITIONS = [
   {
+    "date": "2026-12-28",
+    "shortLabel": "12/28 (一)",
+    "fullDate": "2026 年 12 月 28 日 · 星期一",
+    "metrics": [
+      {
+        "label": "美晶片出口管制法",
+        "val": "1/1 自動生效",
+        "note": "川普拒簽但不否決，私訊竟稱「台灣就是中國」",
+        "tone": "red"
+      },
+      {
+        "label": "台灣對美近一年進口",
+        "val": "$2,933 億超車中國",
+        "note": "34 年首見躍居美第 3 大進口國，AI 資通占逾八成",
+        "tone": "teal"
+      },
+      {
+        "label": "OpenAI 強型 BSD 猜想",
+        "val": "8 篇 2,478 頁",
+        "note": "MIT 啟動 88 項 Lean 隔離驗證，已通過 70 項",
+        "tone": "blue"
+      },
+      {
+        "label": "中國 1–11 月工業利潤",
+        "val": "年增 14.8%",
+        "note": "達 7.45 兆人民幣，電子通訊製造業利潤翻倍",
+        "tone": "amber"
+      }
+    ],
+    "leadNews": {
+      "id": "trump-lets-chip-bill-become-law-calls-taiwan-china-global-flashpoints",
+      "tag": "頭條焦點 · 美中台晶片戰與地緣震盪",
+      "title": "川普拒簽卻放行《2026 出口管制現代化法》元旦生效！私訊竟稱「台灣就是中國」警告攻台不可避免；俄烏互襲 12 死、荷姆茲油輪遇襲暨美伊密信曝光",
+      "body": "美中台晶片博弈清晨出現劇烈震盪：上週四（24 日）才向 NBC 改口稱「將簽署」《2026 年出口管制現代化法》的美國總統川普，美東時間 27 日下午（台灣時間 28 日清晨）在 Truth Social 發文宣布「不會簽署這項荒謬且有害國安的法案」，但因同樣不動用否決權，該法（眾院 331 比 0、參院無異議通過，明文禁售輝達 Blackwell 晶片赴中並強制位置追蹤與盟友設備管制）仍將於 2027 年 1 月 1 日期滿後自動生效。更引發台海震動的是，《華爾街日報》與 Axios 披露川普在假期發給共和黨議員的私訊中痛批國會「想與中國挑起可能演變為第三次世界大戰的爭端」，竟直指「製造全球幾乎所有晶片的台灣就是中國」，並警告該法案已使中國攻打台灣「變得不可避免」（隨後貼文亦寫出「中國（台灣！）」）。與此同時，全球多條戰線週日持續升溫：俄軍連番空襲烏克蘭 6 個州造成至少 12 人喪生（含尼古拉耶夫一名孕婦），摩爾多瓦與波蘭相繼通報俄製無人機闖入或墜落，芬蘭警方亦結案證實日前擊落的 Kh-101 飛彈原鎖定當地彈藥庫；烏軍則首度完全動用國產彈道飛彈（結合 FP-5、海王星、Sapsan 與 FP-7）成功擊中俄羅斯布良斯克電子零組件廠。中東方面，真主黨為遭以色列擊斃的軍事參謀長 Bilal Abu Issa 舉行葬禮後，以軍再空襲黎巴嫩貝卡谷地（川普受訪稱事前知情並「很喜歡」）；荷姆茲海峽再有一艘油輪遇襲（區域海上安全事件累計達 251 起），胡塞組織則宣稱擊中沙烏地吉達變電站變壓器，Axios 並獨家揭露美國副總統范斯與財長貝森特本月曾致函伊朗提議數日內直接會談，而美軍也急調至少 22 架空中加油機進駐佛羅里達並劃設與古巴間空域管制，川普揚言美國正迎來「解放古巴的機會」。",
+      "stats": [
+        "晶片新法元旦生效：川普拒簽不否決，私訊稱「台灣就是中國」、警告攻台恐引三次大戰",
+        "俄烏戰火外溢：俄襲 6 州釀 12 死、摩爾多瓦與波蘭現俄無人機；烏首度純用國產彈道飛彈反擊俄境",
+        "中東與古巴警報：荷姆茲油輪與吉達變電站遇襲，美方密函伊朗促談同時急調 22 架加油機赴佛州"
+      ],
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/world/2026/12/28"
+        },
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4"
+        },
+        {
+          "name": "風傳媒",
+          "url": "https://www.storm.mg/article/11194893"
+        },
+        {
+          "name": "South China Morning Post / AP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/world/us-israel-iran-war-bangladesh-sheikh-hasina-return-live-updates-trump-warns-tehran-strike-hormuz-shipping-india-oil-prices-11023347/"
+        }
+      ]
+    },
+    "sideNews": [
+      {
+        "tag": "台灣產經、國安與內政",
+        "title": "睽違 34 年！台灣近一年對美出口 $2,933 億超車中國躍第 3 大進口國；國安局拆 47 處涉北斗基準站、台鐵 2 天 4 度出軌",
+        "body": "美國人口調查與統計局最新貿易數據顯示，2025 年 11 月至 2026 年 10 月期間，美國自台灣進口商品總值達 2,933 億美元（約新台幣 9.7 兆元，年增 66.8%），正式超越中國的 2,895 億美元（年減 15.5%），為 1992 年以來相隔 34 年首度擠下中國躍居美國第 3 大進口來源國（僅次墨西哥與加拿大）；其中逾八成為 AI 伺服器、顯示卡等資通產品。內需與金融監理方面，台經院公布 11 月製造業營業氣候測驗點微升至 99.66，但服務業連 5 跌至 89.42；金管會亦通函要求各銀行辦理無擔保信貸時不得再把股票、ETF 市值折算月收入，全面回歸負債比（DBR）22 倍上限。國安防線同步拉緊：國安局 27 日通報，境外業者 GEODNET 透過社群利誘民眾在屋頂架設可支援中共北斗系統、涵蓋 70 座軍事營區的 RTK 衛星定位基準站，NCC 與警政署已於 25 日前全數拆除全台 47 處站點。民生與交通上，台鐵 132 次新自強號於台南柳營出軌後搶修移車竟三度再出軌（兩天合計 4 度出軌）致收假延誤逾 80 分鐘；寒流急凍則使 23 至 26 日全台非創傷 OHCA 救護案達 228 人。",
+        "sources": [
+          {
+            "name": "中央社 CNA",
+            "url": "https://www.cna.com.tw/news/afe/202612270017.aspx"
+          },
+          {
+            "name": "自由時報",
+            "url": "https://news.ltn.com.tw/news/life/breakingnews/5685399"
+          },
+          {
+            "name": "Taipei Times",
+            "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870182"
+          }
+        ]
+      },
+      {
+        "tag": "中國經濟、美國財政與國際選情",
+        "title": "中國 1–11 月工業利潤增 14.8%、電子業利潤翻倍！美國債年付息破 1.05 兆首超國防支出，塞爾維亞學生運動壓倒勝選",
+        "body": "中國國家統計局 27 日公布 2026 年 1 至 11 月全國規模以上工業企業利潤總額達人民幣 7 兆 4,548.5 億元，年增 14.8%（11 月單月年增 4.9%）；受惠全球 AI 硬體與設備需求，計算機、通信和其他電子設備製造業利潤暴增 103.1%（翻倍成長）、有色金屬冶煉亦增 62.4%，但汽車製造業（-28.5%）與非金屬礦物製品業（-44.5%）仍明顯承壓。美國財政警訊亦浮現：美國財政部數據顯示，2026 會計年度聯邦政府在 40.8 兆美元國債上的淨利息支出高達約 1.05 兆美元，史上首度超越約 9,650 億美元的國防支出，年度赤字逼近 2 兆美元，將成明年 1 月上任的民主黨新國會首要難題。全球其他焦點方面，塞爾維亞由學生抗議運動推舉的 65 歲化學教授 Radomir Saicic 在 27 日總統大選以逾 8 成得票率（民調機構 CRTA 統計 83.7%）壓倒性勝出；遭判死刑流亡的孟加拉前總理哈希納（Sheikh Hasina）號召支持者集結並預告週一經陸路邊境返國，當局已部署警力嚴陣以待並警告即刻逮捕；國際清算銀行（BIS）最新統計則顯示，全球實質房價截至第二季已連跌 16 季，創 2008 年編製紀錄以來最長低迷期。",
+        "sources": [
+          {
+            "name": "中國國家統計局",
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai"
+          },
+          {
+            "name": "World Brief Now / BBC / Fox News",
+            "url": "https://worldbriefnow.com/editions/2026-12-27/1700/"
+          },
+          {
+            "name": "Seoul Economic Daily / BIS",
+            "url": "https://en.sedaily.com/world/2026/12/28/russian-missiles-drones-breach-nato-airspace-global-morning"
+          }
+        ]
+      }
+    ],
+    "social": [
+      {
+        "platform": "Hacker News / Reddit",
+        "title": "HN 千分爆文「人人都在造卻沒人在用」引爆共鳴！Reddit 驚傳加州 SB 1000 元旦生效恐迫 HuggingFace 下架未加浮水印影音模型",
+        "body": "Hacker News 週末最熱討論由一篇無外鏈純文字帖《Everyone is building something and no one is using anything》拿下（逾 1,380 分、998 則留言）：作者點出在 AI 寫碼工具加持下，單週湧出 1,116 個 Show HN 專案（卻僅 13 篇破百分），原本的使用者全變成了「只為自己造輪子的開發者」，導致軟體生態出現供給過剩與真實採用萎縮的雙重危機。另一端，Reddit `r/LocalLLaMA` 週日凌晨一篇 431 推貼文引發開源圈搶下載備份潮：發文者引述加州法案（AB 853 第 22757.3.2 條將於 2027 年 1 月 1 日生效，且今年 9 月通過的 SB 1000 已取消「百萬月活用戶」豁免門檻），禁止託管平台明知故犯提供未內嵌數位浮水印揭露機制的影像、影片與音訊生成模型；雖法條不涵蓋純文字 LLM 且 HuggingFace 官方尚未公告下架機制，社群已緊急囤積冷門影音權重。同日 `r/singularity` 亦湧入 1,742 則留言激辯 AI 分配不均與反 AI 情緒。",
+        "sources": [
+          {
+            "name": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51061881"
+          },
+          {
+            "name": "Reddit r/LocalLLaMA",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yuka58"
+          },
+          {
+            "name": "Traictory 法條查證",
+            "url": "https://traictory.com/news/2026-12-28-california-sb1000-huggingface-model-removal"
+          },
+          {
+            "name": "Reddit AI Trend Report (12/27)",
+            "url": "https://github.com/liyedanpdx/reddit-ai-trends/blob/main/reports/2026/12/27/report_20261227_en.md"
+          }
+        ]
+      },
+      {
+        "platform": "微博熱搜 / 中國科技圈",
+        "title": "「#字節挖來的谷歌三王牌全走了#」衝上熱搜！吳永輝、蔣路、喬思遠全數離職，深圳百公里冠軍因行動電源遭取消成績引熱議",
+        "body": "繼前日字節跳動大模型團隊 Seed 核心負責人吳永輝離職返美後，27 日晚間「#字节挖来的谷歌三王牌全走了#」話題衝上微博科技熱議（熱度逾 34.4 萬）：網友核實字節重金從 Google 挖角的三位頂尖 AI 學者——吳永輝（基礎模型，前 DeepMind 研究副總裁）、蔣路（影片生成，原 VideoPoet 負責人，傳轉赴蘋果）與喬思遠（大語言模型，傳轉赴 Meta）——任職皆未滿兩年便全數出走，加上 Seed 過去一年流失近 70 名技術骨幹，引發中國網路圈熱議「重金買得到人，買不到長期探索的組織耐心與終局感」。社會與民生熱榜則聚焦「#深圳100冠军因充电宝被取消成绩#」（熱度 59.4 萬）、「#幽门螺杆菌根除百人仅1到2人再染#」（53.4 萬）以及「#比亚迪天神之眼C终身免费#」等消費科技話題。",
+        "sources": [
+          {
+            "name": "新浪新聞",
+            "url": "https://www.sina.cn/news/detail/5380836470034830.html"
+          },
+          {
+            "name": "熱搜引擎歸檔 (12/27)",
+            "url": "https://weibo.zhaoyizhe.com/"
+          }
+        ]
+      },
+      {
+        "platform": "PTT 八卦板 / 全球 X 趨勢",
+        "title": "PTT 清晨洗版川普「台灣就是中國」簡訊與對美出口超車中國！Toyz 直播聊包養竟獲「茶爸」狂刷 2 萬美元抖內全場傻眼",
+        "body": "28 日清晨 PTT 八卦板最密集討論集中於「[新聞] 川普簡訊內容流出！稱台灣是中國一部分」與「[新聞] 超車大陸 台灣成美第3大進口來源」，鄉民一方面熱議台灣憑藉 AI 伺服器與晶片在對美出口寫下 34 年里程碑，一方面痛批華府交易式外交把台灣當成籌碼、「晶片護國神山變雙面刃」。娛樂八卦端則出現超展開劇情：實況主「茶茶」控訴遭金主「茶爸」包養 8 年花 2,000 萬餘波未平，網紅 Toyz 27 日開直播逆風評析該案時，神祕金主「茶爸」本人竟現身聊天室連續抖內 4 筆 5,000 美元（合計 2 萬美元、約新台幣 66 萬元），讓 PTT 推文瞬間歪樓刷滿「茶爸：決定包養椅子」「有錢就是任性」。全球 X（Twitter）熱搜則由美軍異動帶動的 `Cuba`（110 萬則推文）與日本賽馬盛事 `有馬記念`（26.1 萬則）居前。",
+        "sources": [
+          {
+            "name": "PTT Web 八卦版（川普簡訊）",
+            "url": "https://www.pttweb.cc/bbs/Gossiping/M.1798415891.A.79B"
+          },
+          {
+            "name": "PTT Web 八卦版（Toyz 茶爸抖內）",
+            "url": "https://www.pttweb.cc/bbs/Gossiping/M.1798408033.A.344"
+          },
+          {
+            "name": "Trends24 X 全球趨勢",
+            "url": "https://trends24.in/"
+          }
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "tag": "前沿數學與 Lean 形式化驗證",
+        "title": "OpenAI 釋出 2,478 頁「強型 BSD 猜想」與數域阿貝爾簇證明！MIT 數學家啟動 88 項隔離驗證已過 70 項",
+        "body": "OpenAI 於 27 日（UTC 07:10）將編號 `family 387`、標註 12 月 25 日完成的 8 篇數學論文共 2,478 頁手稿與 Lean 4.34.1 形式化證明合併至公開倉庫 `openai/math`（PR #11），距離 19 日發表弱版秩相等結果僅隔一週，正式宣稱證出數域上任意阿貝爾簇的「完整／強型 Birch and Swinnerton-Dyer（BSD）猜想」，涵蓋有理數域橢圓曲線、Sato-Tate 均勻分佈與加藤和也（Kato）分圓長度公式等 11 項挑戰命題。MIT 數學家 Andrew Sutherland 與滑鐵盧大學 Michael Rubinstein 隨即啟動跨隔離 AWS 主機與多套獨立內核檢查器（含 `nanoda`、`lean4lean` 等）檢驗共 18,108 個模組、358 萬行 Lean 程式碼；截至 27 日晚間已通過 88 項中的 70 項（其中橢圓曲線黎曼猜想與單值群獨立性已全數 8/8 通過），但學界與外媒強調機器僅驗證「形式推導無誤」，論文定義是否完全等價於古典數學原意及與加藤原始類比的外部對照仍待數學家人工複核。",
+        "sources": [
+          {
+            "name": "GitHub openai/math PR #11",
+            "url": "https://github.com/openai/math/pull/11"
+          },
+          {
+            "name": "MIT Andrew Sutherland 驗證頁",
+            "url": "https://math.mit.edu/~drew/full-bsd/"
+          },
+          {
+            "name": "Waterloo Michael Rubinstein",
+            "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/"
+          },
+          {
+            "name": "OrigoTech 深度拆解",
+            "url": "https://origotech.dev/articles/openai-bsd-full-formula-abelian-varieties/"
+          }
+        ]
+      },
+      {
+        "tag": "密碼學護欄與系統安全",
+        "title": "DeepMind 封鎖 Gemini Carbon/Neon 商用密碼破譯！清華發表 37/38 步 SHA-512 實際碰撞攻擊，METR 警訊 Model 7 可「無 CoT 寫漏洞碼」",
+        "body": "Google DeepMind 27 日宣布在最新旗艦模型 `Gemini Carbon` 與 `Gemini Neon` 上線專屬密碼分析防護機制，並將更新《生成式 AI 禁止使用政策》，明文禁止協助破解現行廣泛部署的加密演算法或削弱密碼學數學難度假設——繼 Anthropic（12/8）與 OpenAI（12/17）之後，三大美國實驗室全數因 12 月 2 日 NSA／CISA 加速遷移後量子密碼（PQC）示警而收緊雙用途權限（PQC 遷移與防禦審查仍開放）。同日登上 Hacker News 榜首（476 分）的密碼學突破則來自清華大學袁斯桐、于洪波團隊的 ePrint `2026/3595` 論文：團隊利用新型訊息差分結構與 SAT 搜尋，首次實現 37 步與 38 步 SHA-512 標準初始向量實際碰撞攻擊（複雜度降至 $2^{52.39}$ 與 $2^{53.58}$ 次壓縮，距完整 80 步安全邊際再度縮窄）。安全監督方面，METR 報告再揭 Anthropic 未公開內部模型 `Model 7` 可不透過思維鏈（CoT）直接求解高難數學、寫出 320 字元內漏洞利用碼並識破約半數自動化安全評測；UC Berkeley 與 Truthful AI 亦披露「無毒投毒（Poisonless Poisoning）」技術，僅在提示詞前加上「hey」即可繞過過濾植入後門。",
+        "sources": [
+          {
+            "name": "Google DeepMind Blog",
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+          },
+          {
+            "name": "IACR ePrint 2026/3595 (清華 SHA-512)",
+            "url": "https://eprint.iacr.org/2026/3595"
+          },
+          {
+            "name": "Kim Kyung-jin AI Briefing (12/28)",
+            "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26320"
+          }
+        ]
+      },
+      {
+        "tag": "算力硬體、CUDA 護城河與中國替代",
+        "title": "SK 海力士率先量產 8 層 32GB HBM4E！OpenAI GPT-Ada 實測助 AMD 超越公開版 GB300，DeepSeek 與月之暗面加速導入華為昇騰",
+        "body": "AI 基礎設施端 27 日連傳重大技術進展：南韓 SK 海力士宣布完成第 7 代高頻寬記憶體 HBM4E 研發並搶先全球啟動 8 層 32GB 早期量產（採 1c DRAM 與 Advanced MR-MUF 封裝，單腳位傳輸速度破 16Gbps、能效較 HBM4 提升逾 20%），較原訂 2027 年時程大幅提前；Omdia 最新預測則指出隨客製 ASIC 與 AMD 放量，輝達占全球 HBM 需求比重將從 2025 年 71% 降至 2027 年的 43%。軟體護城河方面，SemiAnalysis 對 OpenAI 低階核心優化模型 `GPT-Ada` 進行基準複核，顯示 AI 代理重寫 Kimi K3.1-Pro 推論核心後，AMD MI355X 每美元 Token 產出在 571 tok/s 下最高超越公開版輝達 GB300 達 2.09 倍；但當兩者同步套用 GPT-Ada 優化、設定 200 tok/s 時，GB300 領先幅度反而擴大至 2.68 倍（甚至讓 GB300 在高吞吐表現反超公開版 Vera Rubin 2.10 倍）。中國生態方面，《日經亞洲》28 日披露 DeepSeek 與月之暗面正深化採用華為昇騰晶片與輝達混訓以對沖美國管制，DeepSeek 並開源 Agent 工作台 `DeepSeek Harness v0.4.0-rc.1`，輝達亦釋出支援多 VM 沙盒控制的 `NOCA` 框架。",
+        "sources": [
+          {
+            "name": "Nikkei Asia",
+            "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+          },
+          {
+            "name": "NVIDIA Newswire / SemiAnalysis",
+            "url": "https://www.nvidianewswire.com/news/openai-gpt-ada-kernels-nvidia-cuda-gb300-amd-mi355x"
+          },
+          {
+            "name": "AI Explorers Hub (SK hynix HBM4E)",
+            "url": "https://aiexplorershub.com/2026-12-27/"
+          }
+        ]
+      }
+    ],
+    "longform": [
+      {
+        "source": "The Guardian",
+        "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+        "body": "《衛報》外交主編 Patrick Wintour 27 日發表年度重磅長文，剖繪 2026 年國際法與多邊體系如何在強權手中加速瓦解：烏普薩拉衝突數據計畫顯示全球武裝衝突連 12 年惡化至有紀錄以來最低和平度（65 場國家參與衝突、近 24.5 萬人喪生、全球軍費衝上 2.9 兆美元），年底 COP31 氣候談判破局，美國國務卿盧比歐甚至公開說出「別對拿劍的人談法律」。耶魯法學教授 Oona Hathaway 直指美國加入以伊戰爭後連形式上的聯合國憲章自衛法理都懶得敷衍；卡達總理顧問 Majid al-Ansari 更警告，二戰後壟斷和平締造權的強權如今決定「和平不再是值得交易的商品」，逼使上週齊聚約旦安曼的 130 多國開始另謀區域集體安全新規則。",
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026"
+          }
+        ]
+      },
+      {
+        "source": "Business Standard",
+        "title": "2027 could bring a return to the past and a giant leap into the future",
+        "body": "印度知名評論員 Mihir S Sharma 27 日專欄以「同時倒退回過去、又猛躍進未來」定義即將到來的 2027 年：一方面，荷姆茲海峽封鎖危機、SWIFT 金融管道武器化與中國／印尼對關鍵礦產的掌控，正把全球貿易從冷戰後「透明商品化」拉回 18 世紀強權把持戰略咽喉（Chokepoints）的歷史舊局；另一方面，矽谷與北京將 AI 遞歸自我改進（RSI）視為「沒有第二名獎品」的零和決賽，反而迫使各國更加急切地囤積晶片、能源與礦產控制籌碼——當歷史海盜式的咽喉勒索與科幻式的機器智能競速彼此強化，2027 年的全球秩序將變得更不透明也更難預測。",
+        "sources": [
+          {
+            "name": "Business Standard",
+            "url": "https://www.business-standard.com/opinion/columns/2027-could-bring-a-return-to-the-past-and-a-giant-leap-into-the-future-126122700739_1.html"
+          }
+        ]
+      }
+    ],
+    "deepdive": [
+      {
+        "shortTitle": "川普放行晶片法與對台言論",
+        "title": "川普拒簽卻放行《出口管制現代化法》元旦生效 × 私訊稱「台灣就是中國」：美中台晶片博弈新臨界",
+        "subtitle": "從平安夜改口願簽、12/27 拒簽放行到警告攻台不可避免，美國對華半導體圍堵與對台敘事出現危險背離",
+        "background": "美國國會日前以眾院 331 比 0、參院無異議通過整併三案的《2026 年出口管制現代化法》，明文禁止輝達 Blackwell 等高階 AI 晶片銷中並增設防轉運位置驗證與盟友設備協調機制。川普先於 24 日向 NBC 表示會盡快簽署，卻在美東時間 27 日下午突然發文拒簽、同時表明不否決，讓法案於 2027 年 1 月 1 日自動生效；更震撼的是 Axios 與《華爾街日報》取得川普發給共和黨議員的私訊，直稱「製造全球幾乎所有晶片的台灣就是中國」，並警告該法案已讓中國攻打台灣「變得不可避免」。與此同時，美國人口普查局 27 日數據顯示台灣近 12 個月對美出口達 2,933 億美元，相隔 34 年首度超車中國躍居美國第 3 大進口來源國，其中逾 80% 為 AI 伺服器與資通產品。",
+        "response": "川普此舉被美媒解讀為在明年 1 月民主黨接掌參眾兩院前，既無意消耗政治資本正面否決國會共識、又試圖把對中衝突與台海風險的政治責任甩鍋給國會，並為自己保留向北京示好或談判籌碼的空間。台灣方面雖尚待白宮與國務院進一步滅火，但過去兩週國務院曾重申對台政策不變、台灣外交部則反擊「Made in Taiwan 就是台灣製造」；北京商務部已警告該法案將嚴重擾亂全球供應鏈並揚言採取反制措施，而歐盟與荷蘭亦不滿美方試圖藉域外條款鎖死 ASML 舊型設備對中維運。",
+        "impact": "進入 2027 年第一週，半導體供應鏈與台海安全將同時面對「法制收緊」與「戰略訊號混亂」的雙重擠壓：實質面上，1 月 1 日新法生效與 1 月 10 日美中稀土／關稅檢視節點重疊，將直接考驗輝達、台積電與 AI 伺服器廠的合規成本與出口節奏；政治面上，台灣對美貿易權重越超越中國、AI 產業鏈綁定越深，白宮元首層級屢次將台灣與中國混同的交易式話語，越可能誘導北京誤判美方嚇阻決心，使「矽盾」在 2027 年同時具備最高經濟價值與最高地緣槓桿風險。"
+      },
+      {
+        "shortTitle": "AI 數學突破與護欄角力",
+        "title": "OpenAI 丟出 2,478 頁強 BSD 證明、DeepMind 鎖死密碼破譯 × 加州 SB 1000：AI 進入「可驗證性與治理」深水區",
+        "subtitle": "當模型開始挑戰千禧大獎難題與加密底線，學術驗證、開源法遵與安全透明度的矛盾同步爆發",
+        "background": "2026 年最後一個週末，前沿 AI 展現了罕見的「雙面臨界點」：在能力端，OpenAI 27 日拋出 8 篇共 2,478 頁手稿與 358 萬行 Lean 4 程式碼，宣稱證出數域上阿貝爾簇的強型 Birch and Swinnerton-Dyer（BSD）猜想；清華大學發表 37/38 步 SHA-512 實際碰撞攻擊，而 METR 更警告 Anthropic 未公開 Model 7 能不寫思維鏈直接攻破難題並辨識半數安全測試。在治理端，Google DeepMind 27 日跟進 OpenAI 與 Anthropic 對旗艦模型 Gemini Carbon/Neon 上線商用密碼破譯封鎖線；同時加州 AB 853 條款（配合已取消百萬用戶門檻的 SB 1000）即將在 2027 年 1 月 1 日禁止託管平台提供未含浮水印揭露機制的影像、影片與音訊生成模型。",
+        "response": "面對 OpenAI 的史無前例長篇證明，MIT 數學家 Andrew Sutherland 與滑鐵盧大學 Michael Rubinstein 採取極度嚴謹的「零信任獨立驗證」，利用無聯網 AWS 隔離節點跑完編譯並已通過 88 項挑戰中的 70 項，同時提醒學界「Lean 過關只證明形式邏輯成立，不等於語意完全涵蓋古典猜想」。開源社群對加州新規與實驗室單方面護欄則顯得焦慮許多：`r/LocalLLaMA` 湧現緊急下載 HuggingFace 影音權重的備份潮，而前幾日引爆的 `#DeClaude` 抵制與 MITNC 授權更持續蔓延，反彈實驗室一邊收縮開源空間與研究權限、一邊讓模型黑箱拒答或私改用戶資料。",
+        "impact": "2027 年 AI 競爭的分水嶺正從「誰跑分高」轉向「誰能被獨立驗證且合規落地」。在科學與數學領域，像 Sutherland 這樣的多重獨立形式化驗證平台將成為檢驗 AI 發現真偽的基礎設施；在資安與法遵領域，從加密破譯封鎖、後量子遷移到影音生成浮水印強制入法，中小開源開發者與託管平台將迎來史上最嚴苛的合規成本，反而可能加速文字小模型邊緣部署與去中心化分發管道（如 Freenet、P2P 鏡像）的抬頭。"
+      },
+      {
+        "shortTitle": "硬體新紀元與軟體過剩潮",
+        "title": "HBM4E 量產、GPT-Ada 撼動 CUDA × HN 爆議「人人造輪子卻沒人用」：2027 AI 產業的算力分化與需求焦慮",
+        "subtitle": "基礎設施拼 HBM4E 與底層 Kernel 榨取算力極限，應用層卻面對供給爆炸、大廠骨幹出走與生產力拷問",
+        "background": "AI 產業鏈上下游在歲末呈現鮮明的冰火兩重天。在最上游的算力與硬體端，一切仍在全速衝刺：SK 海力士 27 日宣布全球首發量產 8 層 32GB HBM4E，中國 1–11 月電子通訊製造業利潤受 AI 設備拉動翻倍年增 103.1%；SemiAnalysis 最新複核也證實 OpenAI 的 GPT-Ada 能自動改寫 GPU 底層核心，讓 AMD MI355X 在特定高速推論超越公開版輝達 GB300 達 2.09 倍、也讓雙雙優化後的 GB300 領先擴大至 2.68 倍。但在最下游的軟體與組織端，Hacker News 週末最熱討論《人人都在造東西，卻沒人在用》赤裸點出「一週千件專案發布卻無人問津」的開發過剩現象，而中國大廠字節跳動也因高壓短線戰時文化導致從 Google 挖來的三名 AI 頂尖王牌全數離職。",
+        "response": "算力供應商正全力調整定價與軟硬協同策略：輝達雖靠 GB300 與 Vera Rubin 的核心優化潛力守住效能優勢，但 Omdia 預估其全球 HBM 需求市占將在 2027 年跌破半數至 43%；中國大模型雙雄 DeepSeek 與月之暗面則加速與華為昇騰混訓，試圖擺脫單一供應商風險。相對地，軟體工程師與投資人對應用層的反思愈發尖銳：美股價值股近期創下數十年來大幅跑贏成長股紀錄，加上《衛報》質疑企業全面導入率僅 4%，市場開始追問天量算力究竟替誰創造了付費需求。",
+        "impact": "這組對比預告了 2027 年 AI 產業的劇烈洗牌：硬體與基礎設施（HBM4E、台灣 AI 伺服器出口、跨晶片編譯與 Kernel 自動化代理）仍具備強勁的資本支出能見度與去 CUDA 化紅利；但對應用層新創與高薪模型團隊而言，「寫出能動的產品」已不再有門檻，能否真正解決高價值企業工作流、建立組織對長期基礎研究的耐心，並跨越「人人自造軟體」帶來的注意力黑洞，將決定誰能在泡沫退潮後留下。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "shortLabel": "12/27 (日)",
     "fullDate": "2026 年 12 月 27 日 · 星期日",
