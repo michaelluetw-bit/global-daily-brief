@@ -1,6 +1,314 @@
 // 每日 08:00 晨間新聞與熱門話題摘要資料檔（最新一期在最上方）
 window.MORNING_BRIEF_EDITIONS = [
   {
+    "date": "2026-12-30",
+    "shortLabel": "12/30 (三)",
+    "fullDate": "2026 年 12 月 30 日 · 星期三",
+    "metrics": [
+      {
+        "label": "安理會古巴緊急會",
+        "val": "美方陷入孤立",
+        "note": "英法拒挺、中俄批違憲章，美開解除禁運四條件",
+        "tone": "red"
+      },
+      {
+        "label": "台股大漲與數發外洩",
+        "val": "38,774 / 45.8萬戶",
+        "note": "加權強彈 904 點；MyData 遭 AI 繞過驗證疑外洩",
+        "tone": "amber"
+      },
+      {
+        "label": "Google Gemini 4 失竊",
+        "val": "FBI 介入調查",
+        "note": "測試環境遭駭複製程式碼；同日發表 Helium 與 Titanium",
+        "tone": "blue"
+      },
+      {
+        "label": "美移除長鑫存儲名單",
+        "val": "依循禾賽案判例",
+        "note": "五角大廈自 1260H 除名惟保留再列權；10 年美債升至 5.07%",
+        "tone": "teal"
+      }
+    ],
+    "leadNews": {
+      "id": "us-cuba-unsc-isolation-ukraine-hormuz-east-coast-storm",
+      "tag": "頭條焦點 · 美古安理會對峙與多線戰局",
+      "title": "美軍空襲古巴後在聯合國安理會陷入孤立！英法拒挺、美開解除禁運四條件；俄出動 169 架無人機襲烏、伊朗稱荷姆茲三油輪觸雷",
+      "body": "承接昨日美軍突襲古巴哈瓦那港後的最新外交與安全發展：應俄羅斯與中國要求，聯合國安理會於美東時間 29 日召開緊急會議，美國在五常之中陷入空前孤立。英國外相米勒班（Ed Miliband）公開表態無法支持美方行動，直指未見符合國際法的證據且華府未事前通報；法國、中國常駐代表傅聰與俄羅斯代表涅邊賈皆痛批美軍違反國際法，卸任在即的聯合國秘書長古特瑞斯亦重申「法律力量必須凌駕強權法則」，僅哥倫比亞與阿根廷表態力挺華府，巴西、加拿大與墨西哥則共同呼籲尊重古巴主權。美駐聯大使瓦爾茲（Mike Waltz）強硬辯稱川普阻止古巴淪為「加勒比海的胡塞組織」，並援引美國法律開出解除對古巴禁運的四項條件：開放政治自由、釋放政治犯、撤除壓迫性安全機構及承諾舉行自由公正選舉。不過路透社披露美國情報界認為古巴並無以無人機攻擊美國的能力，川普亦坦承未掌握古巴計畫立即襲美的證據，卻仍在 Truth Social 貼出「古巴反彈行情？」圖表稱地緣震盪往往是買點；美參議院民主黨人 29 日聯名致函要求立即停止非法對古動武，國務卿盧比歐則預定與古巴官員對話。其他戰線與災害：烏克蘭空軍通報 28 日晚至 29 日清晨俄軍發射 169 架攻擊無人機（含 129 架噴射無人機，烏軍攔截或干擾 130 架），札波羅熱遇襲釀 3 死 6 傷、9 州停電；澤倫斯基痛批俄方聲援古巴「荒謬」，俄烏仍計畫於 30 至 31 日完成總計 3,400 人的最後階段換俘（創 2022 年來最大規模），羅馬尼亞則核准 6,000 萬美元助烏採購美製武器。中東方面，伊朗革命衛隊海軍 29 日清晨宣稱荷姆茲海峽再有 3 艘油輪觸水雷起火。美國本土亦遭暴風雪重創：美東冬季風暴已致至少 5 人遭倒塌樹木砸死、逾 1,750 班航班取消與數十萬戶停電，加州則嚴防新一波強降雨與大雪。受 10 年期美債殖利率攀上 5.07% 壓抑，美股 29 日連二黑（道瓊跌 0.05% 收 50,455.94 點、標普 500 跌 0.34% 收 7,393.40 點、那指跌 0.61% 收 24,936.33 點、費半跌 1.94%），布蘭特原油反跌 0.87% 收每桶 89.37 美元。",
+      "stats": [
+        "安理會外交孤立：英法中俄拒絕挺美襲古巴，瓦爾茲提出解除禁運四項政治條件",
+        "俄烏與荷姆茲：俄出動 169 架無人機襲烏致 9 州停電，兩國今明擬完成 3,400 人大換俘；伊朗稱 3 油輪觸雷",
+        "美債與暴風雪：10 年期美債殖利率升至 5.07% 拖累費半跌 1.94%；美東風暴釀 5 死、逾 1,750 航班取消"
+      ],
+      "sources": [
+        {
+          "name": "RFI 法廣（安理會孤立與四條件）",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261229-%E7%BE%8E%E5%86%9B%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4-%E7%BE%8E%E5%9B%BD%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E9%99%B7%E5%85%A5%E5%AD%A4%E7%AB%8B-%E6%8F%90%E5%87%BA%E8%A7%A3%E9%99%A4%E7%A6%81%E8%BF%90%E5%9B%9B%E9%A1%B9%E6%9D%A1%E4%BB%B6"
+        },
+        {
+          "name": "Reuters（美情資與國會質疑）",
+          "url": "https://www.reuters.com/3fec1b0a85a0/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/"
+        },
+        {
+          "name": "AP News（安理會實況）",
+          "url": "https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026"
+        },
+        {
+          "name": "The Independent / RFI（俄烏 169 無人機與換俘）",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261229-%E4%BF%84%E7%BE%85%E6%96%AF%E8%88%87%E7%83%8F%E5%85%8B%E8%98%AD%E8%A8%88%E7%95%AB%E6%96%BC12%E6%9C%8830%E6%97%A5%E5%92%8C31%E6%97%A5%E5%86%8D%E6%AC%A1%E4%BA%A4%E6%8F%9B%E6%88%B0%E4%BF%98"
+        },
+        {
+          "name": "Anadolu Agency（荷姆茲三油輪觸雷）",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
+        },
+        {
+          "name": "AP News / RYZM（美東風暴與美股收盤）",
+          "url": "https://ryzm.app/articles/us-close-december-29-2026"
+        }
+      ]
+    },
+    "sideNews": [
+      {
+        "tag": "台灣資安、外交與股匯",
+        "title": "數發部 MyData 遭境外 AI 繞過驗證！45.8 萬戶籍謄本疑外流今早 10 時開放查詢；賴清德強調「台灣就是台灣」、台股飆漲 904 點",
+        "body": "數位發展部 29 日公開致歉並證實「個人化資料自主運用（MyData）」平台爆發重大個資外洩：駭客疑似自 11 月初起以美國聖荷西 IP 為跳板，利用 AI 工具繞過今年 7 月上線的身分驗證程式，透過 API 以少量多次方式竊取內政部戶籍謄本與身分證欄位資料，影響高達 458,986 戶（占全國總戶數 4.6%），惟不含銀行帳號、信用卡與手機號碼。數發部於 12 月 16 日察覺異常並於 1 小時內通報第 3 級資安事件阻斷攻擊，將於今日（30 日）上午 10 時開放民眾查詢是否受影響（並提醒官方不會簡訊通知）；在野黨團則痛批延遲 13 天才公布且多次測試未揪出漏洞。數發部同時統計 12 月 1 至 28 日納管機關共通報 241 件資安事件（逾八成為非法入侵），近兩週亦有 24 家上市櫃公司公告遭駭。政經方面，總統賴清德 29 日頒授美國眾議員金映玉勳章時強調「台灣就是台灣」，民主自由是美國主導全球 AI 產業的重要前提（美國前國務卿龐培歐、前駐聯大使海莉亦同日聲援）；經濟部長龔明鑫受訪評估美國元旦生效的晶片出口管制法案對台影響屬「中性」，雖增加下游客戶流向查證責任但與赴美設廠無因果關係，同時證實台灣 IC 設計全球市占已被中國超車退居第三，將透過「晶創計畫」衝刺客製化 ASIC、力拚 2030 年重返第二。市場面，台股 29 日在矽光子（上詮、華星光等）與 ABF 載板三雄全數漲停帶動下大漲 904.10 點（+2.39%）收 38,774.44 點，櫃買指數大漲 4.11% 站回 300.75 點，上市櫃逾 80 檔亮燈漲停，外資連 4 買超（單日 224.44 億元、4 日累計近 600 億元），新台幣連 4 升收 33.025 元；惟受費半與台積電 ADR（收 342.59 美元）走弱影響，臺指期夜盤收跌 370 點報 38,709 點。",
+        "sources": [
+          {
+            "name": "經濟日報（MyData 45.8 萬戶與資安統計）",
+            "url": "https://money.udn.com/money/story/7307/9969599"
+          },
+          {
+            "name": "鏡週刊（數發部致歉與查詢時程）",
+            "url": "https://www.mnews.tw/story/mm-20261229edi069"
+          },
+          {
+            "name": "聯合新聞網（賴總統：台灣就是台灣）",
+            "url": "https://udn.com/news/story/7240/9968473"
+          },
+          {
+            "name": "聯合新聞網（龔明鑫談晶片法）",
+            "url": "https://udn.com/news/story/7238/9968237"
+          },
+          {
+            "name": "FinFin 翻翻理財 / 豐臺新媒（台股匯市）",
+            "url": "https://finfin.tw/market-news/taiex-rebounds-904-points-december-29-2026"
+          }
+        ]
+      },
+      {
+        "tag": "美中晶片程序角力與中國外交",
+        "title": "五角大廈自 1260H 涉軍企業名單移除長鑫存儲（CXMT）！王毅年終演說稱美中關係創「歷史性一年」、重申支持古巴主權",
+        "body": "在華府持續收緊對華高階 AI 晶片出口管制之際，美國國防部於 12 月 28 日提交、29 日正式刊登《聯邦公報》（Document 2026-26493）宣布，將中國最大 DRAM 記憶體製造商長鑫存儲（CXMT）自第 1260H 條「中國涉軍企業清單」中移除。五角大廈指出，此舉係依循美國哥倫比亞特區聯邦上訴法院今年 8 月 18 日在「禾賽科技（Hesai）訴國防部案」的判決——法院認定軍方未公開非機密證據並給予企業申辯機會違反正當程序；不過國防部強調此次除名屬「無損權益（without prejudice）」，保留未來依據補充事證重新列入名單的權利，且另一項禁止美國聯邦行政機構採購含 CXMT 晶片產品的專法仍將於 2027 年 12 月 23 日如期生效。消息帶動上海掛牌的長鑫存儲股價 29 日上漲 1.5%，美光（Micron）與 SK 海力士等記憶體競爭對手股價則連續受壓（美光 29 日再跌 4.54%）。外交面上，中國外交部長王毅 29 日於北京釣魚台國賓館「2026 年國際形勢與中國外交研討會」發表年終演說，一方面盛讚今年美中元首半年四度會晤創紀錄、上週甫將貿易休戰延長半年至 2027 年 7 月 10 日，稱美中關係度過「歷史性、里程碑式的一年」；另一方面則嚴詞譴責美國對古巴動武公然違反國際法，並對「台獨」及日本軍國主義復辟風險發出強硬警告。",
+        "sources": [
+          {
+            "name": "Reuters / Investing.com（五角大廈移除 CXMT）",
+            "url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896"
+          },
+          {
+            "name": "Narrowit（聯邦公報 2026-26493 細節）",
+            "url": "https://www.narrowit.com/news/pentagon-removes-cxmt-chinese-military-companies-list-without-prejudice-2026-12-29"
+          },
+          {
+            "name": "NBC News（王毅年終演說與台美中）",
+            "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity"
+          }
+        ]
+      }
+    ],
+    "social": [
+      {
+        "platform": "PTT NBA 板 / 八卦板",
+        "title": "凌晨「勇士換來 AD、送走嘴綠與波神」震撼交易引爆 PTT NBA 板千推洗版！八卦板聚焦數發部 45.8 萬戶籍外流與女中尉墜樓案",
+        "body": "台灣時間 30 日凌晨 2 時許，ESPN 記者 Shams Charania 投下 NBA 交易市場震撼彈：金州勇士與華盛頓巫師達成協議，勇士送出四冠功臣格林（Draymond Green）、波爾津吉斯（Kristaps Porzingis）、穆迪（Moses Moody）及 2032 年不受保護首輪選秀權，換回 10 屆全明星長人戴維斯（Anthony Davis）聯手柯瑞衝冠。PTT NBA 板情報串短短五小時湧入逾千則推文洗版「嘴綠走了 AD 來了」「一首輪清兩個爛約」「院長換院長笑死」。八卦板過去 24 小時熱榜則集中於國內資安與軍中議題：數發部證實 MyData 45.8 萬戶籍謄本疑外流引發鄉民狂酸「國家資安主管機關自己破功」；一名陸軍女中尉「全副武裝」墜樓身亡且生前遭學長辱罵兩段音檔曝光的新聞（逾 930 則留言）亦引發輿論公憤；此外，外交部反駁川普涉台新聞稿一度被爆未附英文版、以及台南空氣飄屎味引發民眾自製「臭味地圖」也雙雙擠進今日熱門榜。",
+        "sources": [
+          {
+            "name": "PTT Web NBA 板（勇士巫師交易）",
+            "url": "https://www.pttweb.cc/bbs/NBA/M.1798568638.A.0EB"
+          },
+          {
+            "name": "PTT Web 八卦板（45.8 萬戶籍外流）",
+            "url": "https://www.pttweb.cc/bbs/Gossiping/M.1798530555.A.1AA"
+          },
+          {
+            "name": "PTT Web 八卦板（女中尉墜樓案）",
+            "url": "https://www.pttweb.cc/bbs/Gossiping/M.1798519413.A.616"
+          },
+          {
+            "name": "PTT Web 今日熱門總榜",
+            "url": "https://www.pttweb.cc/hot/all/today"
+          }
+        ]
+      },
+      {
+        "platform": "Hacker News / Reddit",
+        "title": "Google Gemini 4 程式碼遭竊與 PlayStation 強制 AI 條款登 HN 焦點！Reddit 熱議「53 人開源 Agent 蜂群」公開追趕 Anthropic 蛋白質折疊加速",
+        "body": "全球開發者社群 29 日聚焦三大主軸：Hacker News 頭條圍繞 Google 揭露 Gemini 4 Hydrogen／Carbon 測試環境遭駭，以及 Sony 更新 PlayStation 隱私政策「允許將玩家個人資料用於 AI 訓練且無法退出」引爆玩家怒火；整日居榜熱度最高則是深度剖析深度求索工程文化的《Inside the Mind of a DeepSeek Engineer》與 MIT Press 長文《AI 讓萬物聽起來都一個樣》。Reddit 上，`r/singularity` 最熱帖（2,237 推）上演一場極富戲劇性的「開源復仇記」：Anthropic 日前在 NeurIPS 宣布將 MIT 教授 Sergey Ovchinnikov 的 `ColabFold-CUDA` 蛋白質折疊程式再加速 2 至 4 倍卻拒絕公開做法，教授遂將 Claude Fable、OpenAI Astra 與 Gemini Neon 組成 `WARP` 團隊並開放公開 GitHub Issue 徵集算力；多達 53 位開發者派出自主代理蜂群狂衝 9,677 則留言（三次撞破 GitHub 單串 2,500 則上限）與 1,881 次提交，在 OpenBind-0 基準把 8-bit 加速推上 3.314 倍並通過 DockQ 精度檢驗（仍低於 Anthropic 表格宣稱的 3.87 倍但已在多項子模型超車）。此外，微軟執行長納德拉反思 AI 時代「不一定讓活著的人過得更好」的長文與 `Umber Finch` 餘波也在 `r/LocalLLM` 持續延燒。",
+        "sources": [
+          {
+            "name": "OrangeBot HN Top 30 (12/29)",
+            "url": "https://orangebot.ai/hacker-news-top-stories"
+          },
+          {
+            "name": "Trendoday HN 12/29 存檔",
+            "url": "https://trendoday.com/hacker-news/2026/12/29?entry=51104011"
+          },
+          {
+            "name": "AI Frontier Post（開源 Agent 蜂群蛋白質折疊）",
+            "url": "https://aifrontierpost.com/articles/colabfold-agents-open-swarm-anthropic-speedup-dec28"
+          },
+          {
+            "name": "Reddit AI Trend Report (12/29)",
+            "url": "https://github.com/liyedanpdx/reddit-ai-trends/blob/main/reports/2026/12/29/report_20261229_en.md"
+          },
+          {
+            "name": "The Verge（納德拉反思 AI 貼文）",
+            "url": "https://on.theverge.com/ai-artificial-intelligence/1063161/satya-nadella-is-wondering-if-ai-is-actually-benefitting-people"
+          }
+        ]
+      },
+      {
+        "platform": "微博熱搜 / X 開發者圈",
+        "title": "「#國補#」「#AI短劇上位感#」與「#多地宣布結婚發錢了#」洗榜微博熱搜！X 圈熱議 OpenAI Codex Cloud 直接用手機打造 iOS App",
+        "body": "29 日午間至 30 日清晨中國微博熱搜展現民生政策與 AI 文化並陳的景象：前日「#普京确认俄导弹飞入芬兰#」（峰值 159.3 萬）、「#多地宣布结婚发钱了#」（86.1 萬）、「#油车降多少你才会弃电选油#」（82.7 萬）與「#长鑫存储被美移出中国军方企业名单#」（58.3 萬）接力霸榜後，30 日清晨榜首轉由「#内娱拍不出的上位感AI短剧给了#」與消費補貼話題「#国补#」（閱讀量 184.9 萬）佔據，網友熱議 AI 短劇在節奏與戲劇張力上正快速分流傳統影視觀眾，健康科普「#长白头发可能是身体在保护你#」（111.1 萬閱讀）亦穩居前三。全球 X（Twitter）技術圈焦點則由 OpenAI 開發者帳號推播的 `Codex Cloud` 新功能領跑——開發者現可直接在手機或電腦上用自然語言向 Codex Cloud 描述需求，即時建置並於 iPhone 上預覽原生 iOS 應用；OpenAI 工程主管 Tibo（`@thsottiaux`）亦宣布再次重置 Codex 用量配額，稍稍安撫被 Claude 桌面掃描事件氣走的開發者社群。",
+        "sources": [
+          {
+            "name": "熱搜時光機（2026-12-29 微博日榜）",
+            "url": "https://www.weibotop.cn/daily/2026-12-29"
+          },
+          {
+            "name": "什麼火了（微博今日即時熱榜）",
+            "url": "https://whatshot.top/news/weibo/today"
+          },
+          {
+            "name": "TopCharts 微博熱搜快照",
+            "url": "https://topcharts.is/hot-weibo"
+          },
+          {
+            "name": "GeekXiao AI 日報 (12/29 Codex Cloud)",
+            "url": "https://geekxiao.com/ai-daily-report-2026-12-29/cn"
+          }
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "tag": "雲端資安與 Google 模型浪潮",
+        "title": "Google 證實聖誕假期遭駭竊取 Gemini 4 Hydrogen／Carbon 程式碼（FBI 介入）！同日重磅發布效率旗艦 Gemini Helium 與資安模型 Titanium",
+        "body": "Google 安全工程副總裁 Heather Adkins 與雲端資安長 Chris Betz 於 29 日共同揭露重大資安事件：12 月 24 至 25 日期間，攻擊者利用一組員工憑證弱點入侵一處獨立雲端測試環境，成功複製已公開主力模型 `Gemini 4 Hydrogen` 與 `Gemini 4 Carbon` 的部分版本程式碼。《金融時報》證實 FBI 已介入調查，Google 強調已即時封鎖存取，未見模型遭竄改、未波及未發布次世代模型或用戶與訓練資料。同日 Google 也公布 12 月壓軸 AI 產品與模型全家桶：領銜的 `Gemini Helium` 在維持與 `Hydrogen` 同等頂尖智慧分數下，輸出 Token 數大減逾 40%、即時寫碼預估成本降低 20% 至 30%，即日起全面上線 Gemini API、AI Studio 與 Google Antigravity；前沿資安模型 `Gemini Titanium` 在 Chrome CodeMender 代理實測抓出 5 倍高可信漏洞，並於 Wiz Red Agent 測試中僅花 15 分鐘即破獲過去 370 代理小時未發現的高危未授權繞過漏洞；此外還同步推出圖層物件級編修與 8K 放大的 `Nano Banana 3`、分軌編曲模型 `Lyria 4`、同時視聽說全雙工模型 `Gemini Live Duplex 1`、單步輸出校準機率的 `Gemini Decision 2`（每百萬輸入 $0.10、零輸出費用），以及開源生醫模型 `CellGemma` 與支援完全離線臨床作業的 `MedGemma 2`。",
+        "sources": [
+          {
+            "name": "Google Security Blog（測試環境入侵說明）",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          },
+          {
+            "name": "Financial Times（FBI 調查）",
+            "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54"
+          },
+          {
+            "name": "Google Official Blog（2026 年 12 月 AI 總覽）",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+          }
+        ]
+      },
+      {
+        "tag": "世界模型與中國硬體／開源",
+        "title": "字節 Seed 發布可程式化世界模型 SeedWorld！Kimi K3.2 Flash 上線百萬上下文、OpenBMB 開源 MiniCPM-o 5.5 與摩爾線程發表 S6000／T1000",
+        "body": "中國 AI 生態 29 日迎來年末技術大爆發：字節跳動 Seed 團隊正式發布全新「可程式化世界模型」`SeedWorld 1.0 Preview`，不僅支援原生音訊生成與 3D 幾何一致性，還允許使用者透過鍵鼠或自然語言精準控制空間布局、物件軌跡與事件邏輯；在五大公開基準超越現有最佳表現外，以此為機器人視覺語言動作（VLA）策略進行 1 倍至 64 倍強化學習縮放後，實機任務成功率顯著穩定提升。大模型與語音端，月之暗面（Moonshot AI）於 API 上線 `Kimi K3.2 Flash`，支援 100 萬 Token 上下文與原生圖像／影片輸入（每百萬輸入 $0.30、快取僅 $0.006、輸出 $1.20）；OpenBMB 則依 Apache 2.0 釋出 35B-A3B 全雙工全模態代理模型 `MiniCPM-o 5.5`，可邊聽邊看邊說並透過 `vLLM-Omni Realtime` 在每秒單位同步觸發工具呼叫；螞蟻集團 inclusionAI 亦同步開源中英全雙工語音模型 `LLaDA3.0-Live`（7.9B／激活 1.3B）與文件識別模型 `DT-OCR-1.0`。算力硬體端，摩爾線程（Moore Threads）29 日在北京 MUSA 開發者大會發表雲端訓推旗艦 GPU `MTT S6000`、資料中心推論卡 `MTT T1000` 與十萬卡級 AI 運算集群架構藍圖。",
+        "sources": [
+          {
+            "name": "ByteDance Seed（SeedWorld 發表）",
+            "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+          },
+          {
+            "name": "AI SI Daily（Kimi K3.2 Flash）",
+            "url": "https://aisidaily.com/daily/ai-daily-2026-12-29/"
+          },
+          {
+            "name": "SuperObserver AI Digest（摩爾線程與開源潮）",
+            "url": "https://superobserver.ai/digest/digest-2026-12-29/"
+          },
+          {
+            "name": "LLM Digest（MiniCPM-o 5.5 與 vLLM-Omni）",
+            "url": "https://www.llm-digest.com/daily/2026-12-29"
+          }
+        ]
+      },
+      {
+        "tag": "國會監管、雲端代理與機器人標準",
+        "title": "美國會 2/9 傳喚五大科技與 AI CEO 出席聽證！AWS 推出 Bedrock Managed Agents 整合 Codex、南韓發布全球首見無圍欄人形機器人安全指南",
+        "body": "針對高階 AI 失控風險與近期前研究員作證風波，即將於新國會接掌美國眾議院能源與商業委員會主席的民主黨議員帕隆（Frank Pallone）29 日正式宣布，將於 2027 年 2 月 9 日召開重磅聽證會，傳喚 Anthropic 執行長阿莫戴、OpenAI 執行長奧特曼、Google 執行長皮查伊、Meta 執行長祖克柏與 SpaceX 執行長馬斯克同場作證。企業雲端基礎設施方面，亞馬遜 AWS 發表預覽版 `Amazon Bedrock Managed Agents for OpenAI (BMA)`，直接在 Bedrock 託管 OpenAI 的 Codex 代理迴圈並維持狀態記憶，工具則在客戶可控算力上運行、改以 IAM／SigV4 取代 API Key 授權；開源推論引擎 `vLLM-Router` 亦測試「整段代理程式排程」，在維持 95% 前綴快取命中率下將首字等待時間（TTFT）大砍 5.58 秒（由 21.23 秒降至 15.65 秒）。實體製造業規範也跨出關鍵一步：南韓勞動部與產業部 29 日共同發布全國首份「人形機器人安全指南」，訂出讓具備感知與力控能力的人形機器人無須安全圍欄即可與人類勞工並肩作業的自願性合規標準。",
+        "sources": [
+          {
+            "name": "SuperObserver AI Digest（2/9 國會聽證與南韓指南）",
+            "url": "https://superobserver.ai/digest/digest-2026-12-29/"
+          },
+          {
+            "name": "La Voce di New York（新國會傳喚 AI 執行長）",
+            "url": "https://lavocedinewyork.com/en/news/2026/12/29/the-new-congress-summons-ais-top-ceos-as-they-call-for-a-slowdown/"
+          },
+          {
+            "name": "OhMyI Daily（AWS Bedrock Managed Agents）",
+            "url": "https://ohmyi.com/daily/2026-12-29"
+          }
+        ]
+      }
+    ],
+    "longform": [
+      {
+        "source": "The New Yorker",
+        "title": "What a Futuristic Year Revealed About the Dangers of Prediction",
+        "body": "《紐約客》資深醫療撰稿人 Dhruv Khullar 於 12 月 29 日發表年度深刻長文，從一樁真實病例切入演算法決策的隱形暴力：密西根州一名子宮內膜異位症患者因 AI 平台 `NarxCare` 給出過高的藥物濫用風險評分（竟因她名下曾替寵物犬領處方藥），遭醫院無預警斷止痛藥並被婦產科醫師終止看診，後續研究更揭露該系統逾三分之二「高風險」警報屬誤判。文章同時剖析聯合健康保險被控用 `nH Predict` 演算法強行終止 91 歲骨折老翁復健給付，以及加州凱薩醫療體系以 AI 評分護理師通話語氣與 15 分鐘時長上限而引爆罷工。作者引述牛津哲學家 Carissa Véliz 新著《Prophecy》指出，在黑箱演算法時代「預測已成為偽裝成客觀描述的命令」，不僅替機構製造推卸責任的「道德不在場證明」，更把人類當成被量化監控的物件——唯有確保演算法透明且賦予當事人申訴與推翻的權利，預測才能是對話的起點而非命運的判決。",
+        "sources": [
+          {
+            "name": "The New Yorker",
+            "url": "https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction"
+          }
+        ]
+      },
+      {
+        "source": "Foreign Policy",
+        "title": "The Year That AI Warped the Global Order",
+        "body": "《外交政策》副主編 Amelia Lester 於 12 月 29 日推出年度特輯，刻意跳脫美中雙邊晶片對抗的狹窄視角，回顧 2026 年 AI 如何扭轉美中以外全球各國的政治經濟命運：第一，當高租金集中於少數算力寡頭、勞工議價力同步下滑，即便是民主政體也可能演變出類似「產油國」的問責弱化結構；第二，美系封閉式高價模型在開發中國家節節敗退，中國開源權重模型正循電動車供應鏈模式，成為全球南方的「生成式 AI 時代 Linux」；第三，在美國 10 州 41 項限制資料中心地方公投幾近全數通過後，擁有充沛電力、法治可預測與安全關係的中等強國反而握有「算力大交易（grand compute bargain）」的反制籌碼；最後，當美中政治高層互信停擺之際，跨國 AI 實驗室層級的技術安全對話或許才是避免災難的最後一扇窗。",
+        "sources": [
+          {
+            "name": "Foreign Policy",
+            "url": "https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/"
+          }
+        ]
+      }
+    ],
+    "deepdive": [
+      {
+        "shortTitle": "美古對峙與安理會孤立",
+        "title": "美軍襲古巴後在安理會陷外交孤立 × 美開解除禁運四條件：單邊威懾與全球「雙標反噬」",
+        "subtitle": "英法拒為行動背書、美情報亦質疑威脅證據，華府在拉美與印太的外交信用正同步承壓",
+        "background": "在美軍 28 日空襲哈瓦那港後，美東時間 29 日的聯合國安理會緊急會議成為檢驗華府外交號召力的試金石。面對中俄要求究責與聯合國秘書長古特瑞斯直指「違反國際法」，不僅歐洲傳統盟友英國與法國拒絕為美方背書（倫敦直言未獲通報且未見合法證據），美洲鄰國巴西、加拿大與墨西哥亦呼籲尊重古巴主權；與此同時，路透社揭露美國情報界評估古巴並無以無人機襲擊美國本土之能力，川普本人亦坦言未見立即攻擊計畫。",
+        "response": "駐聯大使瓦爾茲選擇在安理會正面硬槓，強硬主張美國絕不容許家門口出現「加勒比海的胡塞組織」，並搬出柯林頓時期立法要求古巴必須開放政治活動、釋放政治犯、撤除安全機構與舉行自由選舉才願解除禁運；白宮一面由川普推銷「地緣震盪買點論」、一面安排盧比歐與古巴高層接觸，試圖「以打逼談」。但在華府內部，參議院民主黨人已聯名要求立即停火，中南海則由王毅一方面高喊反對霸權、一方面繼續稱美中關係「歷史性穩定」，同時台灣總統賴清德與經長龔明鑫則忙於替川普涉台言論降溫滅火。",
+        "impact": "這場安理會上的「五常一對四」孤立局面，影響遠超加勒比海本身：第一，軍事行動缺乏明確「立即威脅」情資支撐，將使 2027 年 1 月上任的民主黨新國會握有最強大的政治與撥款工具全面限縮白宮動武權；第二，當美國連英法都無法說服而援引「家門口安全」單邊動武時，正如台大教授南樂（Lev Nachman）向 CNBC 所言，這正好替北京在台海議題上提供指責華府「偽善與雙重標準」的話語武器，也迫使台灣必須更加依賴跨黨派國會與實質晶片供應鏈地位來維繫安全承諾。"
+      },
+      {
+        "shortTitle": "MyData 與 Gemini 4 資安警報",
+        "title": "數發部 MyData 遭 AI 繞過驗證疑洩 45.8 萬戶 × Google Gemini 4 測試環境遭駭：AI 自動化攻防的不對稱戰",
+        "subtitle": "從台灣戶政 API 介面到全球頂尖 AI 實驗室測試機房，傳統滲透測試已跟不上 AI 探勘與憑證滲透速度",
+        "background": "29 日台美兩地同日揭露極具指標性的資安破口：台灣數位發展部證實 MyData 平台今年 7 月上線的新版身分驗證程式遭駭客以美國聖荷西 IP 跳板搭配 AI 工具繞過，自 11 月初起「少量多次」透過 API 撈取 458,986 戶戶籍謄本欄位（占全國 4.6%），且該弱點先前竟安然通過數發部委託的資安檢測、滲透測試與 AI 源碼掃描；同日 Google 亦證實 12 月 24 至 25 日有人利用員工憑證漏洞潛入獨立雲端測試環境，複製 Gemini 4 Hydrogen 與 Carbon 部分版本程式碼並驚動 FBI 查辦。",
+        "response": "數發部在 12 月 16 日偵測異常後於 1 小時內通報第 3 級事件並封鎖 IP，30 日上午 10 時開放民眾查詢，並強調事後改用「另一套較進階 AI 工具」才抓出該弱點、證明單一掃描工具存在盲區；但在野黨團仍砲轟延遲 13 天公開及公部門防禦失靈。Google 則啟動 SAIF 防禦架構並強調同日發表的 `Gemini Titanium` 資安模型已在 Wiz 紅隊測試僅用 15 分鐘抓出過去 370 小時漏掉的漏洞，展現「以 AI 抓 AI 漏洞」的對策方向。",
+        "impact": "兩起事件共同宣告「慢速、低頻、AI 驅動」的 API 與憑證攻擊已成 2027 年常態：對台灣公部門與近期兩週內遭駭的 24 家上市櫃企業而言，僅靠合規式上線前掃描已不足以防禦多樣化 AI 攻擊工具，必須導入 API 行為異常即時熔斷、零信任分權與「多模型交叉紅隊測試」；而對全球前沿 AI 實驗室而言，測試環境與內部憑證一旦外洩，不僅直接損失數億美元研發護城河，更可能讓敵對勢力取得模型權重與蒸餾捷徑，迫使雲端與國安部門更緊密聯防。"
+      },
+      {
+        "shortTitle": "CXMT 除名與 2027 算力洗牌",
+        "title": "五角大廈自 1260H 撤下長鑫存儲 × Google 年末連發與摩爾線程 S6000：跨入 2027 年的法遵拉鋸與多極算力",
+        "subtitle": "當司法程序制衡美國行政黑名單、而效率模型與國產 GPU 雙軌競速，晶片圍堵正迎來結構性考驗",
+        "background": "就在美國《2026 年出口管制現代化法》倒數數日即將元旦自動生效之際，五角大廈 29 日卻因無法滿足聯邦上訴法院在「禾賽科技案」建立的非機密證據揭露與正當程序門檻，被迫將中國 DRAM 龍頭長鑫存儲（CXMT）暫時移出第 1260H 條涉軍清單，直接引發美光股價連續挫跌與長鑫存儲上漲的市場分化；同一時間，Google 端出減少 40% 輸出 Token 的 `Gemini Helium`、字節 SeedWorld 與 Kimi K3.2 Flash 連番登場，摩爾線程亦在北京端出 S6000 與十萬卡集群方案。",
+        "response": "美方行政部門在除名公告特別強調保留「補充事證後再列」的權利，且國會單獨立法針對 CXMT 的 2027 年底聯邦採購禁令依然有效；台灣經濟部長龔明鑫也坦言美方新制雖不影響 AI 總體訂單，但台廠未來必須承擔更繁重的下游客戶流向查核義務（同時也正視台灣 IC 設計市占被中國反超、須靠 ASIC 突圍的現實）。美國國會則準備在 2 月 9 日集體傳喚五大巨頭 CEO，試圖重新奪回技術治理主導權。",
+        "impact": "跨入 2027 年，全球半導體與 AI 競賽不再是單純的「一紙行政禁令就鎖死對手」，而是同時在三個戰場推進：第一是美國本土「法治程序與國會制裁」的內部博弈（企業可透過司法程序爭取喘息期）；第二是美系雲端大廠轉向「極致推論效率」（如 Helium 砍半 Token 成本、vLLM 優化排程）與「防禦性資安模型」以支撐龐大資本開支的回本壓力；第三則是中國在先進製程受限下，藉記憶體自給、國產 GPU 集群與全球南方開源生態（Foreign Policy 所稱 AI 時代的 Linux）強行建立平行技術體系。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "shortLabel": "12/29 (二)",
     "fullDate": "2026 年 12 月 29 日 · 星期二",
